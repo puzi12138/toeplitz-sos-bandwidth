@@ -6,7 +6,13 @@
 
 研究稿证明 $`b_{\rm SOS}(n)/n`$ 无条件收敛。极限是连续变分乘子 $`\gamma(a)`$ 首次达到一的带宽比。若乘子在某个正长度区间上恒为一，则在每个固定的区间内部比例上，采样构造的 Plücker 对偶都会在所有充分大的整数阶排除平方和表示。其归一化目标值高于一，差值为 $`n^{-2}`$ 阶。
 
-极限严格大于 0.960096。一个有限维角部限制给出了另一个严格小于 1 的显式上界。两项推导均附精确整数证书，极限的精确值仍待确定。[阈值上下界与证书](proofs/threshold-location/toeplitz-threshold-location.zh-CN.md)
+带宽极限满足严格界
+
+```math
+0.99218841 \lt a_- \lt 1-2^{-(2^{326}+335)} .
+```
+
+较简的区间 $`(127/128,1)`$ 宽为 $`1/128`$。对所有 $`n\ge10^{12}`$ 及 $`b\le\lfloor127n/128\rfloor`$，原多项式均为平方和。下界来自依赖深度的 Gram 修正，上界来自一个有限维角部限制。[严格区间与精确证书](proofs/rational-bracket/README.zh-CN.md)
 
 单位水平集的长度及其端点处的有限阶符号仍待确定。
 
@@ -20,5 +26,6 @@
 - [最优对偶的边界恒等式](proofs/toeplitz-optimizer-boundary-identities.zh-CN.md)
 - [增加两条边界对角线](proofs/toeplitz-two-label-extension.zh-CN.md)
 - [连续乘子的带宽单侧导数](proofs/toeplitz-bandwidth-shape.zh-CN.md)
+- [此前的阈值界与可终止区间搜索](proofs/threshold-location/toeplitz-threshold-location.zh-CN.md)
 - [连续变分定理](https://github.com/puzi12138/math-research/blob/fe8c9095741569eaac181cf0b435b663b1ca1d0f/proofs/toeplitz-sos-bandwidth-limit.zh-CN.md)
 - [迹范数紧性与最优值可达性](https://github.com/puzi12138/math-research/blob/fe8c9095741569eaac181cf0b435b663b1ca1d0f/proofs/toeplitz-dual-compactness.zh-CN.md)
