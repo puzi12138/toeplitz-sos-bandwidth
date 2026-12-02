@@ -13,14 +13,14 @@ is a sum of squares of real polynomials in their diagonal coefficients. Let $`\g
 **Theorem.** The bandwidth ratio $`b_{\rm SOS}(n)/n`$ converges to $`a_-`$. If $`a_-\lt a_+`$ and $`a_-\lt x\lt a_+`$, then for every $`b_n/n\to x`$ there are trace-one feasible finite duals $`B_n`$ with
 
 ```math
-\operatorname{tr}(C_{n,b_n}B_n)=1+\frac{c_B}{n^2}+o(n^{-2}),\qquad c_B\ge\pi^2/12 .
+\mathrm{tr}(C_{n,b_n}B_n)=1+\frac{c_B}{n^2}+o(n^{-2}),\qquad c_B\ge\pi^2/12 .
 ```
 
 The constant comes from a fixed continuum optimizer on a narrower unit band. The statement leaves the length of the unit level and the finite sign at its endpoints undetermined.
 
 ## Normalization and prior results
 
-Use the shift matrices of Frobenius norm one as the orthonormal coefficient basis. A feasible finite dual is a positive semidefinite operator on the real exterior square annihilating the quadratic Plücker relations. The largest objective $`\operatorname{tr}(C_{n,b}B)`$ among trace-one duals is $`\gamma_{n,b}`$, where $`C_{n,b}`$ is the natural half-commutator Gram. This dual tests all Gram representations. Under any real coefficient map the exterior-square pushforward of a feasible dual is feasible, before trace normalization.
+Use the shift matrices of Frobenius norm one as the orthonormal coefficient basis. A feasible finite dual is a positive semidefinite operator on the real exterior square annihilating the quadratic Plücker relations. The largest objective $`\mathrm{tr}(C_{n,b}B)`$ among trace-one duals is $`\gamma_{n,b}`$, where $`C_{n,b}`$ is the natural half-commutator Gram. This dual tests all Gram representations. Under any real coefficient map the exterior-square pushforward of a feasible dual is feasible, before trace normalization.
 
 In the continuous problem the coefficient space at width $`a`$ is $`L^2([-a,a];\mathbb R)`$. Write $`\omega(s)=1-|s|`$. Use the ordered tensor embedding $`f\wedge g\mapsto(f\otimes g-g\otimes f)/\sqrt2`$. In these coordinates the Gram $`C`$ acts by integrating over $`s+t=u+v`$ with kernel
 
@@ -48,7 +48,7 @@ with $`q`$ extended by zero. We will estimate the combined contribution of $`q`$
 
 ## Fourier regularity from equality on two bands
 
-Fix $`0\lt a\lt a'\lt 1`$ with $`\gamma(a)=\gamma(a')=1`$ and a trace-one optimizer $`B`$ at $`a`$. Extend it by zero to the real wedge of the coefficient circle $`\mathbb T_L`$ of integer length $`L\gt \max(4a',4)`$. Choose a real even smooth cutoff $`0\le\zeta\le1`$, supported in $`(-a',a')`$ and equal to one on a neighborhood of $`I_a=[-a,a]`$. Multiplying the four coefficient variables of the tensor kernel $`K`$ by $`\zeta`$ gives $`K_\zeta`$. The signs in $`K`$ can change only where its length numerator vanishes, and its depth denominators are bounded away from zero on the cutoff support. Thus $`K_\zeta`$ is Lipschitz after periodization. The operator $`C_\zeta`$ integrates this kernel along $`v=s+t-u`$ on the circle. No alias occurs on its support since $`L\gt 4a'`$. In particular $`\operatorname{tr}(BC_\zeta)=1`$.
+Fix $`0\lt a\lt a'\lt 1`$ with $`\gamma(a)=\gamma(a')=1`$ and a trace-one optimizer $`B`$ at $`a`$. Extend it by zero to the real wedge of the coefficient circle $`\mathbb T_L`$ of integer length $`L\gt \max(4a',4)`$. Choose a real even smooth cutoff $`0\le\zeta\le1`$, supported in $`(-a',a')`$ and equal to one on a neighborhood of $`I_a=[-a,a]`$. Multiplying the four coefficient variables of the tensor kernel $`K`$ by $`\zeta`$ gives $`K_\zeta`$. The signs in $`K`$ can change only where its length numerator vanishes, and its depth denominators are bounded away from zero on the cutoff support. Thus $`K_\zeta`$ is Lipschitz after periodization. The operator $`C_\zeta`$ integrates this kernel along $`v=s+t-u`$ on the circle. No alias occurs on its support since $`L\gt 4a'`$. In particular $`\mathrm{tr}(BC_\zeta)=1`$.
 
 Take smooth real even windows $`0\le l,h\le1`$ with $`l^4+h^4=1`$, $`l=1`$ on $`[-1,1]`$ and $`l=0`$ outside $`(-2,2)`$. These can be made by normalizing two smooth nonnegative windows by the fourth root of their fourth-power sum. Write $`L_N,H_N`$ for the circle Fourier multipliers $`l(k/N),h(k/N)`$, $`P_+`$ for the positive-frequency projection, and $`R_{0,N},R_{1,N}`$ for the real exterior squares of $`\zeta L_N,\sqrt2\,\zeta P_+H_N`$, respectively. The second target is the realification of complex profiles. Then
 
@@ -60,9 +60,9 @@ C_\zeta=R_{0,N}^*C_{a'}R_{0,N}
 
 on the real wedge, with $`C_{a',\mathbb C}`$ the half-commutator Gram on the realified coefficient space.
 
-For the norm bound, translation by $`r`$ in an output slot can be moved to either input slot at operator cost $`O(\operatorname{dist}_{\mathbb T_L}(r,0))`$. Changing variables on the shifted fiber makes the two integrands act on the same input. For the first output and input slots the kernels become $`K_\zeta(s-r,t,u,s-r+t-u)`$ and $`K_\zeta(s,t,u+r,s-r+t-u)`$. Their difference is bounded by the Lipschitz estimate, and Schur's bound on each length-$`L`$ fiber gives the operator estimate. The convolution kernels for $`L_N,H_N-I`$ are periodizations of scaled Schwartz functions, since $`l,h-1`$ are smooth and compactly supported. Their absolute integrals are bounded and their first absolute moments are $`O(N^{-1})`$. Integrating the translation estimate moves each window between slots at cost $`O(N^{-1})`$. For $`A_N=L_N,H_N`$, move both output factors of $`(A_N\otimes A_N)^*C_\zeta(A_N\otimes A_N)`$ to the first input slot. Comparing both input slots to the same output slot also gives $`C_\zeta(A_{N,2}-A_{N,1})=O(N^{-1})`$. This reduces the product to $`C_\zeta A_{N,1}^4`$ with the same order of error. The two fourth powers sum to the identity.
+For the norm bound, translation by $`r`$ in an output slot can be moved to either input slot at operator cost $`O(\mathrm{dist}_{\mathbb T_L}(r,0))`$. Changing variables on the shifted fiber makes the two integrands act on the same input. For the first output and input slots the kernels become $`K_\zeta(s-r,t,u,s-r+t-u)`$ and $`K_\zeta(s,t,u+r,s-r+t-u)`$. Their difference is bounded by the Lipschitz estimate, and Schur's bound on each length-$`L`$ fiber gives the operator estimate. The convolution kernels for $`L_N,H_N-I`$ are periodizations of scaled Schwartz functions, since $`l,h-1`$ are smooth and compactly supported. Their absolute integrals are bounded and their first absolute moments are $`O(N^{-1})`$. Integrating the translation estimate moves each window between slots at cost $`O(N^{-1})`$. For $`A_N=L_N,H_N`$, move both output factors of $`(A_N\otimes A_N)^*C_\zeta(A_N\otimes A_N)`$ to the first input slot. Comparing both input slots to the same output slot also gives $`C_\zeta(A_{N,2}-A_{N,1})=O(N^{-1})`$. This reduces the product to $`C_\zeta A_{N,1}^4`$ with the same order of error. The two fourth powers sum to the identity.
 
-To split the high term, approximate $`H(s,t,u)=K_\zeta(s,t,u,s+t-u)`$ by a trigonometric polynomial of degree at most $`N`$ in each variable with uniform error $`O(N^{-1})`$. Convolve each variable with a normalized square of a Fejér kernel of degree $`\lfloor N/2\rfloor`$. The original kernel is bounded by $`C_L N(1+N\operatorname{dist}_{\mathbb T_L}(r,0))^{-2}`$ and is comparable to $`N`$ near zero on a scale $`N^{-1}`$. Its square therefore has integral comparable to $`N`$, and the normalized square has first absolute moment $`O(N^{-1})`$. Schur's bound transfers the error to operator norm. For an entry from modes $`(k,m)`$ to $`(i,j)`$, substitution of $`v=s+t-u`$ gives the phase $`((m-i)s+(m-j)t+(k-m)u)2\pi/L`$. Thus the approximant has such an entry only when $`|i-m|,|j-m|,|k-m|\le N`$. With $`H_N`$ in all four slots, surviving indices have magnitude greater than $`N`$ and share their sign. Replacing the two sign blocks by those of the original kernel costs $`O(N^{-1})`$. They give equal quadratic values on real tensors by complex conjugation. The real-to-complex wedge map sends $`R_{1,N}z`$ to $`2(\zeta P_+H_N\otimes\zeta P_+H_N)z`$, first on simple wedges and then by density. The commutator factors through this map by complex bilinearity. Thus its objective is four times the positive block, and the two blocks together give the factor $`1/2`$ in the decomposition.
+To split the high term, approximate $`H(s,t,u)=K_\zeta(s,t,u,s+t-u)`$ by a trigonometric polynomial of degree at most $`N`$ in each variable with uniform error $`O(N^{-1})`$. Convolve each variable with a normalized square of a Fejér kernel of degree $`\lfloor N/2\rfloor`$. The original kernel is bounded by $`C_L N(1+N\mathrm{dist}_{\mathbb T_L}(r,0))^{-2}`$ and is comparable to $`N`$ near zero on a scale $`N^{-1}`$. Its square therefore has integral comparable to $`N`$, and the normalized square has first absolute moment $`O(N^{-1})`$. Schur's bound transfers the error to operator norm. For an entry from modes $`(k,m)`$ to $`(i,j)`$, substitution of $`v=s+t-u`$ gives the phase $`((m-i)s+(m-j)t+(k-m)u)2\pi/L`$. Thus the approximant has such an entry only when $`|i-m|,|j-m|,|k-m|\le N`$. With $`H_N`$ in all four slots, surviving indices have magnitude greater than $`N`$ and share their sign. Replacing the two sign blocks by those of the original kernel costs $`O(N^{-1})`$. They give equal quadratic values on real tensors by complex conjugation. The real-to-complex wedge map sends $`R_{1,N}z`$ to $`2(\zeta P_+H_N\otimes\zeta P_+H_N)z`$, first on simple wedges and then by density. The commutator factors through this map by complex bilinearity. Thus its objective is four times the positive block, and the two blocks together give the factor $`1/2`$ in the decomposition.
 
 Let $`P_N`$ be projection onto coefficient modes $`|k|\le N`$, $`\Pi_N=P_N\otimes P_N`$ on the real wedge, and $`Q_N=I-\Pi_N`$. The low window is the identity and the high window is zero on these modes, so $`\Pi_N\mathcal E_N\Pi_N=0`$. For a fixed finite Fourier tensor $`z`$ and sufficiently large $`N`$,
 
@@ -80,7 +80,7 @@ Write $`Z=B^{1/2}`$, $`h_N=\|Q_N Z\|_{\rm HS}^2`$ and $`t_N=\|(L_N\otimes L_N)Z\
 l(i/N)^2l(j/N)^2+h(i/N)^2h(j/N)^2\le1.
 ```
 
-Using the real and complex multiplier bounds on the larger band yields $`q_N\le\mu(1-t_N)`$, where $`\mu=\gamma_{\mathbb C}(a')/2\lt 1`$. The bounds apply to trace-class tests by finite-dimensional compression and trace-norm continuity. With $`\varepsilon_N=\operatorname{tr}(B\mathcal E_N)`$ the decomposition now gives
+Using the real and complex multiplier bounds on the larger band yields $`q_N\le\mu(1-t_N)`$, where $`\mu=\gamma_{\mathbb C}(a')/2\lt 1`$. The bounds apply to trace-class tests by finite-dimensional compression and trace-norm continuity. With $`\varepsilon_N=\mathrm{tr}(B\mathcal E_N)`$ the decomposition now gives
 
 ```math
 \varepsilon_N\ge(1-\mu)(1-t_N)+(t_N-\tau_N)+(\tau_N-p_N).
@@ -129,7 +129,7 @@ The identities $`\sum_m\beta(y-m)=1`$ and $`\sum_m(m-y)\beta(y-m)=0`$ follow by 
 
 ```math
 |\mathcal I_h H(x)-H(x)|
-\le C h^2 + C_M h\sum_F(1+\operatorname{dist}(x,F)/h)^{-M}.
+\le C h^2 + C_M h\sum_F(1+\mathrm{dist}(x,F)/h)^{-M}.
 ```
 
 For grid points closer to $`x`$ than the nearest crease, the Taylor remainder is bounded by a constant times squared distance. For grid points beyond that distance, the remainder is bounded by a constant times distance. Summing with the rapidly decreasing interpolation weights proves the estimate, with an arbitrary power in the tail. Grid points outside a fixed neighborhood of the fundamental cube contribute $`O(h^M)`$ for every $`M`$, which justifies restricting the arrangement to finitely many lifts. The bound extends by continuity to points on the planes.
@@ -216,13 +216,13 @@ Take $`N=\lfloor n/20\rfloor`$ and $`Z_N=(L_N\otimes L_N)Z`$. The uncut factors 
 ```math
 (E_n f)_i=n^{-1/2}\zeta(i/n)(L_N f)(i/n),\qquad |i|\le b_n,\qquad
 B_n=\frac{(\bigwedge^2E_n)B(\bigwedge^2E_n)^*}
-{\operatorname{tr}((\bigwedge^2E_n)B(\bigwedge^2E_n)^*)}.
+{\mathrm{tr}((\bigwedge^2E_n)B(\bigwedge^2E_n)^*)}.
 ```
 
 The denominator is positive for all sufficiently large $`n`$ and equals $`1+o(n^{-2})`$. This construction preserves every Plücker test, including when the old optimizer has infinite rank. Smooth tensors used to evaluate the quadrature limit need no dual feasibility of their own. The cutoff low continuum objective is $`1+o(n^{-2})`$, and the uniform quadrature estimate and smooth computation give
 
 ```math
-\operatorname{tr}(C_{n,b_n}B_n)=1+\frac{c_B}{n^2}+o(n^{-2}),\qquad
+\mathrm{tr}(C_{n,b_n}B_n)=1+\frac{c_B}{n^2}+o(n^{-2}),\qquad
 c_B=\frac1{12}\left(\|q\|_2^2+
 \left\|\int q(w,w)\,dw\right\|^2+k_B(1)\right).
 ```
@@ -257,7 +257,7 @@ Use an optimizer at $`a=a_-`$ and two fixed larger widths $`a'\lt x`$ in the sam
 
 ## Comparison with the one-step deficit test
 
-For the old finite band $`b_n`$ in the interior of a possible plateau, write $`\delta_B=1-\operatorname{tr}(C_{n,b_n}B)`$ for an old trace-one dual. In the [one-step extension theorem](toeplitz-two-label-extension.md), $`G_1(B)`$ is the maximal reduction in this deficit when adding the two boundary diagonals. Its auxiliary gain $`D_1(B)\ge0`$ satisfies $`|G_1(B)-D_1(B)|\le C_A D_1(B)/n`$ when $`(b_n+1)/n\le A\lt 1`$ for large $`n`$. For the sampled block above, $`\delta_{B_n}=-c_B/n^2+o(n^{-2})`$. Thus $`D_1(B_n)-\delta_{B_n}\ge c_B/n^2+o(n^{-2})`$, and the error divided by $`D_1(B_n)-\delta_{B_n}`$ is $`O_A(1/n)`$, regardless of how small $`D_1(B_n)`$ is. This puts a strict witness inside the formerly unresolved scale. The old band already fails the SOS test here.
+For the old finite band $`b_n`$ in the interior of a possible plateau, write $`\delta_B=1-\mathrm{tr}(C_{n,b_n}B)`$ for an old trace-one dual. In the [one-step extension theorem](toeplitz-two-label-extension.md), $`G_1(B)`$ is the maximal reduction in this deficit when adding the two boundary diagonals. Its auxiliary gain $`D_1(B)\ge0`$ satisfies $`|G_1(B)-D_1(B)|\le C_A D_1(B)/n`$ when $`(b_n+1)/n\le A\lt 1`$ for large $`n`$. For the sampled block above, $`\delta_{B_n}=-c_B/n^2+o(n^{-2})`$. Thus $`D_1(B_n)-\delta_{B_n}\ge c_B/n^2+o(n^{-2})`$, and the error divided by $`D_1(B_n)-\delta_{B_n}`$ is $`O_A(1/n)`$, regardless of how small $`D_1(B_n)`$ is. This puts a strict witness inside the formerly unresolved scale. The old band already fails the SOS test here.
 
 One can also realize a nonnegative old deficit in the same band. Use a trace-one interval-supported block $`P_n`$ from the rank-three examples of the one-step theorem, with $`p_n=\delta_{P_n}\ge3/4`$ and $`D_1(P_n)`$ of order $`1/n`$. Put $`r_n=-\delta_{B_n}\gt 0`$ and $`t_n=r_n/(r_n+p_n)`$. The convex combination $`(1-t_n)B_n+t_nP_n`$ has zero deficit and auxiliary gain at least $`t_nD_1(P_n)`$, of order at least $`n^{-3}`$. Indeed feasible extensions add and the auxiliary objective is linear in the extension, so the gain is superadditive and positively homogeneous. To obtain a strictly positive deficit, replace the mixing weight by $`(r_n+t_nD_1(P_n)/2)/(r_n+p_n)`$. This is in $`(t_n,1)`$ eventually, produces deficit $`t_nD_1(P_n)/2`$, and gives gain at least twice that deficit. These mixed examples use an old band already known to fail. They give no sign at the integer nearest to $`a_-n`$ and do not determine a second-order asymptotic for the optimized finite multiplier.
 
@@ -265,7 +265,7 @@ For the optimized comparison the appendix proves a uniform improvement along seq
 
 ## Appendix. Near-optimal blocks in the one-step test
 
-Suppose $`0\lt a\lt a'\lt 1`$ and $`\gamma(a)=\gamma(a')=1`$. Let $`b_n/n\to a`$, $`k_n=b_n+1\lt n`$, and let $`B_n`$ be trace-one feasible real Plücker duals on the old wedges, with $`\operatorname{tr}(C_{00,n}B_n)\to1`$. Use the normalized signed coefficient basis and let $`f_{\pm,n}=\mathcal P_{B_n}e_{\pm k_n}`$ as in the two-label extension theorem. Then
+Suppose $`0\lt a\lt a'\lt 1`$ and $`\gamma(a)=\gamma(a')=1`$. Let $`b_n/n\to a`$, $`k_n=b_n+1\lt n`$, and let $`B_n`$ be trace-one feasible real Plücker duals on the old wedges, with $`\mathrm{tr}(C_{00,n}B_n)\to1`$. Use the normalized signed coefficient basis and let $`f_{\pm,n}=\mathcal P_{B_n}e_{\pm k_n}`$ as in the two-label extension theorem. Then
 
 ```math
 n\left(\|f_{+,n}\|_{\rm HS}^2+\|f_{-,n}\|_{\rm HS}^2\right)\longrightarrow0.
@@ -310,48 +310,48 @@ uniformly in $`p,q`$. This follows by changing variables in the two Schwartz int
 
 ### Passing the projected couplings to the continuum
 
-Write $`F_n=B_n^{1/2}`$. It suffices to show $`\operatorname{tr}(Q_nF_nT_n)\to0`$ for arbitrary $`T_n\in\mathcal K_{B_n}`$ of Hilbert–Schmidt norm at most one. In fact the supremum of the absolute value of this trace is $`\sqrt n\,\|f_{\pm,n}\|_{\rm HS}`$, by orthogonal projection. Put $`X_n=F_n T_n`$. The operator
+Write $`F_n=B_n^{1/2}`$. It suffices to show $`\mathrm{tr}(Q_nF_nT_n)\to0`$ for arbitrary $`T_n\in\mathcal K_{B_n}`$ of Hilbert–Schmidt norm at most one. In fact the supremum of the absolute value of this trace is $`\sqrt n\,\|f_{\pm,n}\|_{\rm HS}`$, by orthogonal projection. Put $`X_n=F_n T_n`$. The operator
 
 ```math
 M_n=\begin{pmatrix} B_n&X_n\\X_n^*&T_n^*T_n\end{pmatrix}
 ```
 
-is positive and feasible on wedges after adjoining a single abstract unit label. Its trace is at most two. Feasibility follows because the only new Plücker equations are $`\operatorname{Alt}(F_nT_n)=0`$.
+is positive and feasible on wedges after adjoining a single abstract unit label. Its trace is at most two. Feasibility follows because the only new Plücker equations are $`\mathrm{Alt}(F_nT_n)=0`$.
 
 Along any subsequence, the established two-window compactness theorem allows a further subsequence such that $`B_{\nu,n}=R_{\nu,n}B_nR_{\nu,n}^*\to B_\nu`$ in trace norm. The two limit traces add to one. Each $`B_\nu`$ is supported on $`\bigwedge^2 V_a`$, is feasible, and has zero deficit at multiplier one. Push $`M_n`$ through $`E_{\nu,n}`$ on the old coefficients and the identity on the abstract new coefficient. Its old compression is $`B_{\nu,n}`$ and its cross block is $`Y_{\nu,n}=R_{\nu,n}X_nE_{\nu,n}^*`$. The two pushed operators are positive and trace bounded, and after another subsequence have trace-class limits in the weak star topology given by pairing with compact operators. This follows from weak star compactness of the trace-class ball on a separable Hilbert space. The limits are positive and every finite Plücker equation passes by finite-rank pairing. Their old blocks are $`B_\nu`$, and their new diagonal traces are at most one. Let $`Y_\nu`$ denote their cross blocks. The output and input of $`Y_\nu`$ are supported on $`\bigwedge^2 V_a`$ and $`V_a`$, respectively. For the input, if $`P_\epsilon`$ projects onto $`a+\epsilon\lt |t|\le a'`$, then $`\|P_\epsilon E_{\nu,n}\|\to0`$ by Schwartz decay and the old bandwidth assumption. Since $`\|X_n\|_1\le1`$, it follows that $`Y_\nu P_\epsilon=0`$, and then $`Y_\nu|_{V_a^\perp}=0`$. Output support follows from positivity and the old support of $`B_\nu`$.
 
-For each $`\nu`$ the scalar function $`s\mapsto\operatorname{tr}(Q(s)Y_\nu)`$ is continuous by strong continuity, the uniform bound and trace-norm approximation of $`Y_\nu`$ by finite-rank maps. It vanishes almost everywhere in $`a\lt |s|\lt a'`$. To see this, replace the abstract new label in the limit extension by any unit $`e`$ supported in $`a\lt |s|\lt a'`$, and multiply that label by $`r\in\mathbb R`$. All finite coefficient compressions remain feasible, and the whole continuum pairing with $`I-C`$ is nonnegative since $`\gamma(a')=1`$. The constant term is zero. The linear coefficient is $`-2\int e(s)\operatorname{tr}(Q(s)Y_\nu)\,ds`$ and hence vanishes for all such $`e`$. In particular,
+For each $`\nu`$ the scalar function $`s\mapsto\mathrm{tr}(Q(s)Y_\nu)`$ is continuous by strong continuity, the uniform bound and trace-norm approximation of $`Y_\nu`$ by finite-rank maps. It vanishes almost everywhere in $`a\lt |s|\lt a'`$. To see this, replace the abstract new label in the limit extension by any unit $`e`$ supported in $`a\lt |s|\lt a'`$, and multiply that label by $`r\in\mathbb R`$. All finite coefficient compressions remain feasible, and the whole continuum pairing with $`I-C`$ is nonnegative since $`\gamma(a')=1`$. The constant term is zero. The linear coefficient is $`-2\int e(s)\mathrm{tr}(Q(s)Y_\nu)\,ds`$ and hence vanishes for all such $`e`$. In particular,
 
 ```math
-\operatorname{tr}(Q(s_0)Y_\nu)=0 .
+\mathrm{tr}(Q(s_0)Y_\nu)=0 .
 \tag{2}
 ```
 
-Take a finite-rank projection $`\Pi`$ onto wedges of a finite-dimensional space of smooth coefficient functions compactly supported in $`(-a,a)`$. It can be chosen so that $`\epsilon_\Pi=\sum_\nu\operatorname{tr}((I-\Pi)B_\nu)`$ is arbitrarily small. Set $`A_n=\sum_\nu R_{\nu,n}^*\Pi R_{\nu,n}`$, a positive contraction. Then
+Take a finite-rank projection $`\Pi`$ onto wedges of a finite-dimensional space of smooth coefficient functions compactly supported in $`(-a,a)`$. It can be chosen so that $`\epsilon_\Pi=\sum_\nu\mathrm{tr}((I-\Pi)B_\nu)`$ is arbitrarily small. Set $`A_n=\sum_\nu R_{\nu,n}^*\Pi R_{\nu,n}`$, a positive contraction. Then
 
 ```math
 \limsup_n\|(I-A_n)F_n\|_{\rm HS}^2
-\le\lim_n\operatorname{tr}((I-A_n)B_n)=\epsilon_\Pi .
+\le\lim_n\mathrm{tr}((I-A_n)B_n)=\epsilon_\Pi .
 ```
 
-Here we used $`(I-A_n)^2\preceq I-A_n`$, trace-norm convergence of the two old blocks, and their total trace one. Inserting $`A_n`$ after $`Q_n`$ in $`\operatorname{tr}(Q_nX_n)`$ therefore costs at most $`O(\sqrt{\epsilon_\Pi})`$ in upper limit. By (1), applied in operator norm on the finite-dimensional range of $`\Pi`$, the resulting trace is
+Here we used $`(I-A_n)^2\preceq I-A_n`$, trace-norm convergence of the two old blocks, and their total trace one. Inserting $`A_n`$ after $`Q_n`$ in $`\mathrm{tr}(Q_nX_n)`$ therefore costs at most $`O(\sqrt{\epsilon_\Pi})`$ in upper limit. By (1), applied in operator norm on the finite-dimensional range of $`\Pi`$, the resulting trace is
 
 ```math
-\sum_\nu (-1)^{\nu j_n}\operatorname{tr}\!\left(Q(s_0)\Pi Y_{\nu,n}\right)+o(1).
+\sum_\nu (-1)^{\nu j_n}\mathrm{tr}\!\left(Q(s_0)\Pi Y_{\nu,n}\right)+o(1).
 ```
 
 The traces converge for fixed $`\Pi`$, since $`Q(s_0)\Pi`$ is finite rank. By (2) and positivity of each limit extension,
 
 ```math
-|\operatorname{tr}(Q(s_0)\Pi Y_\nu)|
-\le\|Q(s_0)\|\sqrt{\operatorname{tr}((I-\Pi)B_\nu)} .
+|\mathrm{tr}(Q(s_0)\Pi Y_\nu)|
+\le\|Q(s_0)\|\sqrt{\mathrm{tr}((I-\Pi)B_\nu)} .
 ```
 
-For this inequality factor the cross block as the product of two Hilbert–Schmidt Gram factors and use that the trace of the new diagonal is at most one. The checkerboard signs have absolute value one, so no parity assumption is needed. Letting $`\epsilon_\Pi`$ tend to zero proves $`\operatorname{tr}(Q_nX_n)\to0`$ on the extracted subsequence. As every original subsequence has such a further subsequence, the result holds for every sequence of the trial maps. Apply this argument to both boundary labels. The gain assertions follow from the old bound $`D_1(B_n)\le\sum_\pm\|f_{\pm,n}\|_{\rm HS}^2`$ and the relative comparison of $`G_1`$ with $`D_1`$.
+For this inequality factor the cross block as the product of two Hilbert–Schmidt Gram factors and use that the trace of the new diagonal is at most one. The checkerboard signs have absolute value one, so no parity assumption is needed. Letting $`\epsilon_\Pi`$ tend to zero proves $`\mathrm{tr}(Q_nX_n)\to0`$ on the extracted subsequence. As every original subsequence has such a further subsequence, the result holds for every sequence of the trial maps. Apply this argument to both boundary labels. The gain assertions follow from the old bound $`D_1(B_n)\le\sum_\pm\|f_{\pm,n}\|_{\rm HS}^2`$ and the relative comparison of $`G_1`$ with $`D_1`$.
 
 ### Consequences for the optimized tests
 
-Let $`\delta_B=1-\operatorname{tr}(C_{00,n}B)`$ and let $`\delta_{\min,n}=1-\gamma_{n,b_n}`$. All suprema here are over trace-one feasible old $`B`$. For both $`D_1`$ and $`G_1`$ the crude uniform bound is $`O(n^{-1})`$, by the disjoint-lag row estimate and the relative comparison. Their suprema after subtracting $`\delta_B`$ are at least $`-\delta_{\min,n}\to0`$ from zero extension. Thus an $`o(n^{-2})`$-maximizing sequence for either supremum has $`\delta_B\to0`$ and obeys the suppression theorem. Consequently
+Let $`\delta_B=1-\mathrm{tr}(C_{00,n}B)`$ and let $`\delta_{\min,n}=1-\gamma_{n,b_n}`$. All suprema here are over trace-one feasible old $`B`$. For both $`D_1`$ and $`G_1`$ the crude uniform bound is $`O(n^{-1})`$, by the disjoint-lag row estimate and the relative comparison. Their suprema after subtracting $`\delta_B`$ are at least $`-\delta_{\min,n}\to0`$ from zero extension. Thus an $`o(n^{-2})`$-maximizing sequence for either supremum has $`\delta_B\to0`$ and obeys the suppression theorem. Consequently
 
 ```math
 \begin{aligned} \sup_B(D_1(B)-\delta_B)&=-\delta_{\min,n}+o(n^{-1}),\\ \sup_B(G_1(B)-\delta_B)&=-\delta_{\min,n}+o(n^{-1}),\\ \left|\sup_B(G_1(B)-\delta_B)-\sup_B(D_1(B)-\delta_B)\right|&=o(n^{-2}). \end{aligned}

@@ -8,7 +8,7 @@ Increasing the half-bandwidth of a real Toeplitz matrix from $`b`$ to $`b+1`$ ad
 
 ## Finite-order conventions and the old deficit
 
-Write $`k=b+1\lt n`$. Let $`e_s`$ denote the $`s`$-th diagonal shift of order $`n`$, divided by $`\sqrt{n-|s|}`$, and let $`U`$ be the coefficient space with orthonormal basis $`(e_s)_{|s|\le b}`$. Set $`W=\operatorname{span}(e_+,e_-)`$ with $`e_\pm=e_{\pm k}`$. The exterior norm gives $`\|x\wedge y\|^2=\|X\|_F^2\|Y\|_F^2-\langle X,Y\rangle_F^2`$ for the Toeplitz matrices with normalized coefficients $`x,y`$. The natural Gram $`C`$ is the Gram of $`e_s\wedge e_t\mapsto[e_s,e_t]/\sqrt2`$. Thus the original quartic is twice the simple-wedge form of $`I-C`$.
+Write $`k=b+1\lt n`$. Let $`e_s`$ denote the $`s`$-th diagonal shift of order $`n`$, divided by $`\sqrt{n-|s|}`$, and let $`U`$ be the coefficient space with orthonormal basis $`(e_s)_{|s|\le b}`$. Set $`W=\mathrm{span}(e_+,e_-)`$ with $`e_\pm=e_{\pm k}`$. The exterior norm gives $`\|x\wedge y\|^2=\|X\|_F^2\|Y\|_F^2-\langle X,Y\rangle_F^2`$ for the Toeplitz matrices with normalized coefficients $`x,y`$. The natural Gram $`C`$ is the Gram of $`e_s\wedge e_t\mapsto[e_s,e_t]/\sqrt2`$. Thus the original quartic is twice the simple-wedge form of $`I-C`$.
 
 Only mixed wedges $`e_i\wedge e_{-j}`$, $`i,j\gt 0`$, have nonzero commutator. In this orientation the Gram entry against $`e_p\wedge e_{-q}`$ vanishes unless $`i-j=p-q`$, and on that lag equals
 
@@ -30,15 +30,15 @@ These equations test the actual SOS cone. Indeed any polynomial SOS for the quar
 Decompose the enlarged wedge into $`X_0=\bigwedge^2U`$, the two copies $`J_\pm U`$ with $`J_\pm x=x\wedge e_\pm`$, and the line spanned by $`w=e_+\wedge e_-`$. Let $`P_0`$ be the old projection and $`Q=I-P_0`$. Write $`C_{00}=P_0 C|_{X_0}`$. For a feasible old block $`B`$ and $`\lambda\gt 0`$ set
 
 ```math
-\delta_B=\operatorname{tr}((\lambda I-C_{00})B),\qquad
-G_\lambda(B)=\delta_B-\inf_{M_{00}=B}\operatorname{tr}((\lambda I-C)M),
+\delta_B=\mathrm{tr}((\lambda I-C_{00})B),\qquad
+G_\lambda(B)=\delta_B-\inf_{M_{00}=B}\mathrm{tr}((\lambda I-C)M),
 ```
 
 where all extensions are feasible. Their total trace is free. A strictly negative extended pairing exists exactly when $`G_\lambda(B)\gt \delta_B`$. Both quantities scale linearly under positive rescaling of $`B`$.
 
 ## Exact joint completion
 
-Put $`F=B^{1/2}`$, $`V=\operatorname{ran}B`$. Define $`\mathcal K_B`$ as the space of maps $`T:U\to V`$ satisfying, for all $`x,y,z\in U`$,
+Put $`F=B^{1/2}`$, $`V=\mathrm{ran}\,B`$. Define $`\mathcal K_B`$ as the space of maps $`T:U\to V`$ satisfying, for all $`x,y,z\in U`$,
 
 ```math
 \langle x\wedge y,FTz\rangle-\langle x\wedge z,FTy\rangle+
@@ -77,7 +77,7 @@ There are only two new labels, so these and the old equations exhaust all constr
 
 ## A common quantity for the two sides of the transition
 
-Put $`p(M)=\operatorname{tr}(QMQ)`$ and $`L(M)=2\sum_\pm\langle f_\pm,T_\pm\rangle`$. For $`\alpha\gt 0`$ define $`D_\alpha(B)=\sup_{M_{00}=B}\{L(M)-\alpha p(M)\}`$ over feasible extensions. Zero extension and the bound $`|L(M)|\le 2(\sum_\pm\|f_\pm\|_{\rm HS}^2)^{1/2}\sqrt{p(M)}`$ show this lies in $`[0,\infty)`$. The Gram factorization in Theorem 1 gives the following formula using only old-space variables.
+Put $`p(M)=\mathrm{tr}(QMQ)`$ and $`L(M)=2\sum_\pm\langle f_\pm,T_\pm\rangle`$. For $`\alpha\gt 0`$ define $`D_\alpha(B)=\sup_{M_{00}=B}\{L(M)-\alpha p(M)\}`$ over feasible extensions. Zero extension and the bound $`|L(M)|\le 2(\sum_\pm\|f_\pm\|_{\rm HS}^2)^{1/2}\sqrt{p(M)}`$ show this lies in $`[0,\infty)`$. The Gram factorization in Theorem 1 gives the following formula using only old-space variables.
 
 ```math
 \begin{aligned} D_\alpha(B)=\sup_{T_\pm\in\mathcal K_B,\ v\in V}\bigg\{& 2\sum_\pm\langle f_\pm,T_\pm\rangle\\ &-\alpha\Big(\sum_\pm\|T_\pm\|_{\rm HS}^2+ \|v\|^2+\|\Omega(v)-K\|_*\Big)\bigg\}. \end{aligned}
@@ -90,9 +90,7 @@ Set $`d=\|QCQ\|_{\rm op}`$ and $`\ell=\max_{1\le i\le b}|\langle e_i\wedge e_{-i
 **Theorem 2.** For every feasible $`B`$, if $`\lambda\gt d+\ell`$ then
 
 ```math
-\frac{\lambda}{\lambda+\ell}\,D_\lambda(B)\ \le\
-G_\lambda(B)\ \le\
-\frac{\lambda}{\lambda-d-\ell}\,D_\lambda(B).
+\frac{\lambda}{\lambda+\ell}\,D_\lambda(B)\ \le\ G_\lambda(B)\ \le\ \frac{\lambda}{\lambda-d-\ell}\,D_\lambda(B).
 ```
 
 In particular the relative error is $`O_{A,\lambda}(1/n)`$ uniformly in $`B`$ when $`k/n\le A\lt 1`$ and $`\lambda\gt 0`$ is fixed. When $`D_\lambda(B)=0`$ the true gain is zero exactly.
@@ -103,7 +101,7 @@ In particular the relative error is $`O_{A,\lambda}(1/n)`$ uniformly in $`B`$ wh
 |2\langle P_0 Cw,P_0 Mw\rangle|\le\ell\,p(M).
 ```
 
-The remaining new energy $`\operatorname{tr}(QCQ\,QMQ)`$ lies in $`[0,d\,p(M)]`$. Subtraction in the objective therefore sandwiches the gain between $`D_{\lambda+\ell}(B)`$ and $`D_{\lambda-d-\ell}(B)`$.
+The remaining new energy $`\mathrm{tr}(QCQ\,QMQ)`$ lies in $`[0,d\,p(M)]`$. Subtraction in the objective therefore sandwiches the gain between $`D_{\lambda+\ell}(B)`$ and $`D_{\lambda-d-\ell}(B)`$.
 
 If $`0\lt \alpha\le\beta`$, scale both new coefficient directions by $`t=\alpha/\beta`$, fixing $`U`$. The exterior square preserves feasibility and the old compression. The linear pairing becomes $`tL`$, and the new trace becomes $`t^2p_1+t^4p_2`$ if $`p_1,p_2`$ were the traces on one- and two-new wedges. Since $`\beta t^2=t\alpha`$ and $`\beta t^4\le t\alpha`$, this gives $`(\alpha/\beta)D_\alpha\le D_\beta\le D_\alpha`$. Applying the comparison on either side of $`\lambda`$ proves the theorem.
 
@@ -114,11 +112,10 @@ At coefficient one assume the old band is SOS and $`d+\ell\lt 1`$. Some trace-on
 ```math
 |G_\lambda(B)-D_\lambda(B)|\le
 \frac{d(d+\ell)}{\lambda-d-\ell},\qquad
-G_\lambda(B)\gt \delta_B\ \Longrightarrow\
-\delta_B\lt \frac{\lambda d}{\lambda-\ell}.
+G_\lambda(B)\gt \delta_B\ \Longrightarrow\ \delta_B\lt \frac{\lambda d}{\lambda-\ell}.
 ```
 
-In fact $`C`$ is a Gram matrix. Factor its old and one-new columns as $`A_0,A_1`$ and put $`C_{01}=A_0^*A_1`$. Since $`\|A_1\|^2\le d`$, one has $`C_{01}C_{01}^*\preceq d C_{00}`$. Projection decreases norm, hence $`S=\sum_\pm\|f_\pm\|_{\rm HS}^2\le d\,\operatorname{tr}(C_{00}B)=d(\lambda-\delta_B)`$. Dropping the two-new and residual costs gives $`D_\lambda\le S/\lambda\le d`$, using $`\delta_B\ge0`$. Theorem 2 gives the absolute error, and $`G_\lambda\gt \delta_B`$ implies $`(\lambda-d-\ell)\delta_B\lt d(\lambda-\delta_B)`$, as asserted. In particular $`\sup_B(D_\lambda(B)-\delta_B)`$ differs from $`\sup_B(G_\lambda(B)-\delta_B)`$ by $`O_{A,\lambda}(n^{-2})`$, with both suprema over trace-one feasible old blocks. A sign separated from zero by more than the displayed absolute error decides the one-step transition.
+In fact $`C`$ is a Gram matrix. Factor its old and one-new columns as $`A_0,A_1`$ and put $`C_{01}=A_0^*A_1`$. Since $`\|A_1\|^2\le d`$, one has $`C_{01}C_{01}^*\preceq d C_{00}`$. Projection decreases norm, hence $`S=\sum_\pm\|f_\pm\|_{\rm HS}^2\le d\,\mathrm{tr}(C_{00}B)=d(\lambda-\delta_B)`$. Dropping the two-new and residual costs gives $`D_\lambda\le S/\lambda\le d`$, using $`\delta_B\ge0`$. Theorem 2 gives the absolute error, and $`G_\lambda\gt \delta_B`$ implies $`(\lambda-d-\ell)\delta_B\lt d(\lambda-\delta_B)`$, as asserted. In particular $`\sup_B(D_\lambda(B)-\delta_B)`$ differs from $`\sup_B(G_\lambda(B)-\delta_B)`$ by $`O_{A,\lambda}(n^{-2})`$, with both suprema over trace-one feasible old blocks. A sign separated from zero by more than the displayed absolute error decides the one-step transition.
 
 ## What separate projections can determine
 
@@ -194,9 +191,9 @@ In particular, the equation on $`u_1,v_1,v_2,e_+`$ gives the zero in row two, an
 M_{J_+u_1,J_-v_1}=M_{J_-u_1,J_+v_1}.
 ```
 
-The corresponding entries of $`T^*T`$ are $`0`$ and $`-\rho x^2`$. The two coordinate pairs are disjoint, so $`2|E_{rs}|\le E_{rr}+E_{ss}`$ on both pairs yields $`\operatorname{tr}E\ge2\rho x^2`$.
+The corresponding entries of $`T^*T`$ are $`0`$ and $`-\rho x^2`$. The two coordinate pairs are disjoint, so $`2|E_{rs}|\le E_{rr}+E_{ss}`$ on both pairs yields $`\mathrm{tr}\,E\ge2\rho x^2`$.
 
-The total new trace bound $`p\ge2(1+2\rho)x^2`$ is attained for every $`x`$. Set $`a_0=a_1=y=0`$, take $`E=\rho x^2 \xi\xi^*`$ for $`\xi=J_+v_1+J_-u_1`$, and set the column for the double-new wedge to zero. This is positive by its Gram factorization. The rank-one residual cancels the sole cross entry of $`T^*T`$ between the two new copies, so all remaining Plücker equations hold. Maximizing $`-4cx-2\lambda(1+2\rho)x^2`$ gives $`D_\lambda`$. Theorem 2 and the displayed bounds for $`g_1`$ prove the uniform ratio. For the three coordinate wedges $`\operatorname{tr}(C_{00}B)\le1/(n-k)`$ uniformly in the weights. At coefficient one their old deficits tend to one.
+The total new trace bound $`p\ge2(1+2\rho)x^2`$ is attained for every $`x`$. Set $`a_0=a_1=y=0`$, take $`E=\rho x^2 \xi\xi^*`$ for $`\xi=J_+v_1+J_-u_1`$, and set the column for the double-new wedge to zero. This is positive by its Gram factorization. The rank-one residual cancels the sole cross entry of $`T^*T`$ between the two new copies, so all remaining Plücker equations hold. Maximizing $`-4cx-2\lambda(1+2\rho)x^2`$ gives $`D_\lambda`$. Theorem 2 and the displayed bounds for $`g_1`$ prove the uniform ratio. For the three coordinate wedges $`\mathrm{tr}(C_{00}B)\le1/(n-k)`$ uniformly in the weights. At coefficient one their old deficits tend to one.
 
 ## Interval-supported examples at the one-step scale
 
@@ -217,15 +214,14 @@ Let $`N=2L+1`$. Each supporting term in $`c_n`$ is multiplied by $`1/(\sqrt3N^{3
 ```math
 \frac{\min(\eta,1-A)}{\sqrt3 n}\,
 \frac{(2\lfloor L/2\rfloor+1)^2}{N^{3/2}}
-\ \le\ c_n\ \le\
-\frac{\sqrt N}{\sqrt3(1-A)^2n}.
+\ \le\ c_n\ \le\ \frac{\sqrt N}{\sqrt3(1-A)^2n}.
 ```
 
 In particular $`c_n^2`$ is of order $`1/n`$ for fixed $`r`$. The exact auxiliary joint gain is $`2c_n^2/(3\lambda)`$. The true joint gain is asymptotic to this auxiliary value, so the completion cost changes the leading term even at the scale $`1/n`$.
 
 For any fixed positive weight ratio $`\rho`$, the same proof multiplies $`c_n`$ by $`\sqrt{3w}`$. Thus each interior limiting gain ratio above is attained with both gains of order $`1/n`$.
 
-Each old wedge $`z_i`$ has a product support in the positive and negative magnitudes. At any fixed lag its support contains at most $`N`$ pairs. The absolute row and column sums of the normalized Gram restricted to that product support are at most $`N/[(1-A)^2n]`$. Since each $`z_i`$ has norm one, averaging their objectives bounds $`\operatorname{tr}(C_{00}B)`$ by the same quantity. For example, take $`r\lt (1-A)^2/12`$ in addition to the preceding restrictions. Then for large $`n`$ the old objective is below $`1/4`$. Thus the obstruction occurs uniformly at proportional bandwidths but the exhibited blocks stay away from unit optimality.
+Each old wedge $`z_i`$ has a product support in the positive and negative magnitudes. At any fixed lag its support contains at most $`N`$ pairs. The absolute row and column sums of the normalized Gram restricted to that product support are at most $`N/[(1-A)^2n]`$. Since each $`z_i`$ has norm one, averaging their objectives bounds $`\mathrm{tr}(C_{00}B)`$ by the same quantity. For example, take $`r\lt (1-A)^2/12`$ in addition to the preceding restrictions. Then for large $`n`$ the old objective is below $`1/4`$. Thus the obstruction occurs uniformly at proportional bandwidths but the exhibited blocks stay away from unit optimality.
 
 If $`a\gt 1/2`$, we can also require $`j_*\gt 1/2`$ and $`r\lt j_*-1/2`$. Then every contributing old mixed pair has both magnitudes bounded away from $`n/2`$ on its upper side. In each common-lag interaction the old sum $`i+t`$ is strictly greater than $`n`$ by a fixed fraction of $`n`$. The part of the reflected correlation at and immediately below the fold therefore vanishes, while the completion cost still affects the term of order $`1/n`$.
 

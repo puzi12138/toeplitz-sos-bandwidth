@@ -8,7 +8,7 @@
 
 ## 最优对偶与滞后积分
 
-令 $`I_a=[-a,a]`$，$`V_a=L^2(I_a;\mathbb R)`$，$`\omega_s=1-|s|`$。把 $`f\in V_a`$ 零延拓，令 $`T_f`$ 为 $`L^2(0,1)`$ 上核为 $`f(r-t)/\sqrt{\omega_{r-t}}`$ 的积分算子。$`\gamma(a)`$ 是使 $`\lambda\|f\wedge g\|^2-\|[T_f,T_g]\|_{\rm HS}^2/2`$ 在每个有限维实系数子空间上均为实多项式平方和的最小 $`\lambda`$。若 $`C_a`$ 为半交换子平方范数的自然 Gram 算子，则 $`\gamma(a)`$ 等于 $`\operatorname{tr}(C_a B)`$ 的上确界，其中 $`B`$ 遍历迹一半正定迹类对偶，其与所有在可分解楔上恒为零的有界 Gram 关系的迹配对均为零。这包含全部 Plücker 关系。[连续变分定理](https://github.com/puzi12138/math-research/blob/fe8c9095741569eaac181cf0b435b663b1ca1d0f/proofs/toeplitz-sos-bandwidth-limit.zh-CN.md)
+令 $`I_a=[-a,a]`$，$`V_a=L^2(I_a;\mathbb R)`$，$`\omega_s=1-|s|`$。把 $`f\in V_a`$ 零延拓，令 $`T_f`$ 为 $`L^2(0,1)`$ 上核为 $`f(r-t)/\sqrt{\omega_{r-t}}`$ 的积分算子。$`\gamma(a)`$ 是使 $`\lambda\|f\wedge g\|^2-\|[T_f,T_g]\|_{\rm HS}^2/2`$ 在每个有限维实系数子空间上均为实多项式平方和的最小 $`\lambda`$。若 $`C_a`$ 为半交换子平方范数的自然 Gram 算子，则 $`\gamma(a)`$ 等于 $`\mathrm{tr}(C_a B)`$ 的上确界，其中 $`B`$ 遍历迹一半正定迹类对偶，其与所有在可分解楔上恒为零的有界 Gram 关系的迹配对均为零。这包含全部 Plücker 关系。[连续变分定理](https://github.com/puzi12138/math-research/blob/fe8c9095741569eaac181cf0b435b663b1ca1d0f/proofs/toeplitz-sos-bandwidth-limit.zh-CN.md)
 
 固定 $`0\lt a\lt 1`$，设 $`B`$ 达到正最优值 $`\lambda=\gamma(a)`$。在单位水平及其邻域已知最优值可达。写 $`B=\sum_j z_jz_j^*`$，用列向量值反对称核 $`Z(s,t)=(z_j(s,t))_j`$ 表示因子。采用 $`f\wedge g\mapsto(f\otimes g-g\otimes f)/\sqrt2`$ 的等距归一化，故 $`\|Z\|_2=1`$。在固定的较大区间 $`I_A`$（$`A\lt 1`$）中令 $`W=C_A Z`$，其中 $`C_A`$ 逐列作用。前稿的秩一系数变分给出行方程：$`\lambda Z(s,\cdot)`$ 是 $`W(s,\cdot)`$ 到旧行闭线性张成上的正交投影。$`W`$ 的行在 $`I_A`$ 上、$`Z`$ 的行在闭旧带上具有连续的 $`L^2`$ 代表，且
 
@@ -144,11 +144,11 @@ K(s,t,u,v)=
 
 这里 $`s\gt 0\gt t`$ 时 $`\sigma(s,t)=1`$，$`t\gt 0\gt s`$ 时为 $`-1`$，其余为零。记 $`\kappa=\|K\|_{L^\infty([-A,A]^4)}\lt \infty`$。可行对偶指正迹类算子，并且与每个在可分解楔上恒为零的有界自伴 Gram 关系迹配对为零。
 
-**命题。** 固定 $`\lambda\gt 0`$。设旧带上的 $`B`$ 是可行对偶，且 $`\operatorname{tr}((\lambda I-C_{00})B)=0`$，其中 $`C_{00}=P_0C|_{X_0}`$。假设对每个单位向量 $`e\in W`$，在 $`\bigwedge^2(U\oplus\mathbb R e)`$ 上以 $`B`$ 为旧块的所有可行对偶，在乘子 $`\lambda`$ 处的配对均非负。则在整个扩张空间上，以 $`B`$ 为旧块的每个可行对偶 $`M`$ 均满足
+**命题。** 固定 $`\lambda\gt 0`$。设旧带上的 $`B`$ 是可行对偶，且 $`\mathrm{tr}((\lambda I-C_{00})B)=0`$，其中 $`C_{00}=P_0C|_{X_0}`$。假设对每个单位向量 $`e\in W`$，在 $`\bigwedge^2(U\oplus\mathbb R e)`$ 上以 $`B`$ 为旧块的所有可行对偶，在乘子 $`\lambda`$ 处的配对均非负。则在整个扩张空间上，以 $`B`$ 为旧块的每个可行对偶 $`M`$ 均满足
 
 ```math
-\operatorname{tr}((\lambda I-C)M)
-\ \ge\ (\lambda-4\kappa |S|)\operatorname{tr}(QMQ).
+\mathrm{tr}((\lambda I-C)M)
+\ \ge\ (\lambda-4\kappa |S|)\mathrm{tr}(QMQ).
 ```
 
 因此当 $`4\kappa |S|\lt \lambda`$ 时，存在以 $`B`$ 为旧块且配对为负的全外带扩张，当且仅当存在这样的单方向扩张。在命题的非负假设下，$`B`$ 的零延拓是唯一配对为零的可行扩张。
@@ -156,13 +156,13 @@ K(s,t,u,v)=
 **证明。** 对单位向量 $`e\in W`$，令 $`J_e:U\to X_1`$ 为 $`f\mapsto f\wedge e`$。将 $`M`$ 压缩到 $`X_0\oplus J_eU`$。由于消失关系沿系数投影的外平方拉回后，仍在可分解楔上消失，这给出一个以 $`B`$ 为旧块的可行单方向扩张。现在乘该新增方向以任意实数 $`r`$，并保持旧系数。所得对偶仍可行，其配对是常数项为零的 $`r`$ 的二次多项式。该式对一切实 $`r`$ 非负，故一次项系数为零。该系数为
 
 ```math
--2\,\operatorname{tr}_U\big(J_e^*P_1CP_0MP_1J_e\big).
+-2\,\mathrm{tr}_U\big(J_e^*P_1CP_0MP_1J_e\big).
 ```
 
 取 $`W`$ 的一组正交归一基 $`(e_j)`$。由于 $`X_1`$ 上的 $`P_1CP_0MP_1`$ 是迹类算子，它的迹等于在相互正交的 $`J_{e_j}U`$ 上的对角块迹之和。因此
 
 ```math
-\operatorname{tr}\big((P_0CP_1+P_1CP_0)M\big)=0.
+\mathrm{tr}\big((P_0CP_1+P_1CP_0)M\big)=0.
 ```
 
 在固定和纤维 $`s+t=d`$ 上，$`Q`$ 只保留 $`s\in S`$ 或 $`d-s\in S`$ 的位置。每行每列的积分长度至多为 $`2|S|`$。由纤维上的 Schur 判据，$`\|QCQ\|\le2\kappa |S|`$。
@@ -183,21 +183,21 @@ K(s,t,u,v)g(t,v)\,dt.
 
 因 $`K(t,s,v,u)=K(s,t,u,v)`$，该算子自伴。对于 $`d=s-u`$，算子把输入纤维 $`t-v=-d`$ 映到输出纤维 $`s-u=d`$。在这些纤维上，固定其中一个坐标便确定另一个坐标，且新增坐标须落在 $`S`$，所以行、列积分长度均至多为 $`|S|`$。映射 $`d\mapsto-d`$ 保持 Lebesgue 测度。再用 Schur 判据得 $`\|T\|\le2\kappa |S|`$。
 
-先对有界系数建立上述等式。各项算子有界，再由稠密性将等式推广到所有可分解楔。因此等式给出一个有界消失关系，$`M`$ 与其迹配对为零。从而 $`P_0CP_2+P_2CP_0`$ 的配对等于 $`\operatorname{tr}(TP_1MP_1)`$。旧块的亏量为零，单个新增标签的跨块配对已经消失。利用 $`M\succeq0`$ 得
+先对有界系数建立上述等式。各项算子有界，再由稠密性将等式推广到所有可分解楔。因此等式给出一个有界消失关系，$`M`$ 与其迹配对为零。从而 $`P_0CP_2+P_2CP_0`$ 的配对等于 $`\mathrm{tr}(TP_1MP_1)`$。旧块的亏量为零，单个新增标签的跨块配对已经消失。利用 $`M\succeq0`$ 得
 
 ```math
-\begin{aligned} \operatorname{tr}((\lambda I-C)M) &=\lambda\operatorname{tr}(QMQ) -\operatorname{tr}(QCQ\,QMQ)-\operatorname{tr}(TP_1MP_1)\\ &\ge(\lambda-4\kappa |S|)\operatorname{tr}(QMQ). \end{aligned}
+\begin{aligned} \mathrm{tr}((\lambda I-C)M) &=\lambda\mathrm{tr}(QMQ) -\mathrm{tr}(QCQ\,QMQ)-\mathrm{tr}(TP_1MP_1)\\ &\ge(\lambda-4\kappa |S|)\mathrm{tr}(QMQ). \end{aligned}
 ```
 
 若最后的系数严格为正，配对为零便迫使 $`QMQ=0`$。由 $`M`$ 的正性，相应的非对角块也为零。反过来，配对为负的单方向扩张按零延拓即为全外带扩张，完成等价性的证明。
 
 命题始终固定同一个旧块 $`B`$。较宽带上的最优对偶可能改变它在旧系数上的压缩。因此即使对每个旧带精确最优对偶都应用此命题，仍需处理由近最优旧块产生的增益。证明使用每个允许的单方向非对角块的迹配对为零。即使上述配对均为零，$`BC_{01}`$ 仍可能非零，其中 $`C_{01}=P_0C|_{X_1}`$。
 
-例如取旧带 $`O=[-0.90,0.90]`$，外带 $`S=(-0.93,-0.90)\cup(0.90,0.93)`$。选两个光滑非负的原始剖面，其支撑分别围绕正侧绝对值 $`0.75`$ 与负侧绝对值 $`0.65`$，支撑半径均为 $`0.01`$，且在中心附近严格为正。记相应归一化剖面为 $`f_+,g_-`$，令 $`B`$ 为可分解楔 $`z=f_+\wedge g_-`$ 的迹一秩一对偶。它的混合原始滞后积分在 $`0.10`$ 邻域严格为正，在 $`[0.08,0.12]`$ 外为零。若一个输出标签在外带，则其绝对值超过 $`0.90`$，混合核的长度由输出决定。相应输出为一个标量乘原始滞后积分。若另一个输出取旧系数支撑中的异号标签，其滞后均在 $`[0.08,0.12]`$ 外。记 $`U_0=\operatorname{span}\{f_+,g_-\}`$。由于可行扩张的正性，任意单方向非对角块 $`L:U\to X_0`$ 的值域在 $`\bigwedge^2 U_0`$ 中。用 $`p,q\in U_0`$、$`r\in U_0^\perp`$ 和新增方向检验同一个 Plücker 关系，得 $`\langle p\wedge q,Lr\rangle=0`$，故 $`Lr=0`$。这就证明所有允许的耦合均为零。但可以取外带的正标签 $`s`$ 接近 $`0.92`$，再取旧带的负标签，其绝对值 $`t`$ 接近 $`s-0.10`$，这时滞后在严格正的区域。故 $`P_1Cz\ne0`$，也即 $`BC_{01}\ne0`$。该例的可行对偶目标低于一。
+例如取旧带 $`O=[-0.90,0.90]`$，外带 $`S=(-0.93,-0.90)\cup(0.90,0.93)`$。选两个光滑非负的原始剖面，其支撑分别围绕正侧绝对值 $`0.75`$ 与负侧绝对值 $`0.65`$，支撑半径均为 $`0.01`$，且在中心附近严格为正。记相应归一化剖面为 $`f_+,g_-`$，令 $`B`$ 为可分解楔 $`z=f_+\wedge g_-`$ 的迹一秩一对偶。它的混合原始滞后积分在 $`0.10`$ 邻域严格为正，在 $`[0.08,0.12]`$ 外为零。若一个输出标签在外带，则其绝对值超过 $`0.90`$，混合核的长度由输出决定。相应输出为一个标量乘原始滞后积分。若另一个输出取旧系数支撑中的异号标签，其滞后均在 $`[0.08,0.12]`$ 外。记 $`U_0=\mathrm{span}\{f_+,g_-\}`$。由于可行扩张的正性，任意单方向非对角块 $`L:U\to X_0`$ 的值域在 $`\bigwedge^2 U_0`$ 中。用 $`p,q\in U_0`$、$`r\in U_0^\perp`$ 和新增方向检验同一个 Plücker 关系，得 $`\langle p\wedge q,Lr\rangle=0`$，故 $`Lr=0`$。这就证明所有允许的耦合均为零。但可以取外带的正标签 $`s`$ 接近 $`0.92`$，再取旧带的负标签，其绝对值 $`t`$ 接近 $`s-0.10`$，这时滞后在严格正的区域。故 $`P_1Cz\ne0`$，也即 $`BC_{01}\ne0`$。该例的可行对偶目标低于一。
 
 ## 允许旧压缩块改变的定量检验
 
-沿用上一节的分解，现取任意可行旧迹类块 $`B`$。记 $`\delta=\operatorname{tr}((\lambda I-C_{00})B)`$，$`J_eu=u\wedge e`$。令 $`\mathcal K_B`$ 为所有满足下式的 Hilbert–Schmidt 映射 $`T:U\to(\ker B)^\perp\subset X_0`$ 组成的闭子空间：
+沿用上一节的分解，现取任意可行旧迹类块 $`B`$。记 $`\delta=\mathrm{tr}((\lambda I-C_{00})B)`$，$`J_eu=u\wedge e`$。令 $`\mathcal K_B`$ 为所有满足下式的 Hilbert–Schmidt 映射 $`T:U\to(\ker B)^\perp\subset X_0`$ 组成的闭子空间：
 
 ```math
 \langle x\wedge y,B^{1/2}Tz\rangle-\langle x\wedge z,B^{1/2}Ty\rangle+
@@ -206,15 +206,14 @@ K(s,t,u,v)g(t,v)\,dt.
 
 在新增系数空间上定义取值于 $`\mathcal K_B`$ 的线性算子 $`\mathcal P_B e=\Pi_{\mathcal K_B}(B^{1/2}P_0C J_e)`$。它是 Hilbert–Schmidt 算子，因为对 $`W`$ 的正交归一基求和，投影前的 Hilbert–Schmidt 范数平方之和为 $`\|B^{1/2}P_0CP_1\|_{\rm HS}^2`$。
 
-**命题。** 记 $`m(B)`$ 为所有旧块为 $`B`$ 的可行扩张中 $`\operatorname{tr}((\lambda I-C)M)`$ 的下确界。若 $`\lambda\gt 4\kappa|S|`$，则
+**命题。** 记 $`m(B)`$ 为所有旧块为 $`B`$ 的可行扩张中 $`\mathrm{tr}((\lambda I-C)M)`$ 的下确界。若 $`\lambda\gt 4\kappa|S|`$，则
 
 ```math
 \delta-\frac{\|\mathcal P_B\|_{\rm HS}^2}{\lambda-4\kappa|S|}
-\ \le\ m(B)\ \le\
-\delta-\frac{\|\mathcal P_B\|_{\rm op}^2}{\lambda}.
+\ \le\ m(B)\ \le\ \delta-\frac{\|\mathcal P_B\|_{\rm op}^2}{\lambda}.
 ```
 
-任一正的完成都有 $`P_0MP_1=B^{1/2}T`$，其中 $`T:X_1\to(\ker B)^\perp`$ 且 $`\|T\|_{\rm HS}^2\le\operatorname{tr}(P_1MP_1)`$。由块正性的 Cauchy–Schwarz 不等式，在 $`B^{1/2}`$ 的像上表示泛函 $`\langle v,P_0MP_1w\rangle`$ 即得。带三个旧系数和一个 $`e`$ 的 Plücker 关系给出 $`TJ_e\in\mathcal K_B`$。在 $`W`$ 的正交归一基上求和，旧块和含一个新系数的块之间的交叉配对绝对值至多为 $`2\|\mathcal P_B\|_{\rm HS}\sqrt{\operatorname{tr}(P_1MP_1)}`$。对其余块使用上一节的两个 Schur 界，并对 $`\sqrt{\operatorname{tr}(QMQ)}`$ 配方，得到下界。
+任一正的完成都有 $`P_0MP_1=B^{1/2}T`$，其中 $`T:X_1\to(\ker B)^\perp`$ 且 $`\|T\|_{\rm HS}^2\le\mathrm{tr}(P_1MP_1)`$。由块正性的 Cauchy–Schwarz 不等式，在 $`B^{1/2}`$ 的像上表示泛函 $`\langle v,P_0MP_1w\rangle`$ 即得。带三个旧系数和一个 $`e`$ 的 Plücker 关系给出 $`TJ_e\in\mathcal K_B`$。在 $`W`$ 的正交归一基上求和，旧块和含一个新系数的块之间的交叉配对绝对值至多为 $`2\|\mathcal P_B\|_{\rm HS}\sqrt{\mathrm{tr}(P_1MP_1)}`$。对其余块使用上一节的两个 Schur 界，并对 $`\sqrt{\mathrm{tr}(QMQ)}`$ 配方，得到下界。
 
 为证上界，给定单位向量 $`e`$，在 $`X_0\oplus J_eU`$ 中取非对角块 $`B^{1/2}T_e`$、新对角块 $`T_e^*T_e`$，其中 $`T_e=\mathcal P_B e/\lambda`$。因子分解给出正性。只加一个方向时，上式的三旧一新关系就是全部新增的 Plücker 约束，这可在每个有限系数压缩上用四标签关系核实。交换子的新对角块给出非负能量，故该扩张的配对至多为 $`\delta-\|\mathcal P_Be\|_{\rm HS}^2/\lambda`$。再对 $`e`$ 取上确界即得。
 

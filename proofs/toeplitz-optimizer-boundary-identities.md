@@ -8,7 +8,7 @@ Let $`\gamma(a)`$ be the continuous sum-of-squares multiplier for real Toeplitz 
 
 ## The optimizer and its two lag integrals
 
-Set $`I_a=[-a,a]`$, $`V_a=L^2(I_a;\mathbb R)`$ and $`\omega_s=1-|s|`$. For $`f\in V_a`$, extended by zero, form the Hilbert–Schmidt operator $`T_f`$ on $`L^2(0,1)`$ with kernel $`f(r-t)/\sqrt{\omega_{r-t}}`$. The multiplier $`\gamma(a)`$ is the least $`\lambda`$ for which $`\lambda\|f\wedge g\|^2-\|[T_f,T_g]\|_{\rm HS}^2/2`$ is SOS on every finite-dimensional real coefficient subspace. It is the supremum of $`\operatorname{tr}(C_a B)`$ on positive trace-one wedge operators $`B`$ annihilating all bounded Gram relations that vanish on simple wedges. Here $`C_a`$ is the natural half-commutator Gram. This optimization tests all Plücker relations. [Continuum variational theorem](https://github.com/puzi12138/math-research/blob/fe8c9095741569eaac181cf0b435b663b1ca1d0f/proofs/toeplitz-sos-bandwidth-limit.md)
+Set $`I_a=[-a,a]`$, $`V_a=L^2(I_a;\mathbb R)`$ and $`\omega_s=1-|s|`$. For $`f\in V_a`$, extended by zero, form the Hilbert–Schmidt operator $`T_f`$ on $`L^2(0,1)`$ with kernel $`f(r-t)/\sqrt{\omega_{r-t}}`$. The multiplier $`\gamma(a)`$ is the least $`\lambda`$ for which $`\lambda\|f\wedge g\|^2-\|[T_f,T_g]\|_{\rm HS}^2/2`$ is SOS on every finite-dimensional real coefficient subspace. It is the supremum of $`\mathrm{tr}(C_a B)`$ on positive trace-one wedge operators $`B`$ annihilating all bounded Gram relations that vanish on simple wedges. Here $`C_a`$ is the natural half-commutator Gram. This optimization tests all Plücker relations. [Continuum variational theorem](https://github.com/puzi12138/math-research/blob/fe8c9095741569eaac181cf0b435b663b1ca1d0f/proofs/toeplitz-sos-bandwidth-limit.md)
 
 Take $`0\lt a\lt 1`$ and any such dual attaining $`\lambda=\gamma(a)\gt 0`$. Attainment is known throughout a neighborhood of height one, in particular at every $`a`$ with $`\gamma(a)=1`$. Factor $`B=\sum_j z_jz_j^*`$ and represent its columns as the vector-valued antisymmetric tensor $`Z(s,t)=(z_j(s,t))_j`$. The isometry sends $`f\wedge g`$ to $`(f\otimes g-g\otimes f)/\sqrt2`$, so $`\|Z\|_2^2=1`$. Work in a fixed larger interval $`I_A`$ with $`A\lt 1`$. Write $`W=C_A Z`$, with the identity acting on the column index. The row variational equation gives continuous representatives of $`W(s,\cdot)`$ on $`I_A`$ and $`Z(s,\cdot)`$ on the closed old band, satisfying $`\langle W(s,\cdot),Z(s,\cdot)\rangle=\lambda m_B(s)`$, where $`m_B(s)=\|Z(s,\cdot)\|^2`$. More precisely $`\lambda Z(s,\cdot)`$ is the orthogonal projection of $`W(s,\cdot)`$ onto the closed span of the old rows. This follows by varying the coefficients by arbitrary rank-one maps. The row map $`Z\mapsto C_AZ`$ is bounded from tensor $`L^2`$ into continuous $`L^2`$ rows. The kernel numerator is at most $`|s|`$, so the same fiberwise Cauchy–Schwarz bound yields $`\|Z(s,\cdot)\|\le C_{A,\lambda}|s|`$. [Row equation and boundary variation](toeplitz-bandwidth-shape.md)
 
@@ -143,11 +143,11 @@ K(s,t,u,v)=
 
 The sign $`\sigma(s,t)`$ is $`1`$ for $`s\gt 0\gt t`$, $`-1`$ for $`t\gt 0\gt s`$, and zero otherwise. In particular $`K`$ is bounded by $`\kappa=\|K\|_{L^\infty([-A,A]^4)}`$. A feasible dual is a positive trace-class operator annihilating in trace pairing every bounded self-adjoint Gram relation that vanishes on each simple wedge.
 
-**Proposition.** Fix $`\lambda\gt 0`$ and a feasible old dual $`B`$ with $`\operatorname{tr}((\lambda I-C_{00})B)=0`$, where $`C_{00}=P_0C|_{X_0}`$. Suppose that for each unit $`e\in W`$, the coefficient-$`\lambda`$ pairing is nonnegative on every feasible dual on $`\bigwedge^2(U\oplus\mathbb R e)`$ whose leading block is exactly $`B`$. Then every feasible dual $`M`$ on the full enlarged space whose leading block is $`B`$ satisfies
+**Proposition.** Fix $`\lambda\gt 0`$ and a feasible old dual $`B`$ with $`\mathrm{tr}((\lambda I-C_{00})B)=0`$, where $`C_{00}=P_0C|_{X_0}`$. Suppose that for each unit $`e\in W`$, the coefficient-$`\lambda`$ pairing is nonnegative on every feasible dual on $`\bigwedge^2(U\oplus\mathbb R e)`$ whose leading block is exactly $`B`$. Then every feasible dual $`M`$ on the full enlarged space whose leading block is $`B`$ satisfies
 
 ```math
-\operatorname{tr}((\lambda I-C)M)
-\ \ge\ (\lambda-4\kappa |S|)\operatorname{tr}(QMQ).
+\mathrm{tr}((\lambda I-C)M)
+\ \ge\ (\lambda-4\kappa |S|)\mathrm{tr}(QMQ).
 ```
 
 Consequently, whenever $`4\kappa |S|\lt \lambda`$, a negative pairing with leading block $`B`$ exists on the full enlarged space if and only if one exists on a single-direction extension of $`U`$. Under the nonnegativity assumption, zero extension of $`B`$ is the unique feasible $`M`$ with that leading block and zero pairing for such an $`S`$.
@@ -155,13 +155,13 @@ Consequently, whenever $`4\kappa |S|\lt \lambda`$, a negative pairing with leadi
 **Proof.** Let $`J_e:U\to X_1`$ send $`f`$ to $`f\wedge e`$. Compress $`M`$ to $`X_0\oplus J_eU`$. This is a feasible one-direction extension with leading block $`B`$, because pulling a relation back by the exterior square of the coefficient projection preserves its vanishing on simple wedges. Now multiply the new coefficient direction $`e`$ by any real $`r`$ and keep the old coefficients fixed. The resulting pushforward is still feasible. Its pairing is a polynomial in $`r`$ with zero constant term. Nonnegativity for all real $`r`$ forces its linear coefficient to vanish. This coefficient is
 
 ```math
--2\,\operatorname{tr}_{U}\big(J_e^*P_1CP_0MP_1J_e\big).
+-2\,\mathrm{tr}_{U}\big(J_e^*P_1CP_0MP_1J_e\big).
 ```
 
 Choose an orthonormal basis $`(e_j)`$ of $`W`$. The operator $`P_1CP_0MP_1`$ on $`X_1`$ is trace class. Summing its diagonal trace over the orthogonal spaces $`J_{e_j}U`$ therefore gives
 
 ```math
-\operatorname{tr}\big((P_0CP_1+P_1CP_0)M\big)=0 .
+\mathrm{tr}\big((P_0CP_1+P_1CP_0)M\big)=0 .
 ```
 
 On a fiber $`s+t=d`$, the projection $`Q`$ retains $`s`$ only when either $`s\in S`$ or $`d-s\in S`$. This limits the length of each compressed row and column to $`2|S|`$, even before imposing $`s,d-s\in O\cup S`$. The fiberwise Schur estimate yields $`\|QCQ\|\le 2\kappa |S|`$.
@@ -181,21 +181,21 @@ with $`v=s+t-u`$. The factor two from the two cross blocks cancels the two tenso
 
 The operator is self-adjoint since $`K(t,s,v,u)=K(s,t,u,v)`$. For $`d=s-u`$ it maps the input fiber $`t-v=-d`$ into the output fiber $`s-u=d`$. In these coordinates each row and column ranges over a set of length at most $`|S|`$. Indeed either coordinate is determined by the other, and the new coordinate must be in $`S`$. The map $`d\mapsto-d`$ preserves Lebesgue measure. Schur on the paired fibers yields $`\|T\|\le2\kappa |S|`$.
 
-This calculation first holds for bounded coefficient functions. All operators in the equality are bounded, so the equality extends to all simple wedges by density. It therefore defines a bounded vanishing Gram relation, which $`M`$ annihilates. Thus its pairing with $`P_0CP_2+P_2CP_0`$ is $`\operatorname{tr}(T P_1MP_1)`$. The old block has zero deficit, and the first cross pairing vanished. Since $`M\succeq0`$, we obtain
+This calculation first holds for bounded coefficient functions. All operators in the equality are bounded, so the equality extends to all simple wedges by density. It therefore defines a bounded vanishing Gram relation, which $`M`$ annihilates. Thus its pairing with $`P_0CP_2+P_2CP_0`$ is $`\mathrm{tr}(T P_1MP_1)`$. The old block has zero deficit, and the first cross pairing vanished. Since $`M\succeq0`$, we obtain
 
 ```math
-\begin{aligned} \operatorname{tr}((\lambda I-C)M) &=\lambda\operatorname{tr}(QMQ) -\operatorname{tr}(QCQ\,QMQ)-\operatorname{tr}(TP_1MP_1)\\ &\ge(\lambda-4\kappa |S|)\operatorname{tr}(QMQ). \end{aligned}
+\begin{aligned} \mathrm{tr}((\lambda I-C)M) &=\lambda\mathrm{tr}(QMQ) -\mathrm{tr}(QCQ\,QMQ)-\mathrm{tr}(TP_1MP_1)\\ &\ge(\lambda-4\kappa |S|)\mathrm{tr}(QMQ). \end{aligned}
 ```
 
 If the last coefficient is positive, equality with zero forces $`QMQ=0`$. Positivity of $`M`$ then forces the associated off-diagonal blocks to be zero. The other implication in the negative-pairing equivalence follows by zero extending a single-direction witness. This completes the proof.
 
 The proposition concerns extensions with the same leading $`B`$. An optimizer on the larger band may have a different old compression. In particular, applying the proposition only at exact old optimizers leaves open gains mediated by near-optimal old blocks. The proof uses vanishing trace pairings against admissible one-direction blocks. Even when all those pairings vanish, $`BC_{01}`$ can be nonzero, where $`C_{01}=P_0C|_{X_1}`$.
 
-To see the latter distinction, choose old band $`O=[-0.90,0.90]`$, added set $`S=(-0.93,-0.90)\cup(0.90,0.93)`$ and smooth nonnegative raw profiles supported near magnitudes $`0.75`$ on the positive side and $`0.65`$ on the negative side, both with support radius $`0.01`$ and positive in a neighborhood of their centers. Let the corresponding normalized real profiles be $`f_+`$ and $`g_-`$, and let $`B`$ be the normalized rank-one dual of the simple wedge $`z=f_+\wedge g_-`$. Its raw mixed lag integral is nonzero near lag $`0.10`$ and vanishes outside $`[0.08,0.12]`$. For an output with one label in $`S`$, the length in $`K`$ is determined by the output, since the new magnitude exceeds $`0.90`$ and all input magnitudes lie in the two indicated intervals. The mixed output thus factors as a scalar times the raw lag integral. Every such output paired with an active old label of the opposite sign has lag outside $`[0.08,0.12]`$. Set $`U_0=\operatorname{span}\{f_+,g_-\}`$. Positivity of a one-direction extension puts its old-to-new block $`L:U\to X_0`$ in $`\bigwedge^2U_0`$. Testing the Plücker relation with $`p,q\in U_0`$, $`r\in U_0^\perp`$, and the new direction gives $`\langle p\wedge q,Lr\rangle=0`$, so $`Lr=0`$. This proves every admissible coupling vanishes. However, for a new positive output $`s`$ near $`0.92`$ and an old negative output of magnitude $`t`$ near $`s-0.10`$, the lag belongs to the region of strict positivity. Thus $`P_1Cz\ne0`$, and $`BC_{01}\ne0`$. This example uses a feasible dual below level one.
+To see the latter distinction, choose old band $`O=[-0.90,0.90]`$, added set $`S=(-0.93,-0.90)\cup(0.90,0.93)`$ and smooth nonnegative raw profiles supported near magnitudes $`0.75`$ on the positive side and $`0.65`$ on the negative side, both with support radius $`0.01`$ and positive in a neighborhood of their centers. Let the corresponding normalized real profiles be $`f_+`$ and $`g_-`$, and let $`B`$ be the normalized rank-one dual of the simple wedge $`z=f_+\wedge g_-`$. Its raw mixed lag integral is nonzero near lag $`0.10`$ and vanishes outside $`[0.08,0.12]`$. For an output with one label in $`S`$, the length in $`K`$ is determined by the output, since the new magnitude exceeds $`0.90`$ and all input magnitudes lie in the two indicated intervals. The mixed output thus factors as a scalar times the raw lag integral. Every such output paired with an active old label of the opposite sign has lag outside $`[0.08,0.12]`$. Set $`U_0=\mathrm{span}\{f_+,g_-\}`$. Positivity of a one-direction extension puts its old-to-new block $`L:U\to X_0`$ in $`\bigwedge^2U_0`$. Testing the Plücker relation with $`p,q\in U_0`$, $`r\in U_0^\perp`$, and the new direction gives $`\langle p\wedge q,Lr\rangle=0`$, so $`Lr=0`$. This proves every admissible coupling vanishes. However, for a new positive output $`s`$ near $`0.92`$ and an old negative output of magnitude $`t`$ near $`s-0.10`$, the lag belongs to the region of strict positivity. Thus $`P_1Cz\ne0`$, and $`BC_{01}\ne0`$. This example uses a feasible dual below level one.
 
 ## Allowing the old compression to change
 
-There is a quantitative test for the remaining case. Keep the preceding decomposition and let $`B`$ be any feasible old trace-class block. Write $`\delta=\operatorname{tr}((\lambda I-C_{00})B)`$, $`J_e u=u\wedge e`$, and let $`\mathcal K_B`$ consist of Hilbert–Schmidt maps $`T:U\to(\ker B)^\perp\subset X_0`$ satisfying
+There is a quantitative test for the remaining case. Keep the preceding decomposition and let $`B`$ be any feasible old trace-class block. Write $`\delta=\mathrm{tr}((\lambda I-C_{00})B)`$, $`J_e u=u\wedge e`$, and let $`\mathcal K_B`$ consist of Hilbert–Schmidt maps $`T:U\to(\ker B)^\perp\subset X_0`$ satisfying
 
 ```math
 \langle x\wedge y,B^{1/2}Tz\rangle-\langle x\wedge z,B^{1/2}Ty\rangle+
@@ -204,15 +204,14 @@ There is a quantitative test for the remaining case. Keep the preceding decompos
 
 This is a closed subspace. Define the linear operator on the added coefficient space by $`\mathcal P_B e=\Pi_{\mathcal K_B}(B^{1/2}P_0C J_e)`$, with values in $`\mathcal K_B`$. It is Hilbert–Schmidt, since the sum of the squares of the unprojected Hilbert–Schmidt norms over an orthonormal basis of $`W`$ is $`\|B^{1/2}P_0CP_1\|_{\rm HS}^2`$.
 
-**Proposition.** Let $`m(B)`$ be the infimum of $`\operatorname{tr}((\lambda I-C)M)`$ over feasible extensions with leading block $`B`$. For $`\lambda\gt 4\kappa|S|`$,
+**Proposition.** Let $`m(B)`$ be the infimum of $`\mathrm{tr}((\lambda I-C)M)`$ over feasible extensions with leading block $`B`$. For $`\lambda\gt 4\kappa|S|`$,
 
 ```math
 \delta-\frac{\|\mathcal P_B\|_{\rm HS}^2}{\lambda-4\kappa|S|}
-\ \le\ m(B)\ \le\
-\delta-\frac{\|\mathcal P_B\|_{\rm op}^2}{\lambda}.
+\ \le\ m(B)\ \le\ \delta-\frac{\|\mathcal P_B\|_{\rm op}^2}{\lambda}.
 ```
 
-In fact any positive completion has $`P_0MP_1=B^{1/2}T`$ and $`\|T\|_{\rm HS}^2\le\operatorname{tr}(P_1MP_1)`$, with $`T:X_1\to(\ker B)^\perp`$. This follows by representing the functional $`\langle v,P_0MP_1w\rangle`$ on the range of $`B^{1/2}`$ using the positive-block Cauchy–Schwarz inequality. The Plücker equations on three old coefficients and $`e`$ give $`TJ_e\in\mathcal K_B`$. Summing over an orthonormal basis of $`W`$, the old-to-one-new pairing is bounded in absolute value by $`2\|\mathcal P_B\|_{\rm HS}\sqrt{\operatorname{tr}(P_1MP_1)}`$. Use the two Schur bounds proved above for the remaining blocks and minimize the resulting quadratic over $`\sqrt{\operatorname{tr}(QMQ)}`$. This proves the lower bound.
+In fact any positive completion has $`P_0MP_1=B^{1/2}T`$ and $`\|T\|_{\rm HS}^2\le\mathrm{tr}(P_1MP_1)`$, with $`T:X_1\to(\ker B)^\perp`$. This follows by representing the functional $`\langle v,P_0MP_1w\rangle`$ on the range of $`B^{1/2}`$ using the positive-block Cauchy–Schwarz inequality. The Plücker equations on three old coefficients and $`e`$ give $`TJ_e\in\mathcal K_B`$. Summing over an orthonormal basis of $`W`$, the old-to-one-new pairing is bounded in absolute value by $`2\|\mathcal P_B\|_{\rm HS}\sqrt{\mathrm{tr}(P_1MP_1)}`$. Use the two Schur bounds proved above for the remaining blocks and minimize the resulting quadratic over $`\sqrt{\mathrm{tr}(QMQ)}`$. This proves the lower bound.
 
 For a unit $`e`$, take a completion on $`X_0\oplus J_e U`$ with off-diagonal block $`B^{1/2}T_e`$ and new diagonal block $`T_e^*T_e`$, where $`T_e=\mathcal P_Be/\lambda`$. It is positive by factorization, and the displayed three-old Plücker equations are all the new conditions when only one coefficient is adjoined. This can be checked on every finite coefficient compression using the four-label relations. The new commutator diagonal has nonnegative pairing. Therefore the value is at most $`\delta-\|\mathcal P_Be\|_{\rm HS}^2/\lambda`$. Take the supremum over $`e`$ to get the upper bound.
 

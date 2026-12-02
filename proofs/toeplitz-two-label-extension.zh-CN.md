@@ -8,7 +8,7 @@
 
 ## 有限阶记号与旧块亏损
 
-记 $`k=b+1\lt n`$。将 $`n`$ 阶矩阵中第 $`s`$ 条对角线上的单位移位矩阵除以 $`\sqrt{n-|s|}`$，所得矩阵记为 $`e_s`$。设 $`U`$ 为以 $`(e_s)_{|s|\le b}`$ 为正交归一基的旧系数空间，并设 $`W=\operatorname{span}(e_+,e_-)`$，其中 $`e_\pm=e_{\pm k}`$。若 Toeplitz 矩阵 $`X,Y`$ 的归一化系数向量分别为 $`x,y`$，则楔积范数满足 $`\|x\wedge y\|^2=\|X\|_F^2\|Y\|_F^2-\langle X,Y\rangle_F^2`$。自然 Gram 矩阵 $`C`$ 是线性映射 $`e_s\wedge e_t\mapsto[e_s,e_t]/\sqrt2`$ 的 Gram 矩阵。因此，原四次型等于 $`I-C`$ 在可分解楔上所定义二次型的两倍。
+记 $`k=b+1\lt n`$。将 $`n`$ 阶矩阵中第 $`s`$ 条对角线上的单位移位矩阵除以 $`\sqrt{n-|s|}`$，所得矩阵记为 $`e_s`$。设 $`U`$ 为以 $`(e_s)_{|s|\le b}`$ 为正交归一基的旧系数空间，并设 $`W=\mathrm{span}(e_+,e_-)`$，其中 $`e_\pm=e_{\pm k}`$。若 Toeplitz 矩阵 $`X,Y`$ 的归一化系数向量分别为 $`x,y`$，则楔积范数满足 $`\|x\wedge y\|^2=\|X\|_F^2\|Y\|_F^2-\langle X,Y\rangle_F^2`$。自然 Gram 矩阵 $`C`$ 是线性映射 $`e_s\wedge e_t\mapsto[e_s,e_t]/\sqrt2`$ 的 Gram 矩阵。因此，原四次型等于 $`I-C`$ 在可分解楔上所定义二次型的两倍。
 
 只有混合楔 $`e_i\wedge e_{-j}`$（$`i,j\gt 0`$）具有非零交换子。按此取向，它与 $`e_p\wedge e_{-q}`$ 的 Gram 元仅在 $`i-j=p-q`$ 时可能非零，在共同滞后上等于
 
@@ -30,15 +30,15 @@ M_{xy,zt}-M_{xz,yt}+M_{xt,yz}=0 .
 扩带后的楔空间由旧空间 $`X_0=\bigwedge^2U`$、两个副本 $`J_\pm U`$ 和 $`w=e_+\wedge e_-`$ 所张成的直线正交直和而成，其中 $`J_\pm x=x\wedge e_\pm`$。设 $`P_0`$ 为到旧空间的投影，$`Q=I-P_0`$，并记 $`C_{00}=P_0C|_{X_0}`$。给定可行旧块 $`B`$ 和 $`\lambda\gt 0`$，定义旧块亏损与最优扩张增益
 
 ```math
-\delta_B=\operatorname{tr}((\lambda I-C_{00})B),\qquad
-G_\lambda(B)=\delta_B-\inf_{M_{00}=B}\operatorname{tr}((\lambda I-C)M),
+\delta_B=\mathrm{tr}((\lambda I-C_{00})B),\qquad
+G_\lambda(B)=\delta_B-\inf_{M_{00}=B}\mathrm{tr}((\lambda I-C)M),
 ```
 
 其中下确界遍及可行扩张，扩张的总迹不固定。有严格负配对的扩张存在，当且仅当 $`G_\lambda(B)\gt \delta_B`$。这两个量在 $`B`$ 乘以正标量时均按该标量缩放。
 
 ## 联合完成的精确公式
 
-记 $`F=B^{1/2}`$、$`V=\operatorname{ran}B`$。定义 $`\mathcal K_B`$ 为所有满足下式的线性映射 $`T:U\to V`$ 所成的空间，其中 $`x,y,z\in U`$ 任意。
+记 $`F=B^{1/2}`$、$`V=\mathrm{ran}\,B`$。定义 $`\mathcal K_B`$ 为所有满足下式的线性映射 $`T:U\to V`$ 所成的空间，其中 $`x,y,z\in U`$ 任意。
 
 ```math
 \langle x\wedge y,FTz\rangle-\langle x\wedge z,FTy\rangle+
@@ -77,7 +77,7 @@ H_\pm=\lambda I-J_\pm^*CJ_\pm,\qquad h=\lambda-\langle w,Cw\rangle .
 
 ## 同时控制扩带必要条件与充分条件的量
 
-记 $`p(M)=\operatorname{tr}(QMQ)`$、$`L(M)=2\sum_\pm\langle f_\pm,T_\pm\rangle`$。对 $`\alpha\gt 0`$ 定义 $`D_\alpha(B)=\sup_{M_{00}=B}\{L(M)-\alpha p(M)\}`$，其中上确界遍及可行扩张。零扩张和不等式 $`|L(M)|\le 2(\sum_\pm\|f_\pm\|_{\rm HS}^2)^{1/2}\sqrt{p(M)}`$ 给出 $`0\le D_\alpha(B)\lt \infty`$。定理 1 的因式分解给出只需旧空间变量的公式
+记 $`p(M)=\mathrm{tr}(QMQ)`$、$`L(M)=2\sum_\pm\langle f_\pm,T_\pm\rangle`$。对 $`\alpha\gt 0`$ 定义 $`D_\alpha(B)=\sup_{M_{00}=B}\{L(M)-\alpha p(M)\}`$，其中上确界遍及可行扩张。零扩张和不等式 $`|L(M)|\le 2(\sum_\pm\|f_\pm\|_{\rm HS}^2)^{1/2}\sqrt{p(M)}`$ 给出 $`0\le D_\alpha(B)\lt \infty`$。定理 1 的因式分解给出只需旧空间变量的公式
 
 ```math
 \begin{aligned} D_\alpha(B)=\sup_{T_\pm\in\mathcal K_B,\ v\in V}\bigg\{& 2\sum_\pm\langle f_\pm,T_\pm\rangle\\ &-\alpha\Big(\sum_\pm\|T_\pm\|_{\rm HS}^2+ \|v\|^2+\|\Omega(v)-K\|_*\Big)\bigg\}. \end{aligned}
@@ -90,9 +90,7 @@ H_\pm=\lambda I-J_\pm^*CJ_\pm,\qquad h=\lambda-\langle w,Cw\rangle .
 **定理 2。** 对任意可行旧块 $`B`$，若 $`\lambda\gt d+\ell`$，则
 
 ```math
-\frac{\lambda}{\lambda+\ell}\,D_\lambda(B)\ \le\
-G_\lambda(B)\ \le\
-\frac{\lambda}{\lambda-d-\ell}\,D_\lambda(B).
+\frac{\lambda}{\lambda+\ell}\,D_\lambda(B)\ \le\ G_\lambda(B)\ \le\ \frac{\lambda}{\lambda-d-\ell}\,D_\lambda(B).
 ```
 
 特别地，当 $`k/n\le A\lt 1`$ 且 $`\lambda\gt 0`$ 固定时，相对误差对 $`B`$ 一致为 $`O_{A,\lambda}(1/n)`$。当 $`D_\lambda(B)=0`$ 时，实际增益恰为零。
@@ -103,7 +101,7 @@ G_\lambda(B)\ \le\
 |2\langle P_0Cw,P_0Mw\rangle|\le\ell\,p(M).
 ```
 
-其余新增能量 $`\operatorname{tr}(QCQ\,QMQ)`$ 位于 $`[0,d\,p(M)]`$。将这些估计代入目标函数可得，增益至少为 $`D_{\lambda+\ell}(B)`$，至多为 $`D_{\lambda-d-\ell}(B)`$。
+其余新增能量 $`\mathrm{tr}(QCQ\,QMQ)`$ 位于 $`[0,d\,p(M)]`$。将这些估计代入目标函数可得，增益至少为 $`D_{\lambda+\ell}(B)`$，至多为 $`D_{\lambda-d-\ell}(B)`$。
 
 若 $`0\lt \alpha\le\beta`$，则将两个新增系数方向同时乘以 $`t=\alpha/\beta`$，并固定 $`U`$。该系数变换的外平方保持可行性和旧块。线性配对变为 $`tL`$，新增迹变为 $`t^2p_1+t^4p_2`$，其中 $`p_1,p_2`$ 分别是单新增和双新增楔上的原迹。由于 $`\beta t^2=t\alpha`$ 且 $`\beta t^4\le t\alpha`$，得到 $`(\alpha/\beta)D_\alpha\le D_\beta\le D_\alpha`$。在 $`\lambda`$ 两侧分别应用此比较即得结论。
 
@@ -114,11 +112,10 @@ G_\lambda(B)\ \le\
 ```math
 |G_\lambda(B)-D_\lambda(B)|\le
 \frac{d(d+\ell)}{\lambda-d-\ell},\qquad
-G_\lambda(B)\gt \delta_B\ \Longrightarrow\
-\delta_B\lt \frac{\lambda d}{\lambda-\ell}.
+G_\lambda(B)\gt \delta_B\ \Longrightarrow\ \delta_B\lt \frac{\lambda d}{\lambda-\ell}.
 ```
 
-事实上，$`C`$ 是 Gram 矩阵。将其旧楔和单新增楔的 Gram 列分别记为 $`A_0,A_1`$，则 $`C_{01}=A_0^*A_1`$。由于 $`\|A_1\|^2\le d`$，可得 $`C_{01}C_{01}^*\preceq d C_{00}`$。正交投影不增大范数，所以 $`S=\sum_\pm\|f_\pm\|_{\rm HS}^2\le d\,\operatorname{tr}(C_{00}B)=d(\lambda-\delta_B)`$。舍去双新增楔和剩余项的代价，再用 $`\delta_B\ge0`$，得到 $`D_\lambda\le S/\lambda\le d`$。绝对误差界随即由定理 2 得出。若 $`G_\lambda\gt \delta_B`$，则 $`(\lambda-d-\ell)\delta_B\lt d(\lambda-\delta_B)`$，整理即得所示亏损界。因此，$`\sup_B(D_\lambda(B)-\delta_B)`$ 与 $`\sup_B(G_\lambda(B)-\delta_B)`$ 相差 $`O_{A,\lambda}(n^{-2})`$，其中两个上确界均遍及迹一可行旧块。若前一个上确界与零的距离大于所示绝对误差，则其符号决定一步扩带后的平方和可行性。
+事实上，$`C`$ 是 Gram 矩阵。将其旧楔和单新增楔的 Gram 列分别记为 $`A_0,A_1`$，则 $`C_{01}=A_0^*A_1`$。由于 $`\|A_1\|^2\le d`$，可得 $`C_{01}C_{01}^*\preceq d C_{00}`$。正交投影不增大范数，所以 $`S=\sum_\pm\|f_\pm\|_{\rm HS}^2\le d\,\mathrm{tr}(C_{00}B)=d(\lambda-\delta_B)`$。舍去双新增楔和剩余项的代价，再用 $`\delta_B\ge0`$，得到 $`D_\lambda\le S/\lambda\le d`$。绝对误差界随即由定理 2 得出。若 $`G_\lambda\gt \delta_B`$，则 $`(\lambda-d-\ell)\delta_B\lt d(\lambda-\delta_B)`$，整理即得所示亏损界。因此，$`\sup_B(D_\lambda(B)-\delta_B)`$ 与 $`\sup_B(G_\lambda(B)-\delta_B)`$ 相差 $`O_{A,\lambda}(n^{-2})`$，其中两个上确界均遍及迹一可行旧块。若前一个上确界与零的距离大于所示绝对误差，则其符号决定一步扩带后的平方和可行性。
 
 ## 两条投影方向能确定的增益
 
@@ -194,9 +191,9 @@ T_+\big|_{(v_1,v_2)}= \begin{pmatrix}a_0&x\\0&y\\\sqrt\rho\,x&a_1\end{pmatrix},\
 M_{J_+u_1,J_-v_1}=M_{J_-u_1,J_+v_1}.
 ```
 
-$`T^*T`$ 的对应两项为 $`0`$ 和 $`-\rho x^2`$。两对坐标互不相交，分别使用 $`2|E_{rs}|\le E_{rr}+E_{ss}`$，便得 $`\operatorname{tr}E\ge2\rho x^2`$。
+$`T^*T`$ 的对应两项为 $`0`$ 和 $`-\rho x^2`$。两对坐标互不相交，分别使用 $`2|E_{rs}|\le E_{rr}+E_{ss}`$，便得 $`\mathrm{tr}\,E\ge2\rho x^2`$。
 
-对每个 $`x`$，新增总迹下界 $`p\ge2(1+2\rho)x^2`$ 均可达到。取 $`a_0=a_1=y=0`$，令 $`\xi=J_+v_1+J_-u_1`$、$`E=\rho x^2 \xi\xi^*`$，并将双新增楔对应的列置零。Gram 分解保证半正定。秩一补块恰好抵消 $`T^*T`$ 在两个单新增空间之间的唯一非零交叉项，因此满足余下的全部 Plücker 关系。对 $`-4cx-2\lambda(1+2\rho)x^2`$ 求最大值得 $`D_\lambda`$。定理 2 与前述 $`g_1`$ 的两侧界即给出一致比值。三个坐标楔满足 $`\operatorname{tr}(C_{00}B)\le1/(n-k)`$，对权重一致，故在系数一处这族旧块的亏损趋于一。
+对每个 $`x`$，新增总迹下界 $`p\ge2(1+2\rho)x^2`$ 均可达到。取 $`a_0=a_1=y=0`$，令 $`\xi=J_+v_1+J_-u_1`$、$`E=\rho x^2 \xi\xi^*`$，并将双新增楔对应的列置零。Gram 分解保证半正定。秩一补块恰好抵消 $`T^*T`$ 在两个单新增空间之间的唯一非零交叉项，因此满足余下的全部 Plücker 关系。对 $`-4cx-2\lambda(1+2\rho)x^2`$ 求最大值得 $`D_\lambda`$。定理 2 与前述 $`g_1`$ 的两侧界即给出一致比值。三个坐标楔满足 $`\mathrm{tr}(C_{00}B)\le1/(n-k)`$，对权重一致，故在系数一处这族旧块的亏损趋于一。
 
 ## 一步扩带尺度上的区间支撑例子
 
@@ -217,15 +214,14 @@ I_1=\{j-L,\ldots,j+L\},\qquad I_2=\{u-L,\ldots,u+L\}.
 ```math
 \frac{\min(\eta,1-A)}{\sqrt3 n}\,
 \frac{(2\lfloor L/2\rfloor+1)^2}{N^{3/2}}
-\ \le\ c_n\ \le\
-\frac{\sqrt N}{\sqrt3(1-A)^2n}.
+\ \le\ c_n\ \le\ \frac{\sqrt N}{\sqrt3(1-A)^2n}.
 ```
 
 因此固定 $`r`$ 时，$`c_n^2`$ 的量级恰为 $`1/n`$。双方向的辅助目标精确增益为 $`2c_n^2/(3\lambda)`$，原目标的联合增益与它渐近相等。故完成代价在 $`1/n`$ 尺度上也会改变首项。
 
 对任一固定正权重比 $`\rho`$，同一证明只需把 $`c_n`$ 乘上 $`\sqrt{3w}`$。因此，两个增益都具有 $`1/n`$ 量级时，也可实现上节所得的每个介于一与二之间的极限比值。
 
-每个旧楔 $`z_i`$ 的支撑是正、负绝对位移标签集的乘积。任一固定滞后在该乘积内至多有 $`N`$ 个楔。归一化 Gram 在该支撑内每行、每列的绝对和至多 $`N/[(1-A)^2n]`$。每个 $`z_i`$ 的范数为一，故取三个能量的平均即得 $`\operatorname{tr}(C_{00}B)\le N/[(1-A)^2n]`$。例如再取 $`r\lt (1-A)^2/12`$，则充分大的 $`n`$ 上旧目标严格小于 $`1/4`$。所以该障碍覆盖所有固定的正带宽比例，而所构造的旧块与单位最优值保持正距离。
+每个旧楔 $`z_i`$ 的支撑是正、负绝对位移标签集的乘积。任一固定滞后在该乘积内至多有 $`N`$ 个楔。归一化 Gram 在该支撑内每行、每列的绝对和至多 $`N/[(1-A)^2n]`$。每个 $`z_i`$ 的范数为一，故取三个能量的平均即得 $`\mathrm{tr}(C_{00}B)\le N/[(1-A)^2n]`$。例如再取 $`r\lt (1-A)^2/12`$，则充分大的 $`n`$ 上旧目标严格小于 $`1/4`$。所以该障碍覆盖所有固定的正带宽比例，而所构造的旧块与单位最优值保持正距离。
 
 若 $`a\gt 1/2`$，可再取 $`j_*\gt 1/2`$ 与 $`r\lt j_*-1/2`$。这样所有有贡献的旧混合对两个绝对位移均比 $`n/2`$ 大一个固定比例的余量。在每个同滞后相互作用中，相应的旧标签和 $`i+t`$ 都比 $`n`$ 大一个固定比例的余量。折叠交界及其下方邻域的反射相关部分均为零，而完成代价仍改变 $`1/n`$ 量级的首项。
 
