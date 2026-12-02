@@ -202,6 +202,20 @@ At (lambda=1), this represents the original SOS inequality.
 
 [Integer grid verifier](../../code/verify_original_sos_grid.py).
 
+## Finite orders from the half-open cells
+
+Each cell in a row count is half-open. A half-open interval of length $`n/H`$ contains at most $`\lceil n/(2H)\rceil`$ points of a lattice with spacing two. Apply this to the sums in each fixed-difference row and to each sign branch of the differences in a fixed-sum row. For the pure cross blocks the argument still uses $`n\ge H`$, so that $`\ell_0=\lceil qn/H\rceil`$ lies in gap cell $`q`$. Every other comparison stays fixed, including the integer certificate with 83,232 cells. Thus the lattice factor in both blocks is at most $`600\lceil n/600\rceil/n`$, and
+
+```math
+\gamma_{n,b}\le
+\frac{600\lceil n/600\rceil}{n}\,\frac{199}{200}
+\qquad
+(n\ge 300,\ 0\le b\le\lfloor24n/25\rfloor).
+\tag{1}
+```
+
+In particular, every positive multiple of 600 gives a multiplier at most $`199/200`$. For $`n=600k+t`$ with $`1\le t\le599`$, the right side of (1) is at most one exactly when $`t\ge597-3k`$. For $`k=198`$, this requires $`t\ge3`$, and for $`k\ge199`$ all these residues satisfy the inequality. Hence $`b_{\mathrm{SOS}}(n)\ge\lfloor24n/25\rfloor`$ for every integer $`n\ge118803`$.
+
 ## Comparison at a fixed set of diagonal labels
 
 Put $`a_0=24/25`$.
