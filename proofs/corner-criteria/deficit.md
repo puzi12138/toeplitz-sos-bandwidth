@@ -82,7 +82,7 @@ Let $`P_i`$ delete the $`i`$-th vector in an orthonormal basis of $`\Lambda^2E`$
 
 Apply (3) to the three projections and use $`Y=\tfrac12\sum_iP_iY`$ to obtain the second bound in (1).
 
-Write $`N=\mathrm{tr}((S^\Gamma)_-)`$ for the sum of the absolute negative eigenvalues. For a rank-one covariance, the partial transpose has the squared Schmidt coefficients and the positive and negative pairwise products as its eigenvalues. At most three coefficients occur, hence $`N\le t`$ by convexity. [Vidal and Werner](https://doi.org/10.1103/PhysRevA.65.032314)
+Write $`N=\mathrm{tr}((S^\Gamma)_-)`$ for the sum of the absolute negative eigenvalues. For a rank-one covariance, the partial transpose has the squared Schmidt coefficients and the positive and negative pairwise products as its eigenvalues. At most three coefficients occur, hence $`N\le t`$ by convexity. [Vidal and Werner](https://arxiv.org/abs/quant-ph/0102117)
 
 The skew matrix $`J_a`$ associated with a unit simple bivector has trace norm two. The coefficient identity $`W(Y)=S-S^\Gamma`$ gives $`W(Y)=\sum_j J_{a_j}\otimes J_{b_j}`$ whenever $`Y=\sum_j a_jb_j^T`$. Positivity of $`S`$ gives $`N\le\mathrm{tr}W(Y)_+=\|W(Y)\|_1/2`$. For rank at most two, (3) gives $`\|W(Y)\|_1/2\le\mu(Y)`$. The triangle inequality and (4) now give $`N\le\sqrt{3/2}\,\mu(Y)`$ for every $`Y`$. Writing $`u`$ for the norm of the compression of $`U`$ to $`E\otimes F`$, strict separation requires
 

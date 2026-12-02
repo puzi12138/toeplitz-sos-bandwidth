@@ -82,7 +82,7 @@ v(1+\rho^2)\le1+\sqrt{2/3},
 
 结合 $`Y=\tfrac12\sum_iP_iY`$ 与 (3) 证明 (1) 的第二式。
 
-记 $`N=\mathrm{tr}((S^\Gamma)_-)`$ 为负特征值绝对值之和。对秩一混合因子，其部分转置的特征值为 Schmidt 系数的平方及成对的正负乘积。三维一侧和凸性给出 $`N\le t`$。[Vidal 与 Werner](https://doi.org/10.1103/PhysRevA.65.032314)
+记 $`N=\mathrm{tr}((S^\Gamma)_-)`$ 为负特征值绝对值之和。对秩一混合因子，其部分转置的特征值为 Schmidt 系数的平方及成对的正负乘积。三维一侧和凸性给出 $`N\le t`$。[Vidal 与 Werner](https://arxiv.org/abs/quant-ph/0102117)
 
 对单位简单楔 $`a`$，相应反对称矩阵 $`J_a`$ 的迹范数为二。由指标恒等式 $`W(Y)=S-S^\Gamma`$，在一般分解 $`Y=\sum_j a_j b_j^T`$ 下有 $`W(Y)=\sum_j J_{a_j}\otimes J_{b_j}`$。$`S\succeq0`$ 给出 $`N\le\mathrm{tr}W(Y)_+=\|W(Y)\|_1/2`$。秩二情形用 (3) 得 $`\|W(Y)\|_1/2\le\mu(Y)`$，对一般 $`Y`$ 用 (4) 可得 $`N\le\sqrt{3/2}\,\mu(Y)`$。因此 $`u=\|U|_{E\otimes F}\|`$（取压缩）的严格负见证需要
 
