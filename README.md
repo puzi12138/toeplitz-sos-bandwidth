@@ -6,13 +6,17 @@ For real Toeplitz matrices of order $`n`$, let $`b_{\rm SOS}(n)`$ be the largest
 
 The research manuscript proves that $`b_{\rm SOS}(n)/n`$ converges unconditionally. Its limit is the first ratio at which the continuous variational multiplier $`\gamma(a)`$ reaches one. If $`\gamma(a)`$ equals one on an interval of positive length, a sampled Plücker dual proves failure of the sum-of-squares condition at each fixed interior ratio and all sufficiently large orders. Its normalized objective exceeds one by a term of order $`n^{-2}`$.
 
-The limit lies in the strict interval
+Write $`[a_-,a_+]=\{a:\gamma(a)=1\}`$ for the unit level of the continuous multiplier. Its endpoints satisfy
 
 ```math
-0.99218841 \lt a_- \lt 1-2^{-(2^{326}+335)} .
+0.99218841 \lt a_- \le a_+ \lt U,\qquad U=1-2^{-(2^{320}+1300)} .
 ```
 
-The simpler interval $`(127/128,1)`$ has width $`1/128`$. For every $`n\ge10^{12}`$ and $`b\le\lfloor127n/128\rfloor`$, the original polynomial is a sum of squares. The proof combines a depth-dependent Gram correction with a finite-dimensional obstruction at the upper endpoint. [Rational bracket and exact certificates](proofs/rational-bracket/README.md)
+At $`U`$ the true multiplier exceeds $`1+d/6`$, where $`d=2^{-2^{321}}`$. Analytic estimates reduce the finite Hankel corner obstruction to an exact test on 52 Taylor coefficients. Translating an optimal dual cancels the first-order change in energy relative to trace and preserves a strict excess in the stated band. A separate rational construction guarantees normalized energy at least $`1+d/12`$ after transfer. [Upper-bound proof](proofs/corner-transfer/README.md) · [Finite seed and integer check](proofs/corner-transfer/seed.md) · [Rational certificate](proofs/corner-transfer/rational.md)
+
+A common real window on the two signed depth axes can extract a narrower witness. For a trace-one finite-profile witness of excess at least $`d`$, the worst-case log-depth length required to retain positive excess is $`\Theta(d^{-1/2})`$ as $`d\downarrow0`$, even when the position and shape of the window are chosen for that witness. [Proof for individual windows](proofs/corner-transfer/window.md)
+
+The simpler interval $`(127/128,1)`$ has width $`1/128`$. For every $`n\ge10^{12}`$ and $`b\le\lfloor127n/128\rfloor`$, the original polynomial is a sum of squares. [Lower bound and finite-order certificates](proofs/rational-bracket/README.md)
 
 The manuscript also leaves the length of the unit level and the finite-order sign at the endpoint open.
 
