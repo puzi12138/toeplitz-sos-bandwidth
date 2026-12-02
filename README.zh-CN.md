@@ -16,6 +16,8 @@
 
 单位水平集的长度及其端点处的有限阶符号仍待确定。
 
+在原系数下，一侧三个、另一侧五个实剖面张成的非重叠角部都是平方和。结合此前的维数界，非重叠角部的严格见证至少需要九个剖面。对有中央重叠的剖面，补篇给出了严格见证所需的纯交叉块定量下界。[三乘五主定理](proofs/corner-criteria/README.zh-CN.md) · [正混合亏损](proofs/corner-criteria/deficit.zh-CN.md)
+
 ## 主证明
 
 - [平方和带宽比的极限](proofs/toeplitz-sos-threshold-selection.zh-CN.md)

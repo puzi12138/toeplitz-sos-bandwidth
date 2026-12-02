@@ -16,6 +16,8 @@ The simpler interval $`(127/128,1)`$ has width $`1/128`$. For every $`n\ge10^{12
 
 The manuscript also leaves the length of the unit level and the finite-order sign at the endpoint open.
 
+Every nonoverlapping corner restriction with three real profiles on one side and five on the other is SOS at the original coefficient. Together with the earlier dimension bounds, this shows that a strict nonoverlapping corner witness needs at least nine profiles in total. When the two physical corners overlap, a strict witness must also satisfy a quantitative lower bound on its pure cross block. [Three-by-five theorem](proofs/corner-criteria/README.md) · [Positive mixed deficit](proofs/corner-criteria/deficit.md)
+
 ## Main proof
 
 - [The limiting SOS bandwidth](proofs/toeplitz-sos-threshold-selection.md)
