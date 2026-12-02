@@ -41,10 +41,11 @@ Set $`R_j=0`$ for the empty interval. Thus $`\theta(g)\le u_j=1/\max(1,R_j)`$ on
 Use a nonnegative step profile $`f(r,s)=f_{il}`$ on $`I_i\times I_l`$. In normalized wedge coordinates the test is $`w(r,s)=\sqrt{rs}f(r,s)`$. Its squared norm is $`\int rs f(r,s)^2\,dr\,ds`$. Omit values outside $`[c_0,1]^2`$. At a positive gap define
 
 ```math
-\begin{aligned}
-D_g&=\int_{[c_0,1-g]^2} m_g(r,s) f(r,s)f(r+g,s+g)\,dr\,ds,\\
-S_g&=\int_{[c_0,1-g]^2} m_g(r,s) f(r,s+g)f(r+g,s)\,dr\,ds.
-\end{aligned}
+D_g=\int_{[c_0,1-g]^2} m_g(r,s) f(r,s)f(r+g,s+g)\,dr\,ds
+```
+
+```math
+S_g=\int_{[c_0,1-g]^2} m_g(r,s) f(r,s+g)f(r+g,s)\,dr\,ds.
 ```
 
 The mixed energy of the transferred commutator operator is $`2\int_0^{1-c_0}[(1-\theta(g))D_g+\theta(g)S_g]\,dg`$. The two row-column orientations of a nonzero gap give the factor two. At a fixed $`g=(j+z)h`$, $`0\lt z\lt 1`$, a depth in $`I_i`$ can land in one of two cells under translation by $`g`$. If its destination is $`I_{i+j+\sigma}`$, $`\sigma\in\{0,1\}`$, its portion of $`I_i`$ has length $`h(1-z)`$ for $`\sigma=0`$ and $`hz`$ for $`\sigma=1`$. Both endpoints are affine in $`z`$. Apply the same decomposition to $`s`$ with choice $`\tau`$. The contributing cells have both destinations inside $`[c_0,1]`$.

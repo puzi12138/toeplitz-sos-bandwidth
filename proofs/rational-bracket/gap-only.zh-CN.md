@@ -41,10 +41,11 @@ R_j=
 令非负阶梯剖面 $`f`$ 在 $`I_i\times I_l`$ 上等于整数 $`f_{il}`$。归一化楔坐标中的混合试验为 $`w(r,s)=\sqrt{rs}\,f(r,s)`$，其平方范数是 $`\int rs f(r,s)^2\,dr\,ds`$。在给定正间隔时令
 
 ```math
-\begin{aligned}
-D_g&=\int_{[c_0,1-g]^2} m_g(r,s)f(r,s)f(r+g,s+g)\,dr\,ds,\\
-S_g&=\int_{[c_0,1-g]^2} m_g(r,s)f(r,s+g)f(r+g,s)\,dr\,ds .
-\end{aligned}
+D_g=\int_{[c_0,1-g]^2} m_g(r,s)f(r,s)f(r+g,s+g)\,dr\,ds
+```
+
+```math
+S_g=\int_{[c_0,1-g]^2} m_g(r,s)f(r,s+g)f(r+g,s)\,dr\,ds .
 ```
 
 转移后的混合算子在 $`w`$ 上的能量为 $`2\int_0^{1-c_0}[(1-\theta(g))D_g+\theta(g)S_g]\,dg`$。系数 2 来自正间隔下两种行列顺序。
