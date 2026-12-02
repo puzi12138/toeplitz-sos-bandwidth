@@ -91,7 +91,7 @@ Except for the two ordered positions between $`u,v`$, each squared eigenvalue di
 ```math
 1-\delta\le2|h|^2+\tfrac34(1-2|h|^2).
 ```
-If $`B_0=\operatorname{sgn}(h)(uv^T+vu^T)/\sqrt2`$, then $`\|B_1-B_0\|_{\rm HS}^2=2-2\sqrt2|h|\le8\delta`$. The vanishing compressions of $`A,B_1`$ imply
+If $`B_0=\mathrm{sgn}(h)(uv^T+vu^T)/\sqrt2`$, then $`\|B_1-B_0\|_{\rm HS}^2=2-2\sqrt2|h|\le8\delta`$. The vanishing compressions of $`A,B_1`$ imply
 ```math
 \tfrac12(\|Pu\|^2+\|Pv\|^2)^2
 =\|PA_0P\|_{\rm HS}^2+\|PB_0P\|_{\rm HS}^2\le 10\delta .
