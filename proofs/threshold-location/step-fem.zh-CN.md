@@ -16,10 +16,10 @@ C_{ij,kl}=\frac12\int_{[0,1]^2}V_{ij}(x,y)V_{kl}(x,y)\,dx\,dy .
 
 ```math
 B\succeq0,\qquad B_{ij,kl}-B_{ik,jl}+B_{il,jk}=0\quad(i\lt j\lt k\lt l),
-\qquad \operatorname{tr}\bigl(B(C-D)\bigr)\gt 0 .
+\qquad \mathrm{tr}\bigl(B(C-D)\bigr)\gt 0 .
 ```
 
-前两项使测试消去所有 Plücker 修正，并在每个半正定 Gram 上取非负值。严格迹不等式遂排除这个有限限制的乘子一平方和。对偶在楔度量下有正迹 $`\operatorname{tr}(BD)`$，故任一可行乘子至少为 $`\operatorname{tr}(BC)/\operatorname{tr}(BD)\gt 1`$。因此 $`\gamma(r)\gt 1`$ 且 $`a_-\lt r`$。
+前两项使测试消去所有 Plücker 修正，并在每个半正定 Gram 上取非负值。严格迹不等式遂排除这个有限限制的乘子一平方和。对偶在楔度量下有正迹 $`\mathrm{tr}(BD)`$，故任一可行乘子至少为 $`\mathrm{tr}(BC)/\mathrm{tr}(BD)\gt 1`$。因此 $`\gamma(r)\gt 1`$ 且 $`a_-\lt r`$。
 
 对每个满足 $`\gamma(r)\gt 1`$ 的有理 $`r`$，存在通过检验的有限网格和有理矩阵。按连续乘子的定义，先取一个有限维严格见证。将其系数函数在 $`[-r,r]`$ 的逐次二等分网格上作加权 $`L^2`$ 投影，系数误差等于对应核的 Hilbert–Schmidt 误差。由乘积不等式，剖面的度量和交换子 Gram 均收敛，原严格余量在足够细的网格上保留。将该对偶沿系数映射的外平方推到整个格空间，所有 Plücker 关系仍成立。加入足够小的正数乘单位阵可得到正定测试且保留严格余量。四标签线性方程组有有理系数，其解空间中的有理矩阵稠密，再作有理逼近即得所需证书。交错枚举网格与矩阵会在上述严格条件下终止；单位平台内部的停机判据仍待解决。
 

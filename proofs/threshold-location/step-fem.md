@@ -18,10 +18,10 @@ For any proposed rational symmetric matrix $`B`$ the test is
 
 ```math
 B\succeq0,\qquad B_{ij,kl}-B_{ik,jl}+B_{il,jk}=0\quad(i\lt j\lt k\lt l),
-\qquad \operatorname{tr}\bigl(B(C-D)\bigr)\gt 0 .
+\qquad \mathrm{tr}\bigl(B(C-D)\bigr)\gt 0 .
 ```
 
-The first two conditions make the pairing invariant under every allowed Gram correction and nonnegative on every positive Gram. The third proves that the original coefficient has no SOS representation on these profiles. With respect to the wedge metric, the test has positive trace $`\operatorname{tr}(BD)`$, so every feasible multiplier on this space is at least $`\operatorname{tr}(BC)/\operatorname{tr}(BD)\gt 1`$. Thus $`\gamma(r)\gt 1`$ and $`a_-\lt r`$.
+The first two conditions make the pairing invariant under every allowed Gram correction and nonnegative on every positive Gram. The third proves that the original coefficient has no SOS representation on these profiles. With respect to the wedge metric, the test has positive trace $`\mathrm{tr}(BD)`$, so every feasible multiplier on this space is at least $`\mathrm{tr}(BC)/\mathrm{tr}(BD)\gt 1`$. Thus $`\gamma(r)\gt 1`$ and $`a_-\lt r`$.
 
 The search is complete for every rational $`r`$ with $`\gamma(r)\gt 1`$. By the definition of the continuum multiplier some finite coefficient restriction has a strict separating test. Approximate its profiles by their projections onto successive dyadic refinements of $`[-r,r]`$ in the raw weighted $`L^2`$ metric. The norm of this coefficient error equals the Hilbert–Schmidt error of the corresponding operators. Products converge by the Hilbert–Schmidt product inequality, so the strictly negative pairing of the original finite test with $`D-C`$ persists under this substitution. Push the test to the full cell space by the exterior square. Feasibility survives because pulling back a Plücker relation gives another vanishing wedge quadric. On this finite space mix the resulting test with a sufficiently small positive multiple of the identity, which obeys every four-label equation. Rational matrices are dense in the rational linear solution space, so positive definiteness and the strict sign persist under a rational approximation. Dovetail enumeration of grids and rational matrices to obtain termination under the stated strict inequality. The proof does not give a stopping test for $`\gamma(r)=1`$.
 
