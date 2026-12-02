@@ -47,9 +47,8 @@ $`\theta_{|r-p|}`$. Re-pairing the four depths preserves the minimum in the
 kernel and its denominator. Splitting each diagonal with $`\theta_0`$ keeps
 their total equal to its original entry.
 
-The same-sign subtraction at gap $`\ell\gt 0`$ is the block
-\(\bigl(\begin{smallmatrix}0 & \theta_\ell H_\ell\\
-\theta_\ell H_\ell & 0\end{smallmatrix}\bigr)\),
+The same-sign subtraction at gap $`\ell\gt 0`$ is the block operator
+$`(u,v)\longmapsto(\theta_\ell H_\ell v,\theta_\ell H_\ell u)`$,
 where $`H_\ell`$ is the original mixed difference block
 of gap $`\ell`$, indexed by the smaller depth. Its kernel on depths $`r,s`$
 is

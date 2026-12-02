@@ -40,9 +40,8 @@ $`\min(t(r,s),t(p,q))/\sqrt{rspq}`$。一项限于定差类，并乘
 $`1-\theta_{|r-p|}`$。另一项限于定和类，并乘 $`\theta_{|r-p|}`$。
 重新配对四个深度保持核的最小值和分母。对角项用 $`\theta_0`$ 拆分，两项仍合回原系数。
 
-间隔为 $`\ell\gt 0`$ 的同号部分减去
-\(\bigl(\begin{smallmatrix}0 & \theta_\ell H_\ell\\
-\theta_\ell H_\ell & 0\end{smallmatrix}\bigr)\)，其中 $`H_\ell`$ 就是间隔为
+间隔为 $`\ell\gt 0`$ 的同号部分减去块算子
+$`(u,v)\longmapsto(\theta_\ell H_\ell v,\theta_\ell H_\ell u)`$，其中 $`H_\ell`$ 就是间隔为
 $`\ell`$ 的原定差块，以两个深度中较小的一个作下标。其核为
 
 ```math
