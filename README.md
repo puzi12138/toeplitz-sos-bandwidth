@@ -6,7 +6,9 @@ For real Toeplitz matrices of order $`n`$, let $`b_{\rm SOS}(n)`$ be the largest
 
 The research manuscript proves that $`b_{\rm SOS}(n)/n`$ converges unconditionally. Its limit is the first ratio at which the continuous variational multiplier $`\gamma(a)`$ reaches one. If $`\gamma(a)`$ equals one on an interval of positive length, a sampled Plücker dual proves failure of the sum-of-squares condition at each fixed interior ratio and all sufficiently large orders. Its normalized objective exceeds one by a term of order $`n^{-2}`$.
 
-The numerical value of the limit and the finite-order sign at the endpoint remain open. The manuscripts are available for peer review.
+The limit is strictly greater than 0.960096. A finite corner restriction also gives an explicit strict upper bound below one. The proofs include exact integer certificates, and the value of the limit remains open. [Threshold bounds and certificates](proofs/threshold-location/toeplitz-threshold-location.md)
+
+The manuscript also leaves the length of the unit level and the finite-order sign at the endpoint open.
 
 ## Main proof
 
