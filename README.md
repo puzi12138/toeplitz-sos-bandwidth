@@ -18,7 +18,7 @@ A common real window on the two signed depth axes can extract a narrower witness
 
 The simpler interval $`(127/128,1)`$ has width $`1/128`$. For every $`n\ge10^{12}`$ and $`b\le\lfloor127n/128\rfloor`$, the original polynomial is a sum of squares. [Lower bound and finite-order certificates](proofs/rational-bracket/README.md)
 
-The manuscript also leaves the length of the unit level and the finite-order sign at the endpoint open.
+If the unit level has positive length, there is a constant $`\rho\gt0`$ such that, for every sufficiently large order, even the band $`\lfloor a_-n-\rho\sqrt n\rfloor`$ is non-SOS. A dual of rank $`O(n^{4/3})`$ proves the strict inequality. Fixing the allowed dual rank first and then letting it increase after the matrix-order limit selects $`a_+`$. The length of the unit level and the finite-order sign at a singleton unit level remain open. [Endpoint and witness-rank theorems](proofs/endpoints/README.md)
 
 Suppose a trace-one dual has objective one. If the joint mass of any positive and negative coefficient directions is bounded by a fixed multiple of the product of their marginal masses, every wider band has multiplier strictly greater than one. Consequently, if the unit level has positive length, every optimizer before its right endpoint has infinite rank and violates this bound after any fixed finite number of directions are removed from either side. The paired-cell reconstruction identifies all limits of near-optimal finite-order witnesses there. [Separation criterion and proofs](proofs/plateau/README.md)
 
