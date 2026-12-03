@@ -17,7 +17,7 @@
 
 ```math
 b_n=\lfloor an-\rho n^{5/8}\rfloor,\qquad
- \operatorname{rank}B_n\le Cn^{12/13},\qquad E_n(B_n)\ge1+\kappa n^{-2}.
+ \mathrm{rank}B_n\le Cn^{12/13},\qquad E_n(B_n)\ge1+\kappa n^{-2}.
 ```
 
 上述秩和带宽界对同一个见证成立。已证的 $`a_-`$ 严格下界大于 $`41/42`$，故只要单位水平集有正长度，就能在其左端点应用本定理。无论单位水平集是否有正长度，把秩上限取为 $`\lceil n^{12/13}\log(n+1)\rceil`$，所得带宽比都趋于不限秩时的阈值 $`a_-`$。[已认证的下界](../rational-bracket/README.zh-CN.md)

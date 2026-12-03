@@ -140,7 +140,7 @@ Let $`s_n(t)`$ be the largest half-bandwidth with $`\gamma_{n,b}\le1+t/n^2`$, fo
 
 ```math
 \sup\big(\{a_-\}\cup\{x\in[a_-,a_+):c_{\ast}(x)\lt t\}\big)
-\ \le\ \liminf_n s_n(t)/n\ \le\ \limsup_n s_n(t)/n\ \le\
+\ \le\ \liminf_n s_n(t)/n\ \le\ \limsup_n s_n(t)/n\ \le
 \inf\big(\{a_+\}\cup\{x\in[a_-,a_+):c_{\ast}(x)\gt t\}\big).
 ```
 

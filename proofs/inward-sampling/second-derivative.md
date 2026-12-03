@@ -17,7 +17,7 @@ Here $`\gamma_r`$ restricts the dual rank to at most $`r`$. There exist $`\rho,\
 
 ```math
 b_n=\lfloor an-\rho n^{5/8}\rfloor,\qquad
- \operatorname{rank}B_n\le Cn^{12/13},\qquad E_n(B_n)\ge1+\kappa n^{-2}.
+ \mathrm{rank}B_n\le Cn^{12/13},\qquad E_n(B_n)\ge1+\kappa n^{-2}.
 ```
 
 The rank and bandwidth bounds apply to the same witness. The strict lower bound already known for $`a_-`$ exceeds $`41/42`$, so any nondegenerate unit level satisfies the hypotheses at its left endpoint. The deterministic cap $`\lceil n^{12/13}\log(n+1)\rceil`$ recovers the unrestricted limiting threshold whether or not the unit level has positive length. [Certified lower bound](../rational-bracket/README.md)

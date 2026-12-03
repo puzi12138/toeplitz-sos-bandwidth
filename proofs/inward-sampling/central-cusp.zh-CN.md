@@ -8,7 +8,7 @@
 2\bigl(\|X\|_F^2\|Y\|_F^2-\langle X,Y\rangle_F^2\bigr)-\|XY-YX\|_F^2
 ```
 
-可以写成实多项式平方和的最大 $`b`$。令 $`\gamma(a)`$ 为半带宽比 $`a`$ 的连续乘子。它是自然半交换子 Gram 算子 $`C`$ 在所有正半定、迹一且满足全部二次 Plücker 方程的实对偶 $`B`$ 上的目标 $`\operatorname{tr}(CB)`$ 的上确界。再要求 $`\operatorname{rank}B\le r`$ 所得乘子记为 $`\gamma_r(a)`$。有限阶的相应目标严格大于一即给出原多项式非平方和的见证。[连续变分定义](https://github.com/puzi12138/math-research/blob/fe8c9095741569eaac181cf0b435b663b1ca1d0f/proofs/toeplitz-sos-bandwidth-limit.zh-CN.md)
+可以写成实多项式平方和的最大 $`b`$。令 $`\gamma(a)`$ 为半带宽比 $`a`$ 的连续乘子。它是自然半交换子 Gram 算子 $`C`$ 在所有正半定、迹一且满足全部二次 Plücker 方程的实对偶 $`B`$ 上的目标 $`\mathrm{tr}(CB)`$ 的上确界。再要求 $`\mathrm{rank}B\le r`$ 所得乘子记为 $`\gamma_r(a)`$。有限阶的相应目标严格大于一即给出原多项式非平方和的见证。[连续变分定义](https://github.com/puzi12138/math-research/blob/fe8c9095741569eaac181cf0b435b663b1ca1d0f/proofs/toeplitz-sos-bandwidth-limit.zh-CN.md)
 
 **定理。** 设 $`1/2\lt a\lt a'\lt 1`$ 且 $`\gamma(a)=\gamma(a')=1`$。在 $`I_a=[-a,a]`$ 上固定一个迹一最优对偶 $`B`$。存在 $`C,\rho,\kappa\gt 0`$，使得对充分小的 $`h\gt 0`$ 以及每个整数 $`r\ge1`$ 有
 
@@ -94,7 +94,7 @@ v_N=\frac{h_N^2\psi}{\|h_N^2\psi\|},\quad
 **(8)**
 
 ```math
-\int \operatorname{dist}(s,0)^j |z_N(s)|\,ds
+\int \mathrm{dist}(s,0)^j |z_N(s)|\,ds
  \le C_jN^{-j-1/2}.
 ```
 

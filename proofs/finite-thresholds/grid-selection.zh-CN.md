@@ -144,7 +144,7 @@ n^2\big(\gamma_{n,\lfloor nx\rfloor}-\gamma_{2n,\lfloor2nx\rfloor}\big)
 
 ```math
 \sup\big(\{a_-\}\cup\{x\in[a_-,a_+):c_{\ast}(x)\lt t\}\big)
-\ \le\ \liminf_n s_n(t)/n\ \le\ \limsup_n s_n(t)/n\ \le\
+\ \le\ \liminf_n s_n(t)/n\ \le\ \limsup_n s_n(t)/n\ \le
 \inf\big(\{a_+\}\cup\{x\in[a_-,a_+):c_{\ast}(x)\gt t\}\big).
 ```
 
