@@ -1,0 +1,13 @@
+# M002 · Separating the endpoints of a unit level
+
+**English** · [简体中文](README.zh-CN.md) · [Bandwidth limit](../toeplitz-sos-threshold-selection.md)
+
+Let $`B`$ denote a feasible trace-one real Plücker dual. Its objective is the trace pairing with the Gram operator of half the squared commutator. The supremum over such duals at bandwidth ratio $`a`$ is the continuous SOS multiplier $`\gamma(a)`$. A value above one excludes an SOS representation at the original coefficient. Its unit level has endpoints $`a_-\le a_+`$. The limit of the finite-order SOS bandwidth divided by the order is $`a_-`$.
+
+**When a witness separates the endpoints.** Suppose $`B`$ has objective one at $`a`$. For every positive coefficient direction $`x`$ and negative direction $`y`$, compare their joint mass with the product of their one-coordinate marginal masses. If one finite constant bounds this ratio for all such pairs, then $`\gamma(b)\gt 1`$ at every $`a\lt b\lt 1`$. For a stationary witness the best extension by sign-preserving coefficient graphs has a positive leading term of odd order. Cropping the same witness gives the same leading loss. For the true multiplier the extension supplies a lower bound. [Joint masses and separation](correlations.md) · [Two-sided contact for a fixed witness](contact.md)
+
+**What equality on two nested bands requires.** If $`0\lt a\lt b\lt1,\quad\gamma(a)=\gamma(b)=1`$, every narrower-band optimizer has infinite rank. Its positive and negative marginals have infinite rank, and their joint-to-product ratio remains unbounded after any finite-dimensional exceptions on either side. An optimizer cannot be a probability mixture of finite-rank feasible duals. Explicit non-atomic mixtures approximate arbitrary feasible duals while exhibiting the same correlation and finite-compression behavior. [Finite-rank obstruction](rank.md) · [Dense family and its limits](density.md) · [The folded coefficient equation](profiles.md)
+
+**Finite-order witnesses.** Above the strict high-frequency bound, pairing adjacent coefficient labels and taking their sum and difference identifies all subsequential limits of near-optimal duals in trace norm. Each limit consists of two weighted continuum optimizers on the two frequency copies. Their weights sum to one. On a unit level that continues to the right, the signed ratio diverges along every such finite-order sequence, even after a bounded number of exceptional directions are chosen separately at each order. [Reconstruction and converse](reconstruction.md)
+
+The existence of a positive-length unit level and the exact value of $`a_-`$ remain open. [Certified numerical bounds](../corner-transfer/README.md)
