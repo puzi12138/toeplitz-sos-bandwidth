@@ -15,8 +15,10 @@ All Hilbert spaces are real. For $`x\in H_\sigma`$, $`r_B(x)=\langle R_\sigma x,
 
 **Theorem 1 (one coefficient variation).** Suppose $`B`$ has positive quotient $`\lambda=\mathrm{tr}(C_aB)\gt 0`$ and is stationary for the quotient under rank-one coefficient variations inside each old sign half. Every old-band optimizer has this stationarity. Assume that for some finite constant $`M`$,
 
+**(1)**
+
 ```math
-J_B(x,y)\le M r_B(x)r_B(y)\qquad (x\in H_+,\ y\in H_-). \tag{1}
+J_B(x,y)\le M r_B(x)r_B(y)\qquad (x\in H_+,\ y\in H_-).
 ```
 
 For every $`b\in(a,1)`$ there is one sign $`\sigma`$, an old coefficient $`f`$ on that sign and a new coefficient $`g`$ of the same sign supported in $`\{a\lt |s|\lt b\}`$, such that the exterior square of $`I+t\,g\langle f,\cdot\rangle`$ applied to $`B`$ gives a strictly larger trace-normalized quotient for one sign of small nonzero $`t`$. In particular an optimizer with (1) certifies $`\gamma(b)\gt \gamma(a)`$ for every $`b\gt a`$ below one. At $`\lambda=1`$ the extension gives a strict non-SOS certificate. A finite compression preserves the strict inequality.
@@ -25,9 +27,11 @@ There is also a consequence for a supplied witness for which stationarity has no
 
 **Theorem 2 (necessary concentration).** If $`\gamma(a)=\gamma(b)=1`$, every old trace-one optimizer has the following property. Remove arbitrary finite collections of positive-eigenvalue eigenvectors of $`R_+`$ and $`R_-`$, with spans $`V_+`$ and $`V_-`$. Then
 
+**(2)**
+
 ```math
 \sup_{\substack{x\in H_+\ominus V_+,\,y\in H_-\ominus V_-\\r_B(x)r_B(y)\gt 0}}
-\frac{J_B(x,y)}{r_B(x)r_B(y)}=\infty . \tag{2}
+\frac{J_B(x,y)}{r_B(x)r_B(y)}=\infty .
 ```
 
 In fact (2) holds after removing arbitrary finite-dimensional coefficient subspaces on the two signs. Both $`R_+`$ and $`R_-`$ have infinite rank, even when the unrestricted same-sign blocks of $`B`$ have arbitrary rank. For the full marginal, after deleting any finite spectral span $`V`$ of $`R`$, the ratio is unbounded over unrestricted $`x,y\in V^\perp`$. These last tests allow either sign in each vector. All the spectral and rank conclusions for an individual optimizer also hold whenever $`\gamma(a)=\gamma(b)\gt 0`$. Every compact set of unit radii strictly below the right endpoint has a uniform positive gap below one both for the class (1) with fixed $`M`$ and, separately, for tests with either one-sign marginal of rank at most a fixed integer. The latter gap requires no lower bound on its positive eigenvalues.
@@ -55,9 +59,11 @@ P_{\sigma\tau}(u,v)=\sum_{ij}\frac{c_{ij}^{\sigma\tau}u_i v_j}
 
 For finite supports the squared norm is $`J_B(\sum_i u_i e_i^\sigma/\sqrt{\alpha_i^\sigma},\sum_j v_j e_j^\tau/\sqrt{\alpha_j^\tau})`$, and density gives the extension. Reversing the signs and arguments multiplies the map by $`-1`$. Denote the two sequence Hilbert spaces by $`K_\sigma`$. Define $`T_\sigma:K_\tau\times K_\sigma\times K_\tau\to K_\sigma`$ by
 
+**(3)**
+
 ```math
 \langle h,T_\sigma(u,v,w)\rangle
-   =\langle P_{\sigma\tau}(h,u),P_{\sigma\tau}(v,w)\rangle . \tag{3}
+   =\langle P_{\sigma\tau}(h,u),P_{\sigma\tau}(v,w)\rangle .
 ```
 
 This is bounded trilinear with norm at most $`M`$. The construction never inverts either marginal on its whole range.
@@ -71,8 +77,10 @@ F^\sigma(s)=\left(\frac{\sqrt{\alpha_i^\sigma}e_i^\sigma(\sigma s)}
 
 and take zero on the rest of the line. The bounded continuous row representatives and $`b\lt 1`$ give $`F^\sigma\in C_c\cap L^1\cap L^\infty`$. Let $`v=w+p-s`$ and $`\ell`$ be the folded length. The projected row equation becomes
 
+**(4)**
+
 ```math
-\lambda(1-s)F^\sigma(s)=\iint \ell\,T_\sigma(F^\tau(w),F^\sigma(p),F^\tau(v))\,dw\,dp,\qquad 0\lt s\lt b . \tag{4}
+\lambda(1-s)F^\sigma(s)=\iint \ell\,T_\sigma(F^\tau(w),F^\sigma(p),F^\tau(v))\,dw\,dp,\qquad 0\lt s\lt b .
 ```
 
 In fact $`Z(\sigma p,\tau v)=\sqrt{(1-p)(1-v)}P_{\sigma\tau}(F^\sigma(p),F^\tau(v))`$. In the scalar test with $`G_i^\sigma`$ the output $`W_b(\sigma s,t)`$ is supported on sign $`\tau`$ in $`t`$. There $`G_i^\sigma(\tau w)=\sqrt{1-w}\,P_{\sigma\tau}(\epsilon_i,F^\tau(w))`$, with $`\epsilon_i`$ the standard coordinate vector. The same-sign parts of $`G_i^\sigma`$ enter its orthonormality and the marginal eigenvalues, but no bound on their factor coefficients is needed. Substitution in the row pairing cancels the three inner depth weights. The two equal input orientations remove the factor $`1/2`$ in the isometric kernel. Multiplication by $`\sqrt{1-s}`$ gives (4). Finite coordinate projections converge in $`L^2`$ to the original factor components, and uniformly on the compact range of each $`F^\sigma`$. Boundedness of $`P_{\sigma\tau}`$ identifies the continuous expressions with the same components.
@@ -81,8 +89,10 @@ In fact $`Z(\sigma p,\tau v)=\sqrt{(1-p)(1-v)}P_{\sigma\tau}(F^\sigma(p),F^\tau(
 
 On the support of the integrands in (4),
 
+**(5)**
+
 ```math
-2\ell=1-|s-w|-|s-p|-|p+w-1| . \tag{5}
+2\ell=1-|s-w|-|s-p|-|p+w-1| .
 ```
 
 Thus each of the four terms in twice (4) is the convolution of one outer input with $`\phi`$ times the convolution of the other two, followed by the appropriate fixed bounded trilinear evaluation. The multipliers are $`1, |x|, |x|, |x-1|`$. Reflection of the $`v`$-input implements $`v=w+p-s`$. For the first difference use $`s-w=p-v`$, for the second $`s-p=w-v`$, and for the last $`s+v=p+w`$. All integrals are Bochner integrals. One may take the inner convolution in the projective tensor product of its input spaces, since $`\|u\otimes v\|_\pi=\|u\|\|v\|`$ and (3) factors through this norm under every permutation.
@@ -93,10 +103,12 @@ It follows that convolution of any profile or reflection $`f`$ with any compactl
 
 Here are details of the factorial estimate, including jump propagation. For each compactly supported piecewise smooth function $`f`$ with possible knots at the integers, let $`m_j(f)`$ be the supremum of the norms of its ordinary derivatives of order $`j`$ on the open unit intervals. Require finite one-sided endpoint limits through the orders already constructed. Write $`[f]_k=f(k+)-f(k-)`$. For $`n\ge2`$ and functions with piecewise derivatives through $`n-1`$, on the open unit intervals the ordinary $`n`$th derivative of a tensor convolution $`f*g`$ consists of
 
+**(6)**
+
 ```math
 f'_{\rm reg}*g^{(n-1)}_{\rm reg},\qquad
 \sum_k[f]_k\otimes g^{(n-1)}_{\rm reg}(\cdot-k),\qquad
-\sum_{j=0}^{n-2}\sum_k f^{(j+1)}_{\rm reg}(\cdot-k)\otimes[g^{(n-2-j)}]_k . \tag{6}
+\sum_{j=0}^{n-2}\sum_k f^{(j+1)}_{\rm reg}(\cdot-k)\otimes[g^{(n-2-j)}]_k .
 ```
 
 In the first term the convolution retains the order of the two tensor factors. Formula (6) is the expansion of $`(Df)*(D^{n-1}g)`$. Terms supported at sums of integer knots disappear on the open intervals. In particular the last group comes from convolution with derivatives of delta masses and belongs to the stated regular part there. Formula (6) holds at the regularity used in the induction because repeated integration by parts needs only the lower piecewise derivatives, the bounded last derivatives on the intervals, and their one-sided limits. The first term is continuous by translation in $`L^1`$ of the first factor and boundedness of the other. All terms have finite one-sided limits and continuous interior values. Hence the corresponding distribution has the asserted classical derivative on the open intervals. All supports lie in fixed intervals of bounded length, and the numbers of possible integer knots in all the convolutions are fixed.
@@ -107,8 +119,10 @@ Fix $`b_0\in(a,b)`$. On $`(0,b_0)`$ differentiating the left side of (4) gives $
 
 For the particular witness and a chosen new direction $`g`$, the gain can be bounded from measured row data. Write $`Z_f=\int f(s)Z(s,\cdot)\,ds`$, $`w=\langle\int g(s)W_b(s,\cdot)\,ds,Z_f\rangle`$, and assume $`w\ne0`$. For $`D_0=g\langle f,\cdot\rangle`$ the factor after the shear is exactly $`Z+tY`$, where $`Y=(D_0\otimes I+I\otimes D_0)Z`$. Indeed $`(D_0\otimes D_0)Z=0`$ by antisymmetry. Its two one-new-slot terms are orthogonal, so $`\langle Y,Z\rangle=0`$, $`\|Y\|^2=2\|g\|^2 r_B(f)`$ and $`\langle C_b Z,Y\rangle=2w`$. Dropping the nonnegative quadratic energy of $`Y`$ and maximizing over $`t`$ gives
 
+**(7)**
+
 ```math
-\gamma(b)\ge \frac{\lambda+\sqrt{\lambda^2+8|w|^2/(\|g\|^2r_B(f))}}2\gt \lambda . \tag{7}
+\gamma(b)\ge \frac{\lambda+\sqrt{\lambda^2+8|w|^2/(\|g\|^2r_B(f))}}2\gt \lambda .
 ```
 
 A nonzero $`w`$ remains nonzero under sufficiently accurate approximation of $`f,g`$ by step functions on their prescribed sign domains. Formula (7) gives a gain for the supplied witness whenever one such pairing is known. [Bandwidth variation](../toeplitz-bandwidth-shape.md)

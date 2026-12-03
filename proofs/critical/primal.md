@@ -12,8 +12,10 @@ u_{\ast} =\max\{4(1-\sqrt{3/5}),\log(5/2),3/4\}\lt 1 .
 
 **Theorem.** Each $`0\lt a\lt 1`$ has a bounded representative $`D_a`$ of the commutator polynomial satisfying $`s_{\rm ess}(D_a)\le u_{\ast}`$. Choose $`D_a`$ once by (2) below. If $`\gamma(a)\ge u_{\ast}`$, then
 
+**(1)**
+
 ```math
-\gamma(a)=\inf_{R\in\mathcal K_4}s(D_a+R) =\inf_{R\in\mathcal F_4}s(D_a+R). \tag{1}
+\gamma(a)=\inf_{R\in\mathcal K_4}s(D_a+R) =\inf_{R\in\mathcal F_4}s(D_a+R).
 ```
 
 Every multiplier strictly greater than $`\gamma(a)`$ in this range therefore has a bounded positive Gram on the whole Hilbert wedge. If $`a\lt b\lt 1`$ and $`\gamma(a)=\gamma(b)=1`$, the infimum (1) is unattained at $`a`$. Along every minimizing sequence $`R_j`$ at $`a`$, the number of positive eigenvalues of $`R_j`$ greater than any fixed $`0\lt h\lt 1-u_{\ast}`$ tends to infinity. In particular, finding at $`a_-`$ one minimizing sequence with uniformly bounded count at one such $`h`$ would prove $`a_-=a_+`$.
@@ -24,8 +26,10 @@ On complex coefficient profiles regarded as a real Hilbert space, the explicit P
 
 Fix $`a\lt A\lt 1`$, a coefficient circle of length $`L\gt 4A`$ and a real smooth $`0\le\zeta_{\ast}\le1`$ supported in $`(-A,A)`$ and equal to one near $`[-a,a]`$. Let $`\iota_a`$ extend functions by zero to the circle and let $`P_+`$ select the strictly positive Fourier frequencies. With real exterior squares set
 
+**(2)**
+
 ```math
-E_{\ast}=\sqrt2\,\zeta_{\ast}P_+\iota_a,\qquad R_{\ast}=\Lambda^2_{\mathbb R}E_{\ast},\qquad D_a=C_a+\tfrac12 R_{\ast}^{\ast}H_A R_{\ast} . \tag{2}
+E_{\ast}=\sqrt2\,\zeta_{\ast}P_+\iota_a,\qquad R_{\ast}=\Lambda^2_{\mathbb R}E_{\ast},\qquad D_a=C_a+\tfrac12 R_{\ast}^{\ast}H_A R_{\ast} .
 ```
 
 The target of $`E_{\ast}`$ is the realification of the complex coefficient band. Exterior pushforward takes simple wedges to simple wedges, so $`D_a`$ represents the same polynomial as $`C_a`$.
@@ -34,20 +38,26 @@ We first verify the compactness property of $`H_A`$ needed here. Each summand of
 
 For $`a\lt a'\lt A`$, choose a smooth cutoff $`\zeta`$ supported in $`(-a',a')`$ and equal to one near $`[-a,a]`$. The two Fourier maps are $`R_{\nu,N}=\Lambda^2_{\mathbb R}E_{\nu,N}`$. The low map $`E_{0,N}`$ has finite rank. The high map is $`E_{1,N}=\sqrt2\,\zeta P_+L_{1,N}\iota_a`$, where the high-frequency multiplier $`L_{1,N}`$ equals the identity outside a finite set of frequencies. In particular $`E_{1,N}-E_{\ast}`$ is compact. The frequency change is finite rank. For the spatial change put $`d=\zeta-\zeta_{\ast}`$, which vanishes on the old band, so $`dP_+\iota_a=[d,P_+]\iota_a`$. The commutator for each Fourier monomial has finite rank. Uniform approximation by trigonometric polynomials gives compactness for continuous $`d`$. Realification preserves compactness. Expanding the difference of the four-slot pullbacks now gives
 
+**(3)**
+
 ```math
-R_{1,N}^{\ast}H_A R_{1,N}-R_{\ast}^{\ast}H_A R_{\ast}\in\mathcal K_4 . \tag{3}
+R_{1,N}^{\ast}H_A R_{1,N}-R_{\ast}^{\ast}H_A R_{\ast}\in\mathcal K_4 .
 ```
 
 The real/complex comparison supplies the exact residual $`J_N`$ in
 
+**(4)**
+
 ```math
-C_a=R_{0,N}^{\ast}C_{a'}R_{0,N}+\tfrac12 R_{1,N}^{\ast}C_{\mathbb C,a'}R_{1,N}+J_N, \qquad \|J_N\|\le e_N\longrightarrow0, \qquad \sum_{\nu=0}^1 R_{\nu,N}^{\ast}R_{\nu,N}\le I . \tag{4}
+C_a=R_{0,N}^{\ast}C_{a'}R_{0,N}+\tfrac12 R_{1,N}^{\ast}C_{\mathbb C,a'}R_{1,N}+J_N, \qquad \|J_N\|\le e_N\longrightarrow0, \qquad \sum_{\nu=0}^1 R_{\nu,N}^{\ast}R_{\nu,N}\le I .
 ```
 
 Here $`a'`$ and $`\zeta`$ stay fixed while $`N\to\infty`$. On the finite coefficient image of $`E_{0,N}`$, take a representative $`C'_{0,N}\le\gamma(a')I`$ of the natural polynomial, which exists by closedness of the finite SOS cone for this polynomial. Replace the low Gram in (4) by $`C'_{0,N}`$ and the high Gram by the restriction of $`C'_{\mathbb C,A}`$. Retain $`J_N`$ exactly. By (3) and the finite rank of the low correction, the resulting operator $`M_N`$ belongs to $`D_a+\mathcal K_4`$. The trace budget in (4) gives
 
+**(5)**
+
 ```math
-s(M_N)\le\max\{\gamma(a'),u_{\ast}\}+e_N,\qquad s_{\rm ess}(M_N)\le u_{\ast}+e_N . \tag{5}
+s(M_N)\le\max\{\gamma(a'),u_{\ast}\}+e_N,\qquad s_{\rm ess}(M_N)\le u_{\ast}+e_N .
 ```
 
 For the second inequality discard the finite-rank low term and use $`R_{1,N}^{\ast}R_{1,N}\le I`$. Compact perturbations preserve the upper essential edge, by its variational formula as the infimum of the spectral upper edges on finite-codimensional orthogonal complements. Letting $`N\to\infty`$ proves $`s_{\rm ess}(D_a)\le u_{\ast}`$. In the first inequality take $`N\to\infty`$ and then $`a'\downarrow a`$. Continuity of $`\gamma`$ gives the upper bound in (1). Every correction annihilates feasible duals, which gives the opposite bound. If $`P_n=\Lambda^2P_{U_n}`$ for any increasing dense coefficient exhaustion, then $`P_n\to I`$ strongly and $`P_nRP_n\to R`$ in norm for compact $`R`$. Each $`P_nRP_n`$ is a finite-coefficient four-form. This proves the second equality in (1).
@@ -58,8 +68,10 @@ Suppose $`\gamma(a)=\gamma(b)=1`$ with $`0\lt a\lt b\lt 1`$. Trace compactness g
 
 Let $`R\in\mathcal K_4`$ satisfy $`s(D_a+R)\le1+\varepsilon`$. Fix $`0\lt t\lt 1-u_{\ast}`$ and let $`P=\mathbf1_{(1-t,\infty)}(D_a+R)`$. This spectral projection has finite rank. Write $`\beta_1\ge\beta_2\ge\cdots`$ for the eigenvalues of a fixed optimizer $`B`$, with multiplicity. If $`\mathrm{rank}P\le r`$, positivity and the spectral theorem give
 
+**(6)**
+
 ```math
-\varepsilon=\mathrm{tr}(((1+\varepsilon)I-D_a-R)B) \ge(t+\varepsilon)\mathrm{tr}((I-P)B) \ge(t+\varepsilon)\sum_{j\gt r}\beta_j . \tag{6}
+\varepsilon=\mathrm{tr}(((1+\varepsilon)I-D_a-R)B) \ge(t+\varepsilon)\mathrm{tr}((I-P)B) \ge(t+\varepsilon)\sum_{j\gt r}\beta_j .
 ```
 
 For the last inequality, $`r`$ units of diagonal weight of a projection can capture at most the sum of the $`r`$ largest eigenvalues. The tail on the right is positive for each fixed $`r`$. Along every minimizing sequence the number of eigenvalues of $`D_a+R_j`$ above $`1-t`$ thus tends to infinity.

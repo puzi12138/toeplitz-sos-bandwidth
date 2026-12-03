@@ -12,16 +12,20 @@ Toeplitz 平方和乘子取值为一的区间，其两个端点可以通过交�
 
 $`\bigwedge^2 V`$ 上的迹一 Plücker 对偶是正迹类算子 $`B`$，其与每个在所有简单楔 $`x\wedge y`$ 上取零的有界对称二次型的迹配对均为零。记 $`\mathcal B_r(V)`$ 为算子秩不超过正整数 $`r`$ 的这类对偶。定义
 
+**(1)**
+
 ```math
-\begin{aligned} g_{n,r}(b)&=\sup_{B\in\mathcal B_r(V_{n,b})}\mathrm{tr}(C_{n,b}B), \\ g_r(a)&=\sup_{B\in\mathcal B_r(V_a)}\mathrm{tr}(C_aB), \\ d_{n,r}&=\max\{0\le b\lt n:g_{n,r}(b)\le1\}, \\ a_r&=\inf\bigl(\{0\lt a\lt 1:g_r(a)\gt 1\}\cup\{1\}\bigr). \end{aligned} \tag{1}
+\begin{aligned} g_{n,r}(b)&=\sup_{B\in\mathcal B_r(V_{n,b})}\mathrm{tr}(C_{n,b}B), \\ g_r(a)&=\sup_{B\in\mathcal B_r(V_a)}\mathrm{tr}(C_aB), \\ d_{n,r}&=\max\{0\le b\lt n:g_{n,r}(b)\le1\}, \\ a_r&=\inf\bigl(\{0\lt a\lt 1:g_r(a)\gt 1\}\cup\{1\}\bigr). \end{aligned}
 ```
 
 外平方空间为零时取值为零。记 $`\gamma`$ 为不限制秩的连续乘子，$`[a_-,a_+]=\{a:\gamma(a)=1\}`$，其中 $`0\lt a_-\le a_+\lt 1`$。在格点上通过**所有**秩检验的最大半带宽为 $`b_{\rm SOS}(n)`$，它正是原多项式的平方和阈值。已证的阈值选择定理给出 $`b_{\rm SOS}(n)/n\to a_-`$。[连续模型的归一化与对偶](https://github.com/puzi12138/math-research/blob/fe8c9095741569eaac181cf0b435b663b1ca1d0f/proofs/toeplitz-sos-bandwidth-limit.zh-CN.md) · [不限制秩的阈值选择定理](../toeplitz-sos-threshold-selection.zh-CN.md)
 
 **定理。** 对每个固定的 $`r`$ 都有 $`d_{n,r}/n\to a_r`$。令 $`r\to\infty`$ 时，$`a_r`$ 单调下降至 $`a_+`$。特别地，
 
+**(2)**
+
 ```math
-\lim_{r\to\infty}\lim_{n\to\infty}\frac{d_{n,r}}{n}=a_+,\qquad \lim_{n\to\infty}\lim_{r\to\infty}\frac{d_{n,r}}{n}=a_-. \tag{2}
+\lim_{r\to\infty}\lim_{n\to\infty}\frac{d_{n,r}}{n}=a_+,\qquad \lim_{n\to\infty}\lim_{r\to\infty}\frac{d_{n,r}}{n}=a_-.
 ```
 
 两个迭代极限相等，当且仅当 $`\gamma`$ 的单位水平集为单点。若 $`a_r\lt 1`$，它是 $`g_r=1`$ 的唯一半径。若 $`a_r=1`$，所有 $`a\lt 1`$ 均有 $`g_r(a)\lt 1`$。两种情形都有实例。秩一与秩二在每个固定真子带上都有严格间隙，因而 $`a_1=a_2=1`$。在 $`a_+`$ 右侧存在有限维严格分离见证，故所有充分大的固定秩都有 $`a_r\lt 1`$。[低秩间隙和系数支撑](https://github.com/puzi12138/math-research/blob/fe8c9095741569eaac181cf0b435b663b1ca1d0f/proofs/toeplitz-unit-level-duals.zh-CN.md)
@@ -30,8 +34,10 @@ $`\bigwedge^2 V`$ 上的迹一 Plücker 对偶是正迹类算子 $`B`$，其与�
 
 给定有界实系数映射 $`E`$，令 $`R=\bigwedge^2E`$。推前 $`RBR^*`$ 保持正性和齐次 Plücker 约束，因为 $`R(x\wedge y)=Ex\wedge Ey`$，每个目标空间的关系式拉回后仍是关系式。推前的秩仍至多为 $`r`$，目标为复空间的实化时同样成立。非零推前可再按迹归一化。系数空间的嵌入给出关于带宽的单调性。等距伸缩到 $`[-1,1]`$ 后检验空间固定，自然 Gram 算子的范数变动满足以下界，其中 $`g_r(0)=0`$，
 
+**(3)**
+
 ```math
-|g_r(x)-g_r(y)|\le 12(1-A)^{-3}|x-y|,\qquad 0\le x,y\le A\lt 1. \tag{3}
+|g_r(x)-g_r(y)|\le 12(1-A)^{-3}|x-y|,\qquad 0\le x,y\le A\lt 1.
 ```
 
 令
@@ -42,16 +48,20 @@ u_*=\max\{4(1-\sqrt{3/5}),\,\log(5/2),\,3/4\}\lt 23/25\lt 1.
 
 若 $`a_j\to a\lt 1`$，迹一对偶 $`B_j\in\mathcal B_r(V_{a_j})`$ 的目标趋于 $`\lambda=g_r(a)\gt u_*`$，则它们的零延拓在迹范数下相对紧。取 $`a\lt a'\lt 1`$，固定一个在 $`[-a,a]`$ 的邻域内为一、支撑于 $`(-a',a')`$ 的截断函数。低频傅里叶窗口的外平方映射 $`R_{0,N}`$ 具有有限秩，像的迹为 $`t_{j,N}=\mathrm{tr}(R_{0,N}B_jR_{0,N}^*)`$，能量不超过 $`g_r(a')t_{j,N}`$。高频复窗口计入实化因子 $`1/2`$ 后，每单位迹的能量不超过 $`u_*`$。两窗迹的和至多为一。对固定截断，算子误差 $`e_N\to0`$。取有限秩正交投影 $`P_N\succeq R_{0,N}^*R_{0,N}`$，得到
 
+**(4)**
+
 ```math
-\limsup_{j\to\infty}\mathrm{tr}((I-P_N)B_j) \le\frac{g_r(a')-\lambda+e_N}{g_r(a')-u_*}. \tag{4}
+\limsup_{j\to\infty}\mathrm{tr}((I-P_N)B_j) \le\frac{g_r(a')-\lambda+e_N}{g_r(a')-u_*}.
 ```
 
 分母至少为 $`\lambda-u_*\gt 0`$。先利用式 (3) 取 $`a'`$ 靠近 $`a`$，再增大 $`N`$。正的迹一 $`B`$ 满足 $`\|B-P_NBP_N\|_1\le2\sqrt{\mathrm{tr}((I-P_N)B)}`$。有限维压缩相对紧，由此得到原序列的迹范数相对紧性。每个极限仍为正、迹一、秩不超过 $`r`$，满足全部 Plücker 约束。对任意 $`\eta\gt 0`$ 检查 $`V_{a+\eta}`$ 的外部可知极限支撑在 $`V_a`$，能量则可与同一较大带上的有界 Gram 配对取极限。因而 $`g_r(a)`$ 有最优对偶。[实、复傅里叶窗口与紧性估计](https://github.com/puzi12138/math-research/blob/fe8c9095741569eaac181cf0b435b663b1ca1d0f/proofs/toeplitz-dual-compactness.zh-CN.md)
 
 设 $`B`$ 达到固定秩最优值。对旧带任一符号半轴内的秩一系数算子 $`D`$，映射 $`I+tD`$ 的两种小变分经归一化都保持秩上限，故 $`B`$ 对这些变分驻定。它的单个系数坐标的支撑维数至多为 $`2r`$，所以两侧边际均为有限秩，满足驻定见证接触定理所需的异号联合质量乘积界。对 $`\lambda=g_r(a)\gt u_*`$，该定理给出有限整数 $`m\ge0`$ 与 $`A_B\gt 0`$，使得
 
+**(5)**
+
 ```math
-g_r(a+h)\ \ge\ \lambda+A_Bh^{2m+1}+o(h^{2m+1}) \qquad(h\downarrow0). \tag{5}
+g_r(a+h)\ \ge\ \lambda+A_Bh^{2m+1}+o(h^{2m+1}) \qquad(h\downarrow0).
 ```
 
 扩带所用的系数图映射投影回旧带后等于恒等映射，故新见证仍满足秩约束。在所有保号图中增益的最优主项为 $`A_Bh^{2m+1}`$，向内裁剪同一最优对偶损失的主项相同。由带宽单调性，对所有 $`a\lt b\lt 1`$ 均有 $`g_r(b)\gt g_r(a)`$。取 $`\lambda=1`$，结合连续性即得 $`a_r`$ 两侧的严格符号。[驻定见证的带宽接触定理](../plateau/contact.zh-CN.md) · [有限秩刚性的独立证明](../plateau/rank.zh-CN.md)
@@ -60,14 +70,18 @@ g_r(a+h)\ \ge\ \lambda+A_Bh^{2m+1}+o(h^{2m+1}) \qquad(h\downarrow0). \tag{5}
 
 以 $`g_r(1)=\sup_{a\lt 1}g_r(a)`$ 延拓到全带端点。对每个固定秩上限 $`r`$，
 
+**(6)**
+
 ```math
-\lim_{n\to\infty}\max_{0\le b\lt n}|g_{n,r}(b)-g_r(b/n)|=0 . \tag{6}
+\lim_{n\to\infty}\max_{0\le b\lt n}|g_{n,r}(b)-g_r(b/n)|=0 .
 ```
 
 先取 $`b_n/n\to a\lt 1`$ 与 $`a\lt a'\lt 1`$。两条进入 $`V_{a'}`$ 的实傅里叶插值映射，其外平方满足
 
+**(7)**
+
 ```math
-\sum_{\nu=0}^1 R_{\nu,n}^*R_{\nu,n}\preceq I,\qquad \left\|C_{n,b_n}-\sum_{\nu=0}^1R_{\nu,n}^*C_{a'}R_{\nu,n}\right\|=o(1). \tag{7}
+\sum_{\nu=0}^1 R_{\nu,n}^*R_{\nu,n}\preceq I,\qquad \left\|C_{n,b_n}-\sum_{\nu=0}^1R_{\nu,n}^*C_{a'}R_{\nu,n}\right\|=o(1).
 ```
 
 将式 (7) 用于一个格点对偶。两个像各自的能量至多为 $`g_r(a')`$ 乘该像自身的迹。相加这两个标量不等式即得 $`\limsup_n g_{n,r}(b_n)\le g_r(a')`$。由式 (3) 可令 $`a'\downarrow a`$。
@@ -76,8 +90,10 @@ g_r(a+h)\ \ge\ \lambda+A_Bh^{2m+1}+o(h^{2m+1}) \qquad(h\downarrow0). \tag{5}
 
 对 $`b_n/n\to1`$ 的情形，给每个对偶施加全带定理中的对数深度窗。各窗外平方像的迹积分至多为原迹。若一个窗中已占整数深度的最大值超过 $`n/2`$，则该窗落在下式的真子带 $`\lfloor a_L n\rfloor`$。其余窗口为两个不重叠的 Hankel 角部。有限 Laguerre 系数嵌入在角部精确保留实际 Gram 与系数内积。将所嵌入的有限组剖面截断后伸缩到半深度，可在连续真子带内逼近原能量。这些都是保秩的系数操作，故角部商至多为 $`g_r(1)`$。以已证的整数深度窗误差得，对所有 $`L\gt 0`$，
 
+**(8)**
+
 ```math
-g_{n,r}(n-1)\le \max\{g_r(1),\,g_{n,r}(\lfloor a_Ln\rfloor)\}+164/L^2, \qquad a_L=1-e^{-L}/2 . \tag{8}
+g_{n,r}(n-1)\le \max\{g_r(1),\,g_{n,r}(\lfloor a_Ln\rfloor)\}+164/L^2, \qquad a_L=1-e^{-L}/2 .
 ```
 
 固定 $`L`$ 令 $`n\to\infty`$，应用真子带结论，再令 $`L\to\infty`$。从每个固定真子带用单调性得到反向下界。于是对 $`[0,1]`$ 上每个收敛的带宽比序列都有 $`g_{n,r}(b_n)\to g_r(a)`$，紧性即给式 (6)。[全带宽局部化与精确 Laguerre 嵌入](../full-width/README.zh-CN.md)
@@ -88,8 +104,10 @@ g_{n,r}(n-1)\le \max\{g_r(1),\,g_{n,r}(\lfloor a_Ln\rfloor)\}+164/L^2, \qquad a_
 
 输入正整数 $`r`$ 和正有理数 $`\epsilon`$，同一个算法会返回满足 $`0\le p\lt q\le1`$、$`q-p\lt \epsilon`$ 且 $`p\le a_r\le q`$ 的有理端点。对有理数 $`0\lt a\lt a'\le A\lt 1`$，令 $`U_N\subset V_{a'}`$ 为实低频窗口的截断三角多项式空间，取 $`\beta=23/25`$。高频窗口每单位迹的能量至多为 $`\beta`$。由式 (3) 和有效窗误差有
 
+**(9)**
+
 ```math
-\max(m_r,\beta)-12(1-A)^{-3}(a'-a) \ \le\ \max(g_r(a),\beta)\ \le\ \max(m_r,\beta)+e, \qquad m_r=g_r(U_N). \tag{9}
+\max(m_r,\beta)-12(1-A)^{-3}(a'-a) \ \le\ \max(g_r(a),\beta)\ \le\ \max(m_r,\beta)+e, \qquad m_r=g_r(U_N).
 ```
 
 先令 $`a'`$ 充分靠近 $`a`$。随后依次选择核近似和窗大小可有效地将 $`e`$ 任意减小。具体地，在长度 $`L=5`$ 的圆上取次数为 $`d`$、绝对值不超过 $`M`$ 的三角多项式，在一致范数下以误差 $`\eta`$ 逼近核。对 $`N\gt 2d`$ 可取 $`e=2L\eta+120LM(4d+1)^2d/N`$。每项估计分别用于单个窗口的像，保留了秩约束。[有效窗口参数与误差界](../threshold-location/threshold-bracketing.zh-CN.md)
@@ -108,8 +126,10 @@ g_{n,r}(n-1)\le \max\{g_r(1),\,g_{n,r}(\lfloor a_Ln\rfloor)\}+164/L^2, \qquad a_
 
 对 $`a_+\lt x\lt 1`$，记 $`R(x)`$ 为目标严格大于一的连续对偶所需的最小秩，$`\mathcal O_+`$ 为 $`a_+`$ 处不限制秩的迹一最优对偶全体。则
 
+**(10)**
+
 ```math
-R(x)=\min\{r:a_r\lt x\},\qquad \lim_{x\downarrow a_+}R(x)=\min_{B\in\mathcal O_+}\mathrm{rank}B . \tag{10}
+R(x)=\min\{r:a_r\lt x\},\qquad \lim_{x\downarrow a_+}R(x)=\min_{B\in\mathcal O_+}\mathrm{rank}B .
 ```
 
 若所有最优对偶均为无限秩，右侧取 $`+\infty`$。当 $`x`$ 下降时，$`R(x)`$ 单调不减。若 $`r_*`$ 是第一个满足 $`a_{r_*}=a_+`$ 的秩，则所有更小秩的阈值均严格大于 $`a_+`$，故 $`R(x)=r_*`$ 对所有充分靠近 $`a_+`$ 的右侧 $`x`$ 成立。若每个有限秩阈值都严格大于 $`a_+`$，则 $`x\downarrow a_+`$ 时，任何固定秩上限最终都不足以分离。
@@ -120,8 +140,10 @@ R(x)=\min\{r:a_r\lt x\},\qquad \lim_{x\downarrow a_+}R(x)=\min_{B\in\mathcal O_+
 
 对**每一条**趋于无穷的正整数序列 $`r(n)`$，
 
+**(11)**
+
 ```math
-a_-\le\liminf_{n\to\infty}\frac{d_{n,r(n)}}n \le\limsup_{n\to\infty}\frac{d_{n,r(n)}}n\le a_+. \tag{11}
+a_-\le\liminf_{n\to\infty}\frac{d_{n,r(n)}}n \le\limsup_{n\to\infty}\frac{d_{n,r(n)}}n\le a_+.
 ```
 
 下界来自 $`d_{n,r(n)}\ge b_{\rm SOS}(n)`$。对每个固定 $`j`$，最终 $`r(n)\ge j`$，故 $`d_{n,r(n)}\le d_{n,j}`$。先令 $`n\to\infty`$ 再令 $`j\to\infty`$ 即得上界。
@@ -130,8 +152,10 @@ a_-\le\liminf_{n\to\infty}\frac{d_{n,r(n)}}n \le\limsup_{n\to\infty}\frac{d_{n,r
 
 对应的乘子函数值对每条 $`r(n)\to\infty`$ 的路径都满足
 
+**(12)**
+
 ```math
-\lim_{n\to\infty}\max_{0\le b\lt n}|g_{n,r(n)}(b)-\gamma(b/n)|=0 . \tag{12}
+\lim_{n\to\infty}\max_{0\le b\lt n}|g_{n,r(n)}(b)-\gamma(b/n)|=0 .
 ```
 
 在每个真子带，有限维系数压缩给出 $`g_j\uparrow\gamma`$。在全带端点可交换关于真子带半径和有限秩的两个上确界，仍得同一结论。各函数在 $`[0,1]`$ 上连续，故 Dini 定理给出 $`g_j\to\gamma`$ 的一致收敛。固定 $`j`$ 后，在每个格点带宽上最终有 $`g_{n,j}(b)\le g_{n,r(n)}(b)\le\gamma_{n,b}`$。对两端分别用式 (6) 和不限制秩的全带一致收敛，再令 $`j\to\infty`$ 即证式 (12)。因此，乘子值本身沿每条秩上限趋于无穷的路径都收敛，式 (2) 的取极限次序影响的是单位阈值的选择。[不限制秩的全带一致收敛](../full-width/README.zh-CN.md)

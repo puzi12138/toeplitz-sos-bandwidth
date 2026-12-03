@@ -15,20 +15,22 @@ t=\mathrm{tr}S,\qquad \tau=\mathrm{tr}P+\mathrm{tr}Q,\qquad
 
 原半亏损对偶配对为 $`\delta+\tau-2\langle K,Y\rangle`$。令 $`\kappa`$ 为 $`|K[x,y]|`$ 在两侧单位简单二向量上的任一上界。可取 $`\kappa=\|U\|\le1`$。写 $`\mathrm{mass}(y)`$ 为 $`y`$ 在反对称标准形中各平面系数的绝对值之和，并令 $`d(Y)=\min_{\|e\|=1}\mathrm{mass}(Y^Te)`$。每个严格负配对同时满足
 
+**(1)**
+
 ```math
 \delta+(1-\kappa)\tau \lt 2\kappa d(Y)
  \le 2\sqrt2\,\kappa\,\sigma_3(Y),\qquad
  \delta\lt (\sqrt{3/2}\,\kappa-1)\tau.
- \tag{1}
 ```
 
 特别地，$`\mathrm{rank}Y\le2`$ 时原配对至少为 $`\delta+(1-\kappa)\tau`$。$`Y`$ 的秩与 $`S`$ 的秩是两个不同的量，整个结论允许 $`S`$ 有任意秩。
 
 还有一个仅用剖面空间的平方和充分条件。在共同的深度 Hilbert 空间中设 $`\rho=\|\Pi_E\Pi_F\|`$ 为最小主角的余弦，$`v\le1`$ 是共同深度域上完整转移核的范数上界。若
 
+**(2)**
+
 ```math
 v(1+\rho^2)\le1+\sqrt{2/3},
- \tag{2}
 ```
 
 则这个三乘五限制在原系数下是平方和。尤其 $`\rho\le(2/3)^{1/4}`$ 时可直接使用。没有关于剖面函数符号的假设。
@@ -63,10 +65,11 @@ v(1+\rho^2)\le1+\sqrt{2/3},
 
 写 $`Q'=BB^T`$，列 $`b_j'`$ 皆简单。令 $`A=Y(Q')^\dagger B`$，则 $`AB^T=Y`$、$`AA^T\preceq P`$。三维正侧的所有列 $`a_j`$ 均简单。因而
 
+**(3)**
+
 ```math
 2\sum_j\|a_j\|\|b_j'\|\le\mathrm{tr}P+\mathrm{tr}Q'=\mu(Y),
  \qquad |2\langle K,Y\rangle|\le\kappa\mu(Y).
- \tag{3}
 ```
 
 ## 满行秩与剖面主角
@@ -75,9 +78,10 @@ v(1+\rho^2)\le1+\sqrt{2/3},
 
 再取 $`\Lambda^2E`$ 的三个正交坐标方向，令 $`P_i`$ 为删去第 $`i`$ 个方向的投影。它们之和为 $`2I`$。给最小纯完成的两侧作倒数比例缩放，得到 $`\mathrm{tr}P=\mathrm{tr}Q=\mu(Y)/2`$（$`Y=0`$ 单独显然）。同样缩放压缩后的完成，给出 $`\mu(P_iY)\le2\sqrt{\mathrm{tr}(P_iP)\mathrm{tr}Q}`$。求和并用 Cauchy–Schwarz，
 
+**(4)**
+
 ```math
 \tfrac12\sum_i\mu(P_iY)\le\sqrt{3/2}\,\mu(Y).
- \tag{4}
 ```
 
 结合 $`Y=\tfrac12\sum_iP_iY`$ 与 (3) 证明 (1) 的第二式。

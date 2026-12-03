@@ -10,9 +10,10 @@ A common bounded real coefficient window $`w(\log p-j)`$ on the two signed depth
 
 **Theorem 1 (translation averages).** Fix any trace-one finite-dimensional full-width Plücker witness $`B^+`$ of excess $`\delta_{\ast}\gt 0`$ on smooth, compactly supported positive-depth profiles. There is an $`\alpha=\alpha(B^+)\gt 0`$ such that for every sufficiently large $`L`$ there is a trace-one finite-dimensional feasible dual $`B_L`$, supported in a band strictly below full width, satisfying the following two relations for every such real window of length at most $`L`$.
 
+**(1)**
+
 ```math
 q(B_L)=\alpha/L^2,\qquad \int_{\mathbb R} q((B_L)_j)\,dj\lt 0
-\tag{1}
 ```
 
 The same witness $`B_L`$ tests all shapes including windows of arbitrarily small effective width. The supremum of the integrals in (1) is zero. Equivalently, for each sufficiently small prescribed excess $`\delta\gt 0`$ there is such a witness for which every average of width at most $`\sqrt{\alpha/\delta}`$ is negative. Theorem 2 below treats windows selected individually, including their positions.
@@ -23,18 +24,20 @@ A smooth witness $`B^+`$ exists. The known strict finite-band obstruction gives 
 
 The raw profile $`f(p)=2e^{-p}`$, $`p\gt 0`$, has norm one in $`L^2(p\,dp)`$. Put one copy on each sign in the half-line model and let $`z=f_+\wedge f_-`$. The kernel $`2e^{-(x+y)}`$ is the orthogonal projection onto the unit vector $`\sqrt2e^{-x}`$. We abbreviate $`T(zz^{\ast})`$ and $`E(zz^{\ast})`$ by $`T(z)`$ and $`E(z)`$, obtaining $`T(z)=E(z)=1`$. We prove the uniform relative bound
 
+**(2)**
+
 ```math
 \int [T(R_jz)-E(R_jz)]\,dj
 \ge\frac{\eta}{(L+2)^2}\int T(R_jz)\,dj
-\tag{2}
 ```
 
 for every admissible real window. One choice of constants is
 
+**(3)**
+
 ```math
 h=\log2,\qquad \mu=3h-2\gt 0,\qquad b_0=\frac{4160h}{\mu},\qquad
 \eta=\frac18\left(\frac{\mu}{1040b_0}\right)^2\gt 0.
-\tag{3}
 ```
 
 A simultaneous translation allows the support of $`w`$ to lie in $`[0,L]`$. Let $`H_j(x,y)=2e^{-(x+y)}w(\log(x+y)-j)`$. Its squared Hilbert–Schmidt norm is $`t(j)\gt 0`$. For $`F=w^2`$ and $`\rho(u)=4e^{2u}\exp(-2e^u)`$,
@@ -54,16 +57,18 @@ D=t\int H_j(x,y)^2b(x)b(y)\,dx\,dy
 For $`u=H_j(x,y)H_j(x',y')`$ and $`v=H_j(x,y')H_j(x',y)`$,
 $`D=\int b(x)b(y)(u^2-v^2)`$. Since $`0\le b\le1`$, $`\int|u-v|^2=2(T-E)`$ and $`\int|u+v|^2\le4T`$, Cauchy–Schwarz gives
 
+**(4)**
+
 ```math
 \int [T(R_jz)-E(R_jz)]\,dj\ge\tfrac18\|D/t\|_2^2.
-\tag{4}
 ```
 
 To express the covariance through translates of $`t`$, write $`Kt(j)=\int_0^h k(v)t(j+v)\,dv`$, $`k(v)=2e^{-v}`$ on $`[0,h]`$. Then
 
+**(5)**
+
 ```math
 D(j)=\tfrac14\big[t(j)t(j+h)-(Kt(j))^2\big].
-\tag{5}
 ```
 
 Indeed $`x/(x+y)`$ is uniform on $`[0,1]`$ under the product exponential density conditional on $`x+y`$. Both observables together replace $`t(j)`$ by $`t(j+h)/4`$. One observable replaces it by $`\int_0^1 (1+s)^{-2}t(j+\log(1+s))\,ds=Kt(j)/2`$.
@@ -94,9 +99,10 @@ The last bound follows, for instance, from $`0.693\lt h\lt 0.694`$ and $`e^{0.02
 
 The probability density $`\rho`$ puts at least $`1/4`$ of its mass in $`[-1,1]`$. Indeed its unlogged density is $`4p e^{-2p}`$, whose integral on $`[1/2,1]`$ is at least $`2e^{-2}\gt 1/4`$. The convolution formula for $`t`$ puts at least $`\|t\|_1/4`$ of its mass in $`[-L-1,1]`$. Consequently
 
+**(6)**
+
 ```math
 \|t\|_1^2\le16(L+2)\|t\|_2^2.
-\tag{6}
 ```
 
 Set $`R=b_0(L+2)`$ and $`\varphi(j)=\int_0^\infty e^{-v/R}g(j-v)\,dv`$. This gives $`\varphi\ge0`$, $`\varphi'=g-\varphi/R`$, $`\|\varphi\|_2\le R\|t\|_2`$ and $`\|\varphi\|_\infty\le\|t\|_1`$. Taking adjoints in the formula for $`J`$ yields
@@ -111,26 +117,29 @@ The smooth density $`\rho`$ and its first derivative are integrable, so these co
 
 For large $`L`$, truncate $`f`$ to $`[e^{-2L},L^2]`$ on both signs and denote the resulting unnormalized wedge by $`\tilde z`$. In the original trace distribution, the two depths $`P,Q`$ are independent with density $`4p e^{-2p}`$. Their sum $`Z=P+Q`$ has the Gamma distribution of shape four and rate two, independently of $`P/(P+Q)`$. This follows directly by the change $`(P,Q)=(Zu,Z(1-u))`$. In particular the log ratio $`V=\log(P/Q)`$ has density
 
+**(7)**
+
 ```math
 h_0(v)=\frac{6e^{2v}}{(1+e^v)^4}\gt 0
-\tag{7}
 ```
 
 and is independent of $`Z`$. The window average of squared norms weights this joint law by $`A_F(v)=\int F(s)F(s+v)\,ds`$. It vanishes for $`|v|\gt L`$. For $`|v|\le L`$, the removal of one depth above $`L^2`$ forces $`Z\gt L^2`$, and the removal of one below $`e^{-2L}`$ forces $`Z\le 2e^{-L}`$. Thus
+
+**(8)**
 
 ```math
 \int\|R_j(z-\tilde z)\|^2\,dj
 \le r_L\int T(R_jz)\,dj,\qquad
 r_L=\Pr(Z\le2e^{-L})+\Pr(Z\gt L^2)=O(e^{-4L}+L^6e^{-2L^2}).
-\tag{8}
 ```
 
 The natural excess operator $`C-I`$ has norm at most three. The cut is an orthogonal coefficient projection commuting with the windows and decreases each localized trace. Cauchy–Schwarz in $`j`$ and (8) bound the change of the integrated excess by $`6\sqrt{r_L}\int T(R_jz)\,dj`$. Normalize $`\tilde z`$ and dilate its upper depth to $`1/2`$ in the actual Toeplitz interval. Denote the resulting feasible simple projector by $`B_L^0`$. Common dilation only translates $`j`$ in the integrals, and all the occupied depths belong to an unfolded corner. Since the unnormalized integrated excess is negative for sufficiently large $`L`$, division by $`\|\tilde z\|^2\le1`$ preserves its upper bound. We have
 
+**(9)**
+
 ```math
 \int q((B_L^0)_j)\,dj
 \le\left[-\frac{\eta}{(L+2)^2}+6\sqrt{r_L}\right]\int T(R_jz)\,dj.
-\tag{9}
 ```
 
 The singular values of the repeated Hankel profile give $`q_L^0\le0`$ for its unwindowed excess. Before dilation, the loss of squared norm on either coefficient is at most $`2e^{-4L}+(1+2L^2)e^{-2L^2}`$. The cropped wedge therefore converges in Hilbert norm fast enough to give $`q_L^0=o(L^{-2})`$.
@@ -139,10 +148,11 @@ The singular values of the repeated Hankel profile give $`q_L^0\le0`$ for its un
 
 The trace distribution of $`B^+`$ has a bounded, compactly supported density in its two log-depth coordinates. Indeed a finite factorization consists of finite sums of products of smooth compactly supported signed profiles, and the trace density sums their squares. Its pushforward by the coordinate difference is a bounded compactly supported density $`h_+(v)`$. By (7) there is a finite $`K\ge1`$ with $`h_+\le K h_0`$ everywhere up to null sets. For every real window, $`A_F\ge0`$ and
 
+**(10)**
+
 ```math
 \int T((B^+)_j)\,dj\le K\int T(R_jz)\,dj,\qquad
 \int q((B^+)_j)\,dj\le 3K\int T(R_jz)\,dj ,
-\tag{10}
 ```
 
 where the second inequality uses the full natural energy bound four. Choose $`\alpha=\eta\delta_{\ast}/(6K)\gt 0`$, set

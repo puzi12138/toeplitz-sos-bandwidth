@@ -24,11 +24,12 @@
 
 令 $`C_a`$ 为 $`\tfrac12\|[T_x,T_y]\|_{\rm HS}^2`$ 的自然楔 Gram 算子。下面的表示同时给出其有界性。把实楔等距嵌入反对称张量空间，使 $`x\wedge y`$ 对应到 $`(x(s)y(t)-y(s)x(t))/\sqrt2`$。令 $`\sigma(s,t)`$ 在 $`s\gt 0\gt t`$ 时等于 $`1`$，在 $`t\gt 0\gt s`$ 时等于 $`-1`$，在其余情形等于零。在任意固定的带宽 $`A\lt 1`$ 内，算子沿 $`s+t=u+v`$ 的纤维作用，其核为
 
+**(1)**
+
 ```math
 K(s,t,u,v)=
 \frac{\sigma(s,t)\sigma(u,v)\min_{r\in\{s,t,u,v\}}\{|r|,1-|r|\}}
 {2\sqrt{\omega(s)\omega(t)\omega(u)\omega(v)}}.
-\tag{1}
 ```
 
 为核对归一化，写 $`S_s f(r)=\mathbf 1_{(0,1)}(r-s)f(r-s)`$。同号位移交换。对 $`p,q\gt 0`$，$`[S_p,S_{-q}]`$ 的总位移为 $`d=p-q`$。在 $`r\in[\max(0,d),\min(1,1+d)]`$ 上，两个乘积的指示函数分别为 $`\mathbf 1_{r\ge p}`$ 和 $`\mathbf 1_{r\le1-q}`$。其差在两端的符号相反，两个端区间各长 $`\min(p,q,1-p,1-q)`$。两个总位移相同的交换子核相乘积分时，所得重叠长度为这两个长度的较小者的两倍。半平方范数抵消该倍数。换到反对称张量坐标后，四种正负取向和两个 $`1/\sqrt2`$ 因子给出 (1) 的分母 $`2`$。由此先在可分解楔及其有限线性组合上得到该算子，再由纤维 Schur 界连续延拓。该表示还表明 $`C_a\succeq0`$，并且 $`C_a`$ 是任意更大带宽交换子 Gram 算子的压缩。
@@ -97,11 +98,12 @@ F_Z(s)(t)=(\mathcal C Z)(s,t)=\int_{\mathbb T_L}H(s,t,u)Z(u,s+t-u)\,du.
 
 把 $`s`$ 移动 $`h`$ 时，先比较核，再比较 $`Z`$ 的第二变量平移。于是
 
+**(2)**
+
 ```math
 \|F_Z(s+h)-F_Z(s)\|_{\mathcal H}
 \le\sqrt L\sup_{t,u}|H(s+h,t,u)-H(s,t,u)|\,\|Z\|_2
 +\sqrt L\|H\|_\infty\|\tau_h^{(2)}Z-Z\|_2,
-\tag{2}
 ```
 
 其中 $`\tau_h^{(2)}`$ 为第二变量的圆周平移。由 $`L^2`$ 平移的强连续性，$`F_Z`$ 是连续的 $`\mathcal H`$ 值函数，且 $`Z\mapsto F_Z`$ 连续地映入一致范数空间。
@@ -114,25 +116,28 @@ F_Z(s)(t)=(\mathcal C Z)(s,t)=\int_{\mathbb T_L}H(s,t,u)Z(u,s+t-u)\,du.
 
 取 $`D:f_0\mapsto f\langle g,f_0\rangle`$，再让 $`f,g`$ 遍历 $`V_a`$，便得到
 
+**(3)**
+
 ```math
 \lambda Z(s)=P_E F_Z(s)\quad\text{对几乎处处的 }s\in I_a.
-\tag{3}
 ```
 
 $`E`$ 的元素已支撑在 $`t\in I_a`$，故投影前无需再对 $`F_Z(s)`$ 限制第二变量。(2) 和 (3) 给出 $`Z(s)`$ 在闭区间 $`I_a`$ 上的唯一连续代表。记其密度为 $`d_B(s)=\|Z(s)\|_{\mathcal H}^2`$。对可测集 $`J\subset I_a`$，有
 
+**(4)**
+
 ```math
 2\int_J d_B(s)\,ds=\mathrm{tr}\bigl(B[\mathbf 1_J\otimes I+I\otimes\mathbf 1_J]|_{\mathcal G}\bigr).
-\tag{4}
 ```
 
 这里用到两变量的反对称性。等式右侧只依赖 $`B`$，所以 $`d_B`$ 的连续代表以及端点值均与正交基无关。
 
 还需控制带宽改变时的端点。设 $`B_j`$ 是 $`a_j\to a`$ 的最优对偶，并在迹范数下收敛至 $`B`$。则 $`Z_j=B_j^{1/2}`$ 在 Hilbert–Schmidt 范数下收敛至 $`Z`$。一项直接证明是从 $`B_j\to B`$ 的算子范数收敛和正平方根的连续性得到 $`Z_j\to Z`$ 的算子范数收敛。结合一致有界的 Hilbert–Schmidt 范数，先在有限秩算子上测试，再用稠密性，得到弱 Hilbert–Schmidt 收敛。又因为这些 Hilbert–Schmidt 范数均为一，收敛于是为强收敛。由 (2)，$`F_{Z_j}`$ 一致收敛至 $`F_Z`$ 且具有共同连续模。由 (3) 和 $`\gamma(a_j)\to\lambda\gt 0`$，$`Z_j(s)`$ 在各自闭带内亦有共同连续模。对任意固定的内部闭区间，强 $`L^2`$ 收敛和共同连续模给出行函数一致收敛。用内部点逼近端点可进一步得到
 
+**(5)**
+
 ```math
 Z_j(s_j)\longrightarrow Z(s),\qquad s_j\in I_{a_j},\quad s_j\to s\in I_a.
-\tag{5}
 ```
 
 具体而言，先固定距 $`s`$ 任意近的内部点，对比两边函数在该点的值，再用共同连续模控制与 $`s_j`$、$`s`$ 对应的误差。由引理 1，每列变动带宽的最优对偶均可抽出满足上述收敛的子列。因此 (5) 给出的端点密度在这样的子列上连续，也给出以下比较中所需的一致控制。
@@ -141,9 +146,10 @@ Z_j(s_j)\longrightarrow Z(s),\qquad s_j\in I_{a_j},\quad s_j\to s\in I_a.
 
 用 $`S`$ 表示在两端宽度为 $`h`$ 的内侧或外侧条带，$`Q`$ 为乘以 $`\mathbf 1_S`$ 的投影，$`V=I-(I-Q)\otimes(I-Q)`$ 为至少一个坐标落在 $`S`$ 内的张量投影。在固定圆周总和 $`\xi=s+t`$ 的纤维上，$`V`$ 限制的变量 $`s`$ 属于 $`S\cup(\xi-S)`$，故可用长度至多 $`2|S|`$。在纤维上同时压缩输入和输出后，绝对行积分和列积分均至多 $`2|S|\|H\|_\infty`$。由 Schur 界和对纤维积分，
 
+**(6)**
+
 ```math
 \|V\mathcal C V\|\le 2|S|\|H\|_\infty=O(h).
-\tag{6}
 ```
 
 对内侧条带，$`\|(Q\otimes Q)Z\|_2^2=o(h)`$。事实上，$`Z(s)`$ 在两端邻域内可用相应端点行一致逼近。固定的端点行在 $`t\in S`$ 上的 $`L^2`$ 质量随 $`h\to0`$ 而消失。因此先对 $`t`$ 积分，再对长度为 $`h`$ 的两端各自积分，有所需的估计。同一论证给出内、外条带上 $`\|(Q\otimes Q)\mathcal C Z\|_2^2=o(h)`$。这些估计沿任何带宽收敛且最优对偶在迹范数下收敛的序列同时成立。确实，(2)、(5) 给出所用行函数的一致模和端点强收敛，强收敛的一列端点行在测度趋零的 $`t`$ 集上具有一致的 $`L^2`$ 绝对连续性。两条带的端点随带宽移动也不影响这一点。
@@ -157,10 +163,11 @@ Z_j(s_j)\longrightarrow Z(s),\qquad s_j\in I_{a_j},\quad s_j\to s\in I_a.
 
 由 (3) 对 $`s\in S`$ 积分，$`\langle\mathcal C Z,(Q\otimes I)Z\rangle=\lambda\|(Q\otimes I)Z\|_2^2`$。结合双条带估计，$`\langle\mathcal C Z,VZ\rangle=\lambda\tau+o(h)`$。由 (6)，$`|\langle\mathcal C VZ,VZ\rangle|=O(h)\tau=O(h^2)`$。将删减后的对偶除以其迹 $`1-\tau`$，它在带宽 $`a-h`$ 的目标值为
 
+**(7)**
+
 ```math
 \frac{\lambda-2\lambda\tau+o(h)}{1-\tau}
 =\lambda-2\lambda h[d_B(-a)+d_B(a)]+o(h).
-\tag{7}
 ```
 
 **外侧复制。** 令 $`D_h`$ 把两段宽度 $`h`$ 的内侧条带分别平移到相邻的外侧条带，其他系数送到零。用 $`I+D_h`$ 的外平方把 $`Z`$ 送到 $`Z+W+U`$，其中 $`W=(D_h\otimes I+I\otimes D_h)Z`$ 和 $`U=(D_h\otimes D_h)Z`$。三个张量分别具有零个、一个和两个外带坐标，彼此正交。由反对称性与平移等距，新增平方范数为
@@ -180,9 +187,10 @@ Z_j(s_j)\longrightarrow Z(s),\qquad s_j\in I_{a_j},\quad s_j\to s\in I_a.
 
 外侧双条带估计给出 $`\langle\mathcal C Z,U\rangle=o(h)`$，而 (6) 给出 $`\langle\mathcal C(W+U),W+U\rangle=O(h^2)`$。除以新增后的迹，带宽 $`a+h`$ 上的目标值为
 
+**(8)**
+
 ```math
 \lambda+2\lambda h[d_B(-a)+d_B(a)]+o(h).
-\tag{8}
 ```
 
 式 (7) 和 (8) 对固定最优对偶成立，也沿任一列在迹范数下收敛的最优对偶成立，此时带宽和 $`h`$ 可同时变化。理由是这些式子的误差只使用闭带内的一致连续模、强收敛的端点行和 (6) 的共同核界。
@@ -191,8 +199,10 @@ Z_j(s_j)\longrightarrow Z(s),\qquad s_j\in I_{a_j},\quad s_j\to s\in I_a.
 
 **定理。** 若 $`0\lt a\lt 1`$ 且 $`\gamma(a)\gt u_*`$，以 $`\mathcal O(a)`$ 记带宽 $`a`$ 上迹为一的全部最优 Plücker 对偶，则普通的左右导数存在。左差商用 $`[\gamma(a)-\gamma(a-h)]/h`$，右差商用 $`[\gamma(a+h)-\gamma(a)]/h`$，其中 $`h\downarrow0`$。其极限为
 
+**(9)**
+
 ```math
-\begin{aligned} \gamma'_-(a)&=2\gamma(a)\min_{B\in\mathcal O(a)}[d_B(-a)+d_B(a)],\\ \gamma'_+(a)&=2\gamma(a)\max_{B\in\mathcal O(a)}[d_B(-a)+d_B(a)]. \end{aligned} \tag{9}
+\begin{aligned} \gamma'_-(a)&=2\gamma(a)\min_{B\in\mathcal O(a)}[d_B(-a)+d_B(a)],\\ \gamma'_+(a)&=2\gamma(a)\max_{B\in\mathcal O(a)}[d_B(-a)+d_B(a)]. \end{aligned}
 ```
 
 **证明。** 引理 1 和 (5) 保证最小、最大值都能达到。把任意 $`B\in\mathcal O(a)`$ 代入 (7)，得到左差商的上极限至多为最小值所对应的斜率。把同一个 $`B`$ 代入 (8)，得到右差商的下极限至少为最大值所对应的斜率。
@@ -218,9 +228,10 @@ $`P_E`$ 已把第二变量限制在旧带，故可使用此前的连续行代表
 
 当 $`Z_f\ne0`$ 时，在归一基 $`Z,V_f/\|V_f\|_2`$ 上计算二维 Rayleigh 商。由外平方的可行性，这些商都不超过 $`\gamma(b)`$，端点 $`V_f/\|V_f\|_2`$ 可由 $`|t|\to\infty`$ 得到。压缩 Gram 的第一个对角元为 $`\lambda`$，第二个对角元非负，非对角元为 $`\sqrt2\langle Re,Z_f\rangle/\|Z_f\|`$。将第二个对角元降为零给出其最大特征值的下界。$`\{Z_f:f\in V_a\}`$ 是在 $`E`$ 稠密的线性空间，故对 $`f`$ 及单位方向 $`e`$ 取上确界，得到
 
+**(10)**
+
 ```math
 \gamma(b)\ge\frac{\lambda+\sqrt{\lambda^2+8\|R\|_{\rm op}^2}}{2}.
-\tag{10}
 ```
 
 若 $`R\ne0`$，某个变换后的可行迹类对偶在乘子 $`\lambda`$ 处具有严格负的平方和形式配对。有限系数压缩在迹范数下逼近该对偶，故存在有限维的非平方和见证。若 $`\gamma(b)=\gamma(a)`$，则每个旧带最优对偶都必须有 $`R=0`$。这个必要条件等价于 $`P_E(C_bZ)(s)=0`$ 在整个开外带成立，因为投影后的行函数连续。
@@ -229,10 +240,11 @@ $`P_E`$ 已把第二变量限制在旧带，故可使用此前的连续行代表
 
 **定理。** 设 $`0\lt a\lt b\lt 1`$，并且 $`\lambda=\gamma(a)\gt 0`$ 由迹为一的 Plücker 对偶 $`B`$ 达到。写 $`q(u,v)=Z(u,-v)`$，其中 $`u,v\in(0,a)`$，并取 $`S=\{(u,v):\|q(u,v)\|\gt 0\}`$。若以自然取向把正位移写在前面后，混合协方差满足
 
+**(11)**
+
 ```math
 \langle q(u,v),q(r,t)\rangle\gt 0
 \quad\text{对 }S\times S\text{ 中几乎处处的 }((u,v),(r,t))\text{ 成立},
-\tag{11}
 ```
 
 则 $`\gamma(b)\gt \gamma(a)`$。定理只要求最优值可达，证明对任意秩成立。
@@ -243,20 +255,22 @@ $`P_E`$ 已把第二变量限制在旧带，故可使用此前的连续行代表
 
 现在取 $`f=\mathbf 1_{(0,a)}`$。将 $`\langle(C_bZ)(s),Z_f\rangle`$ 乘以支撑于 $`(0,b)`$ 的非负连续函数 $`\psi(s)`$ 后积分。在 (1) 中令输出标签为 $`(s,-t)`$，输入标签先取 $`(u,-v)`$。两种输入取向作出相同贡献，因为核和 $`Z`$ 在交换输入标签时都变号。固定总位移关系变成 $`s=t+u-v`$，换元的 Jacobian 绝对值为一。因此积分等于
 
+**(12)**
+
 ```math
 \int_{S\times S}\mathbf 1_{\{0\lt t+u-v\lt b\}}\,\psi(t+u-v)\,
 k(t+u-v,t,u,v)\langle q(u,v),q(r,t)\rangle\,dr\,dt\,du\,dv,
-\tag{12}
 ```
 
 其中 $`k(s,t,u,v)`$ 是 (1) 的正取向权重的两倍。它在四个绝对位移都属于 $`(0,b)`$ 时严格正，且因 $`b\lt 1`$ 而有界。Fubini 换序可由 $`q\in L^2((0,a)^2;\mathcal G)\subset L^1((0,a)^2;\mathcal G)`$ 和 $`|\langle q(u,v),q(r,t)\rangle|\le\|q(u,v)\|\|q(r,t)\|`$ 提供的可积上界证明。
 
 设 $`s_0\in(T+D)\cap(0,b)`$。在 $`s_0`$ 的任意开邻域内，可取非负连续的 $`\psi`$ 在更小的邻域中严格正。由闭支撑的定义，测度 $`\mathbf 1_S,dr\,dt`$ 推前到 $`t`$ 后与测度 $`\mathbf 1_S,du\,dv`$ 推前到 $`u-v`$ 后的乘积，给 $`t+u-v`$ 落入小邻域的集合正质量。由 (11) 和 (12)，积分严格正。结合积分左侧的支撑结论，得到第一个包含式。反射所有位移会交换 $`P,T`$ 并把 $`D`$ 改为 $`-D`$，交换子 Gram 保持不变，且混合向量只整体变号并交换两变量，故 (11) 仍成立。对反射后的对偶使用同一论证，得到第二个包含式。
 
+**(13)**
+
 ```math
 (T+D)\cap(0,b)\subset P,\qquad
 (P-D)\cap(0,b)\subset T.
-\tag{13}
 ```
 
 取 $`\alpha=\max P\le a`$ 和 $`0\lt \varepsilon\lt b-a`$。$`S`$ 中满足 $`\alpha-\varepsilon\lt u\le\alpha`$ 的部分有正测度。其滞后 $`d=u-v`$ 的推前测度绝对连续，因为该推前可在坐标 $`(d,v)`$ 下用 Fubini 按 $`v`$ 积分计算。此测度的质量正，且几乎处处满足 $`d\in D`$、$`0\lt \alpha-d=\alpha-u+v\lt b`$。故可以在满足这些条件的 $`D`$ 中选取两个不同的 $`d_1\lt d_2`$，使 $`d_2-d_1\lt b-\alpha`$。先用 (13) 得 $`\alpha-d_1\in T`$，再得 $`\alpha-d_1+d_2\in P`$。后者严格大于 $`\alpha`$，矛盾。 $`\square`$
@@ -275,15 +289,18 @@ w(u,v)=\sqrt{(1-u)(1-v)}\,w_{\rm raw}(u,v)
 
 $`w`$ 在 $`J^2`$ 外取零，这里采用正位移在前的等距混合块坐标 $`V_+\otimes V_-`$。对于任意实滞后 $`\delta`$，微积分基本定理给出
 
+**(14)**
+
 ```math
 \int_{\mathbb R}w_{\rm raw}(u,u-\delta)\,du
 =\int_{\mathbb R}\frac{d}{du}[f(u)f(u-\delta)]\,du=0.
-\tag{14}
 ```
 
 取一个混合输出，其一个绝对位移为 $`s\in(a,b)`$，另一个为 $`t\in J`$。交换子核中与 $`w`$ 相遇的四个绝对位移都大于 $`1/2`$，且 $`s`$ 最大，所以四个深度和四个绝对位移的最小值为 $`1-s`$。在等距混合坐标下，$`(C_b w)`$ 的相应输出等于 $`\sqrt{(1-s)/(1-t)}`$ 乘以 (14) 的全滞后积分。滞后为 $`s-t`$ 或 $`t-s`$，由两坐标的正负决定。因此外带与旧系数支撑配对的所有输出均为零。只要 $`t\in(1/2,a)`$，相同计算仍然成立。
 
 旧带目标值严格为正。在 $`J^2`$ 上，滞后 $`\delta`$ 的混合对深度为 $`1-\max(u,u-\delta)`$。把两个深度的最小值写成两个水平集指示函数乘积的积分，得到
+
+**(15)**
 
 ```math
 \langle C_a w,w\rangle=
@@ -291,7 +308,6 @@ $`w`$ 在 $`J^2`$ 外取零，这里采用正位移在前的等距混合块坐�
 \left|\int_{\mathbb R}
 \mathbf 1_{\{r\lt 1-\max(u,u-\delta)\}}
 w_{\rm raw}(u,u-\delta)\,du\right|^2dr\,d\delta .
-\tag{15}
 ```
 
 对任一使原始剖面非零的滞后，其关于 $`u`$ 的不定积分在某个阈值区间上非零。由于支撑上 $`\max(u,u-\delta)\lt 1`$，让 $`r`$ 取正值，指示函数的阈值便可扫过整个支撑。因此 (15) 的内层平方积分在这些滞后上严格为正。因 $`f`$ 非零且紧支撑，存在 $`u`$ 使 $`f(u)f'(u)\ne0`$。在相应的对角点 $`w_{\rm raw}(u,u)\ne0`$，由连续性及 Fubini，所需的滞后集合具有正测度。

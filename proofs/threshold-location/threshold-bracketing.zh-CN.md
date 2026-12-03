@@ -59,9 +59,10 @@ l(i/N)^2l(j/N)^2+h(i/N)^2h(j/N)^2\le1 .
 
 其中 $`3/5\gt (77/100)^2`$ 且 $`\sum_{j=0}^5(23/25)^j/j!\gt 5/2`$。将任意有限维迹一正 Plücker 对偶沿两个实系数映射的外平方推送。外平方保持可分解性，所以对偶在对应的有限维值域上仍然可行。总迹界和核误差给出
 
+**(1)**
+
 ```math
 \gamma(p)\le\max\{\gamma(U_N),23/25\}+2s_d+t_{d,N}.
-\tag{1}
 ```
 
 [复乘子界与双窗范数估计](https://github.com/puzi12138/math-research/blob/fe8c9095741569eaac181cf0b435b663b1ca1d0f/proofs/toeplitz-dual-compactness.zh-CN.md)

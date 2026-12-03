@@ -294,9 +294,10 @@ Q_n=\sqrt n\,J_{j_n}^*C_n|_{\bigwedge^2 U_n}.
 
 对任一支撑在 $`(-a,a)^2`$ 内的光滑反对称张量 $`z`$，有
 
+**(1)**
+
 ```math
 \|Q_nR_{\nu,n}^*z-(-1)^{\nu j_n} E_{\nu,n}^*Q(s_0)z\|_{U_n}\longrightarrow0 .
-\tag{1}
 ```
 
 事实上，对所有旧标签 $`p,q`$，$`R_{\nu,n}^*z`$ 的条目一致为
@@ -321,9 +322,10 @@ M_n=\begin{pmatrix} B_n&X_n\\X_n^*&T_n^*T_n\end{pmatrix}
 
 对每个 $`\nu`$，$`s\mapsto\mathrm{tr}(Q(s)Y_\nu)`$ 连续。这可由强连续性、一致算子界，以及用有限秩算子在迹范数下近似 $`Y_\nu`$ 得到。该函数在 $`a\lt |s|\lt a'`$ 上几乎处处为零。确实，可把极限扩张的抽象新标签放到该外带任意单位方向 $`e`$，再把该方向乘以任意实数 $`r`$。所有有限系数压缩保持可行。由 $`\gamma(a')=1`$，整个配对在 $`I-C`$ 下非负，其常数项为零，故线性项 $`-2\int e(s)\mathrm{tr}(Q(s)Y_\nu)\,ds`$ 必对每个 $`e`$ 为零。由连续性，
 
+**(2)**
+
 ```math
 \mathrm{tr}(Q(s_0)Y_\nu)=0 .
-\tag{2}
 ```
 
 取 $`\Pi`$ 为由有限多个 $`(-a,a)`$ 内光滑紧支撑系数函数张成的系数空间的楔投影，使 $`\epsilon_\Pi=\sum_\nu\mathrm{tr}((I-\Pi)B_\nu)`$ 任意小。令 $`A_n=\sum_\nu R_{\nu,n}^*\Pi R_{\nu,n}`$，则 $`0\preceq A_n\preceq I`$ 且

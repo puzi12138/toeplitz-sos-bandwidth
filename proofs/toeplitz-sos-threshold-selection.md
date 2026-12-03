@@ -295,9 +295,10 @@ Here $`z`$ is an antisymmetric tensor extended by zero. A Cauchy–Schwarz bound
 
 For each smooth antisymmetric tensor $`z`$ compactly supported in $`(-a,a)^2`$,
 
+**(1)**
+
 ```math
 \|Q_nR_{\nu,n}^*z-(-1)^{\nu j_n} E_{\nu,n}^*Q(s_0)z\|_{U_n}\longrightarrow0.
-\tag{1}
 ```
 
 Indeed the entries of $`R_{\nu,n}^*z`$ are
@@ -322,9 +323,10 @@ Along any subsequence, the established two-window compactness theorem allows a f
 
 For each $`\nu`$ the scalar function $`s\mapsto\mathrm{tr}(Q(s)Y_\nu)`$ is continuous by strong continuity, the uniform bound and trace-norm approximation of $`Y_\nu`$ by finite-rank maps. It vanishes almost everywhere in $`a\lt |s|\lt a'`$. To see this, replace the abstract new label in the limit extension by any unit $`e`$ supported in $`a\lt |s|\lt a'`$, and multiply that label by $`r\in\mathbb R`$. All finite coefficient compressions remain feasible, and the whole continuum pairing with $`I-C`$ is nonnegative since $`\gamma(a')=1`$. The constant term is zero. The linear coefficient is $`-2\int e(s)\mathrm{tr}(Q(s)Y_\nu)\,ds`$ and hence vanishes for all such $`e`$. In particular,
 
+**(2)**
+
 ```math
 \mathrm{tr}(Q(s_0)Y_\nu)=0 .
-\tag{2}
 ```
 
 Take a finite-rank projection $`\Pi`$ onto wedges of a finite-dimensional space of smooth coefficient functions compactly supported in $`(-a,a)`$. It can be chosen so that $`\epsilon_\Pi=\sum_\nu\mathrm{tr}((I-\Pi)B_\nu)`$ is arbitrarily small. Set $`A_n=\sum_\nu R_{\nu,n}^*\Pi R_{\nu,n}`$, a positive contraction. Then

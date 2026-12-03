@@ -6,25 +6,30 @@ Let $`0\lt a\lt 1`$ be the continuous Toeplitz half-bandwidth ratio. Write $`H=H
 
 Consider bounded real self-adjoint observables $`X`$ on $`H_+`$, $`Y`$ on $`H_-`$. Define their maximal normalized **uncentered** correlation by
 
+**(1)**
+
 ```math
 \rho(B)=\sup_{X,Y}
  \frac{|\mathrm{tr}(B_m(X\otimes Y))|}
-      {2\sqrt{\mathrm{tr}(R_+X^2)\mathrm{tr}(R_-Y^2)}} . \tag{1}
+      {2\sqrt{\mathrm{tr}(R_+X^2)\mathrm{tr}(R_-Y^2)}} .
 ```
 
 The supremum uses positive denominators and equals zero if the index set is empty. The denominator includes both same-sign sectors. Cauchy–Schwarz gives $`\rho(B)\le1`$.
 
 **Theorem.** Let $`D=C|_{H_+\otimes H_-}`$, let $`U`$ be its fixed-sum transfer described below, and put $`u=\|U\|`$, $`L=\|D\|`$. If $`B`$ attains $`\lambda=\gamma(a)\gt u`$, then
 
+**(2)**
+
 ```math
 \rho(B)\le\frac{3\lambda+L}{4\lambda+L-u}\lt 1 .
- \tag{2}
 ```
 
 In particular every exact optimizer at a unit radius satisfies
 
+**(3)**
+
 ```math
-\rho(B)\le\frac7{7+(1-a)^2}\lt 1 . \tag{3}
+\rho(B)\le\frac7{7+(1-a)^2}\lt 1 .
 ```
 
 This holds at singleton unit levels and at both endpoints of any unit interval. It has no rank restriction.
@@ -33,9 +38,11 @@ This holds at singleton unit levels and at both endpoints of any unit interval. 
 
 In the common physical depth $`p=1-|s|\in[1-a,1]`$, $`D(p,q;r,t)`$ integrates on $`p-q=r-t`$ with kernel $`\min_{x\in\{p,q,r,t\}}(x,1-x)/\sqrt{pqrt}`$. In arbitrary real orthonormal signed bases $`e_i,f_\alpha`$, denote its entries by $`D_{i\alpha,j\beta}`$. Both rearrangements
 
+**(4)**
+
 ```math
 U_{i\beta,j\alpha}=D_{i\alpha,j\beta},
- \qquad \mathcal D_{ij,\alpha\beta}=D_{i\alpha,j\beta} \tag{4}
+ \qquad \mathcal D_{ij,\alpha\beta}=D_{i\alpha,j\beta}
 ```
 
 are bounded. The first integrates on $`p+t=r+q`$. The second maps $`H_-\otimes H_-`$ to $`H_+\otimes H_+`$. Its constraint $`p-r=q-t`$, the symmetry in the four depths, and the unit Jacobian make it unitarily equivalent to $`D`$. The identities in arbitrary bases follow by the associated four-linear pairing.
@@ -46,31 +53,36 @@ On a fixed gap of magnitude $`h`$, with smaller depths $`x,y`$, the kernel of $`
 
 Factor $`B`$ by column-valued wedge coordinates $`z_{ij}, z_{\alpha\beta}, z_{i\alpha}`$, with pure coordinates alternating and mixed coordinates positive-first. Let $`Z`$ be the full column factor and $`Z_m`$ its mixed part. The Plücker relation for four signed labels is
 
+**(5)**
+
 ```math
 \langle z_{i\alpha},z_{j\beta}\rangle
  =\langle z_{i\beta},z_{j\alpha}\rangle+\langle z_{ij},z_{\alpha\beta}\rangle .
- \tag{5}
 ```
 
 First take observables with finite spectra, allowing infinite-dimensional eigenspaces. Write their eigenvalues as $`x_i,y_\alpha`$ in their respective orthonormal bases. Put $`b=\mathrm{tr}(B_m(X\otimes Y))=\sum_{i,\alpha} x_i y_\alpha\|z_{i\alpha}\|^2`$, and write
+
+**(6)**
 
 ```math
 \begin{aligned}
  m_+&=\sum_{i,\alpha}x_i^2\|z_{i\alpha}\|^2,&
  m_-&=\sum_{i,\alpha}y_\alpha^2\|z_{i\alpha}\|^2,& m_0&=m_++m_-,\\  p_+&=\sum_{i,j}x_i^2\|z_{ij}\|^2,&
  p_-&=\sum_{\alpha,\beta}y_\alpha^2\|z_{\alpha\beta}\|^2,& p&=p_++p_-,\\  r&=\sum_{i,\alpha}(x_i-y_\alpha)^2\|z_{i\alpha}\|^2=m_0-2b .
-\end{aligned} \tag{6}
+\end{aligned}
 ```
 
 Both orders appear in each pure sum. Thus $`m_++p_+=2\mathrm{tr}(R_+X^2)`$ and $`m_-+p_-=2\mathrm{tr}(R_-Y^2)`$. Also $`|b|\le\sqrt{m_+m_-}`$.
 
 Summing (5) against $`D_{i\alpha,j\beta}x_i y_\alpha`$ gives
 
+**(7)**
+
 ```math
 \langle D Z_m,(X\otimes Y)Z_m\rangle
  =\langle (X\otimes I)Z_m,U(I\otimes Y)Z_m\rangle
      +\langle A_X,\mathcal D A_Y\rangle
- \le u\sqrt{m_+m_-}+L\sqrt{p_+p_-}. \tag{7}
+ \le u\sqrt{m_+m_-}+L\sqrt{p_+p_-}.
 ```
 
 Here $`(A_X)_{ij}=x_i z_{ij}`$ and $`(A_Y)_{\alpha\beta}=y_\alpha z_{\alpha\beta}`$ are full ordered tensors. For the first term $`x_i`$ stays on $`(i,\beta)`$ and $`y_\alpha`$ stays on $`(j,\alpha)`$ after the exchange. Finite signed coefficient compressions give (7) by finite sums. They converge on the factors in Hilbert norm, and (4) gives bounded operators for passage to the limit.
@@ -93,9 +105,10 @@ The coordinates of $`Y_1`$ are multiplied by $`x_i-y_\alpha,\ x_i+x_j,\ -(y_\alp
 
 Using $`2b=m_0-r`$ and the arithmetic-geometric mean inequality yields
 
+**(8)**
+
 ```math
 (\lambda-u)m_0\le 2\lambda r+(3\lambda+L)p+2\sqrt{d\lambda T_4}.
- \tag{8}
 ```
 
 Every term is continuous in the operator norms of $`X,Y`$ for fixed $`Z`$. Approximating a bounded self-adjoint operator by finite-spectrum functions of itself proves (7)–(8) without any spectral restriction.
@@ -115,9 +128,11 @@ Let $`P\subset H_+`$ and $`Q\subset H_-`$ be arbitrary closed subspaces and take
 
 In the mixed sector two interior coefficients contribute two to the sum of the endpoint squares in $`m_0`$, one to $`b`$, and zero to the squared difference $`r`$. Exactly one interior coefficient contributes one to $`m_0`$ and $`r`$, and zero to $`b`$. The count in the pure sectors gives two for each doubly occupied pure wedge and one for single occupation. The square of the product of the two endpoint indicators is one exactly when both are inside. Thus $`m_0=2\mu+t_m,\ r=t_m,\ p=2\eta+t_p,\ T_4=\mu+\eta`$. Substitution in (8) yields, including for a nonzero deficit,
 
+**(8a)**
+
 ```math
 2(\lambda-u)\mu\le(\lambda+u)t_m+(3\lambda+L)(2\eta+t_p)
-                     +2\sqrt{d\lambda(\mu+\eta)}. \tag{8a}
+                     +2\sqrt{d\lambda(\mu+\eta)}.
 ```
 
 At $`\gamma(a)=1`$ every exact optimizer therefore has $`\eta+t_m+t_p\ge(1-a)^2\mu/7`$. Indeed $`u\le1-(1-a)^2`$, $`L\le4`$, and the first two terms on the right of (8a) are at most $`14(\eta+t_m+t_p)`$. At a fixed $`\lambda\gt u`$, suppose $`\mu_j\gt 0`$, $`(\eta_j+t_{m,j}+t_{p,j})/\mu_j\to0`$ and $`d_j=o(\mu_j)`$. Dividing (8a) by $`\mu_j`$ gives a contradiction even when $`\mu_j\to0`$.
@@ -126,9 +141,11 @@ At $`\gamma(a)=1`$ every exact optimizer therefore has $`\eta+t_m+t_p\ge(1-a)^2\
 
 At a fixed band with $`\lambda=\gamma(a)\gt u`$, suppose feasible trace-one states have $`d_j\to0`$ and their normalized probes have $`b_j\to1`$. By $`|b_j|\le\sqrt{m_+m_-}`$ and the preceding normalization, $`m_\pm\to1,\ p,r\to0`$. Consequently
 
+**(9)**
+
 ```math
 \liminf_j d_j T_{4,j}\ge(\lambda-u)^2/\lambda,\qquad
- T_{4,j}\le\max(\|X_j\|,\|Y_j\|)^2. \tag{9}
+ T_{4,j}\le\max(\|X_j\|,\|Y_j\|)^2.
 ```
 
 For the latter inequality put $`M=\max(\|X_j\|,\|Y_j\|)`$. Each coordinate of $`T_4`$ has an endpoint product $`x^2y^2\le M^2(x^2+y^2)/2`$. Summing gives $`T_4\le M^2(m_0+p)/2=M^2`$.

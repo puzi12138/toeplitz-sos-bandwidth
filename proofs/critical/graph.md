@@ -6,27 +6,30 @@
 
 Let $`V`$ be a real separable Hilbert space. A feasible dual is a positive trace-class operator $`B`$ on $`\Lambda^2V`$ satisfying all linear Plücker equations. Writing $`B(xy,zt)=\langle B(x\wedge y),z\wedge t\rangle`$, the equation is
 
+**(1)**
+
 ```math
 B(xy,zt)-B(xz,yt)+B(xt,yz)=0 .
-\tag{1}
 ```
 
 It suffices to check (1) on four distinct basis vectors. Fix any orthonormal coefficient basis $`(e_i)`$. The **occupation graph** $`G`$ has the edge $`ij`$ when $`\mu_{ij}=B(e_i e_j,e_i e_j)\gt 0`$. An unoccupied wedge lies in $`\ker B`$. A block is a maximal vertex-biconnected subgraph, with each bridge counted as a two-vertex block. Isolated vertices play no role. Write $`W_D`$ for the closed linear span of the edge wedges of a block $`D`$, and $`S_o`$ for the closed span of the occupied edges incident to $`o`$.
 
 **Theorem 1.** There is a decomposition
 
+**(2)**
+
 ```math
 B=\sum_{D\ {\rm block}} B_D+\sum_{o\ {\rm cut\ vertex}} T_o
- \tag{2}
 ```
 
 into positive feasible duals. The sums converge in trace norm, $`B_D`$ is supported on $`W_D`$, and $`T_o`$ is supported on $`S_o`$. Each $`T_o`$ is a trace-norm sum of positive multiples of projections onto unit simple bivectors $`e_o\wedge v`$. Formula (2) holds for finite or countably infinite graphs.
 
 First consider a connected graph with a cut vertex $`o`$. Index the components of $`G-\{o\}`$ by $`\alpha`$. Let $`N_\alpha`$ be the span, with closure, of edges internal to $`\alpha`$, and $`S_\alpha`$ the span of the edges from $`o`$ to $`\alpha`$. For $`\alpha\ne\beta`$,
 
+**(3)**
+
 ```math
 B(N_\alpha,N_\beta)=0,\qquad B(N_\alpha,S_\beta)=0.
- \tag{3}
 ```
 
 For an internal edge $`ij`$ and an edge $`k\ell`$ in a different component, each of the other two pairings in (1) uses an absent edge. The same argument with $`k=o`$ proves the second equality. Distinct components of an initially disconnected graph similarly have zero covariance between their edges.
@@ -49,9 +52,10 @@ Let $`C`$ be a bounded energy operator for which every unit simple bivector $`u`
 
 If $`\mathrm{tr}(CB)\gt \mathrm{tr}B`$, every chosen coefficient basis admits a finite vertex set $`F`$ and a positive feasible $`D\le B_F`$, with
 
+**(4)**
+
 ```math
 \mathrm{tr}(CD)\gt \mathrm{tr}D ,
- \tag{4}
 ```
 
 whose own occupation graph is vertex-biconnected and has at least five vertices. Here $`B_F=(\Lambda^2P_F)B(\Lambda^2P_F)`$. Indeed the strict inequality survives a sufficiently large finite compression. In (2) at least one block summand still has positive excess. If its own graph is disconnected or has a cut vertex, split again and select a positive-excess component. Each such selection reduces the number of active vertices. A star summand has nonpositive excess.
@@ -69,9 +73,10 @@ M_m(B)=\sum_{\substack{ij\ {\rm an\ occupied\ edge}
 
 obeys
 
+**(5)**
+
 ```math
 E(B)\ \le\ g_R(1-M_m(B))+\gamma M_m(B).
- \tag{5}
 ```
 
 All block terms on at most $`m`$ vertices have rank at most $`R`$, and the star terms are sums of rank-one feasible terms. The large-block terms have total trace $`t\le M_m(B)`$. In fact all their diagonals lie on those edges and the remaining diagonal contributions are nonnegative. Add the energy bounds on (2) and use $`g_R\le\gamma`$ to obtain (5).
@@ -80,9 +85,10 @@ For the continuous Toeplitz multiplier write its unit level as $`[a_-,a_+]`$. Su
 
 On a fixed compact subset $`K\subset[a_-,a_+)`$, for each $`R`$ the established moving-band compactness and finite-rank rigidity give a uniform gap $`\gamma-g_R\ge\eta_{K,R}\gt 0`$ in the continuum and in all sufficiently large discrete orders with $`b/n\in K`$. For the finite orders the full multiplier tends uniformly to one on these radii. Formula (5) then gives
 
+**(6)**
+
 ```math
 1-M_m(B)\le\frac{\gamma-E(B)}{\eta_{K,R}} .
- \tag{6}
 ```
 
 The basis can change with the dual, the order, and the band. The occupation graph here is defined by exact positive diagonals. In particular, feasible duals with every block of size at most $`m`$ have a uniform energy gap.
@@ -91,9 +97,10 @@ The basis can change with the dual, the order, and the band. The occupation grap
 
 Two-vertex separators can occur in true extreme rays of arbitrarily high rank. Let $`m\ge5`$ be odd, index cyclically, and put $`f_i=e_i\wedge e_{i+1}`$. On the orthonormal family $`(f_i)_{i=0}^{m-1}`$ take
 
+**(7)**
+
 ```math
 B_m=2\cos(\pi/m)I+A(C_m),
- \tag{7}
 ```
 
 where $`A(C_m)`$ is the adjacency matrix of the cycle. Extend by zero to the remaining wedges. Its eigenvalues on the cycle are $`2\cos(\pi/m)+2\cos(2\pi j/m)`$. Exactly two vanish and all others are positive. All disjoint edge pairings vanish, so $`B_m`$ satisfies the Plücker equations. The occupation graph is precisely the cycle.
@@ -108,9 +115,10 @@ Thus $`c_i=c_{i-1}`$ and $`d_i=2\cos(\pi/m)c_i`$. This proves extremality of (7)
 
 There is a stronger energy estimate specific to cycle support. Suppose $`C\ge0`$ and the supremum on unit simple bivectors is $`s`$. For any trace-one feasible dual supported on the edges of a single cycle of length $`m\ge5`$,
 
+**(8)**
+
 ```math
 E(B)\le s\,\sec(\pi/m).
- \tag{8}
 ```
 
 As above, (1) leaves only the diagonal and nearest-neighbor entries of $`B`$ on the cycle of edges. Write $`w_j=(2/m)^{1/2}\sin(\pi j/m)`$ for $`0\le j\lt m`$. For each cyclic translate, multiply the occupied edge coordinates by that translate of $`w`$ and apply the same weights to both sides of $`B`$. Each resulting matrix is positive. Its disjoint-edge pairings are zero, so it remains feasible, and the omitted edge leaves a forest. Theorem 1 decomposes it into simple terms. The translates have squared sum one at each edge and nearest-neighbor product sum $`t=\cos(\pi/m)`$. The latter equality follows from the sine recurrence on the path with zero endpoints. The sum of all filtered matrices is $`tB+(1-t)\mathrm{diag}B`$, of trace one. Its energy is at most $`s`$, and the diagonal energy is nonnegative. This proves (8).
@@ -123,9 +131,10 @@ The Toeplitz results used for (5)–(8) are the [finite-rank rigidity and unifor
 
 Use the coefficient marginal $`R=\mathrm{tr}_2(\iota B\iota^{\ast})`$, where $`\iota(u\wedge v)=(u\otimes v-v\otimes u)/\sqrt2`$. Choose any real orthonormal eigenbasis of $`R`$, including its kernel. Write $`ij=e_i\wedge e_j`$ with its indicated sign, so $`ji=-ij`$. In this basis
 
+**(9)**
+
 ```math
 2R_{ik}=\sum_j B(ij,kj).
- \tag{9}
 ```
 
 The sum converges absolutely by positivity and Cauchy–Schwarz, using the two summable diagonal rows of wedge occupations.
@@ -152,9 +161,10 @@ The coefficient marginals converge in trace norm to $`R`$. For each positive eig
 
 A finite estimate for four-cycle-free graphs also follows directly. Let $`P`$ project to the wedge edges of any such comparison graph in a marginal eigenbasis, put $`S=PBP`$, let $`\epsilon=\mathrm{tr}((I-P)B)`$, and write $`D=\mathrm{diag}B`$ in the full wedge basis. For trace-one $`B`$,
 
+**(10)**
+
 ```math
 \|B-D\|_{\rm HS}^2\le22\epsilon .
- \tag{10}
 ```
 
 Indeed $`B^2\le B`$, so the sum of $`|B_{ef}|^2`$ over ordered pairs with at least one omitted edge is at most $`2\epsilon`$. On four distinct vertices at most one perfect matching can consist entirely of graph edges. Its covariance squared is at most twice the sum of those for the other two matchings by (1). Summing this inequality over all four-sets, with each unordered pair and its transpose counted, bounds the squared sum for included disjoint-edge pairs by $`4\epsilon`$.
@@ -163,9 +173,10 @@ For included pairs sharing a vertex, two distinct outer indices $`i,k`$ have at 
 
 For $`C\ge0`$ let $`s`$ again be its trace-one simple supremum and $`t_r(B)`$ the eigenvalue mass of $`B`$ after its largest $`r`$ eigenvalues. Formula (10) yields
 
+**(11)**
+
 ```math
 E(B)\le s+\|C\|\bigl(t_r(B)+\sqrt{22r\epsilon}\bigr).
- \tag{11}
 ```
 
 The diagonal $`D`$ is a true simple mixture. For the spectral truncation $`B_r`$, the positive part of $`B_r-D`$ has rank at most $`r`$. Since $`B_r-D\le B-D`$, the min–max principle bounds its positive eigenvalues by those of $`B-D`$. Therefore $`\mathrm{tr}(B-D)_+\le t_r(B)+\sqrt r\,\|B-D\|_{\rm HS}`$. Using $`0\le C\le\|C\|I`$ proves (11). This estimate holds at each finite order and in the continuum without a platform assumption.
@@ -174,22 +185,24 @@ The diagonal $`D`$ is a true simple mixture. For the spectral truncation $`B_r`$
 
 Fix $`0\lt A\lt A_0\lt A'\lt 1`$. Let $`s(A')`$ be the continuous simple supremum on $`I_{A'}`$, and let $`u_{\ast}\lt 23/25`$ be the established bound for the realified complex high-frequency contribution. The [simple-wedge theorem](https://github.com/puzi12138/math-research/blob/fe8c9095741569eaac181cf0b435b663b1ca1d0f/proofs/toeplitz-unit-level-duals.md) gives $`s(A')\le1-d(A',2)^2\lt 1`$. Set $`c_A=\max(s(A'),u_{\ast})\lt 1`$, choosing the intermediate radii once for this $`A`$. There is a finite constant $`K_A`$ for which every trace-one feasible dual and every four-cycle-free comparison graph in a marginal eigenbasis satisfy
 
+**(12)**
+
 ```math
 \begin{aligned}
  E_a(B)&\le c_A+K_A\epsilon^{1/4} &&(a\le A),
 \\  E_{n,b}(B)&\le c_A+K_A\bigl(\epsilon^{1/4}+n^{-1}\bigr)
                                       &&(b/n\le A).
 \end{aligned}
-\tag{12}
 ```
 
 Here $`\epsilon`$ is the trace outside the comparison graph in the original coefficient space. In particular on any fixed proper band, true witnesses approaching or exceeding one must leave a uniformly positive trace outside **every** four-cycle-free graph in every marginal eigenbasis, in the continuum and at all sufficiently large finite orders. This conclusion does not require equality of the multipliers at two radii.
 
 For the continuous estimate use the real low-frequency coefficient window with cutoff at $`2N`$ and spatial cutoff supported on $`I_{A'}`$, equal to one on $`I_{A_0}`$. Let $`L`$ be its exterior square, $`t=\mathrm{tr}(LBL^{\ast})`$, and $`d_N=\binom{4N+1}{2}`$. Then $`L`$ is a contraction and $`\mathrm{rank}L\le d_N`$. The low/complex-high comparison on these fixed bands gives
 
+**(13)**
+
 ```math
 E(B)\le\mathrm{tr}(C_{A'}LBL^{\ast})+u_{\ast}(1-t)+O_A(N^{-1}).
- \tag{13}
 ```
 
 The operator error holds for every input. The trace budget for the high term can first use the uncut low trace, which is at least $`t`$. Its proof moves translation by one smooth Fourier window between slots at first-moment cost $`O(N^{-1})`$, and uses a Jackson approximation of the fixed Lipschitz kernel with the same error to separate the two conjugate high-frequency parts. [Real and complex window comparison](https://github.com/puzi12138/math-research/blob/fe8c9095741569eaac181cf0b435b663b1ca1d0f/proofs/toeplitz-dual-compactness.md) · [Quantitative window estimate, equation (5)](same-band.md)

@@ -14,38 +14,48 @@ u_{\ast}=\max\{4(1-\sqrt{3/5}),\,\log(5/2),\,3/4\}\lt 1 .
 
 令 $`Q_N`$ 为强算子收敛到零的任意实正交系数投影。允许无限秩，也允许混合正、负符号。记 $`t_{j,N}`$ 为 $`B`$ 的两个系数中恰有 $`j`$ 个落在 $`\mathrm{ran}Q_N`$ 的概率，则
 
+**(1)**
+
 ```math
-t_{2,N}=o(\sqrt{t_{1,N}}). \tag{1}
+t_{2,N}=o(\sqrt{t_{1,N}}).
 ```
 
 精确地说，充分大的 $`N`$ 若有单槽占据为零，双槽占据也为零。沿每个双槽占据为正的子列都有 $`t_{1,N}/t_{2,N}^2\to\infty`$。这对每个 $`a\lt 1`$ 的单位最优对偶成立，也适用于单位水平集的两个端点，无须先假设该集合具有正长度。
 
 **逃逸子空间上的能量。** 令 $`\mu_N`$ 是全部支撑于 $`\Lambda^2\mathrm{ran}Q_N`$ 的**迹一可行对偶**的最大能量上确界，检验类为空时约定为零。则 $`\limsup_N\mu_N\le u_{\ast}`$。为看清一致性，固定 $`a\lt a'\lt 1`$，取一个在旧带上等于一、支撑于较宽带内的光滑截断。频率参数为 $`m`$ 的实低窗与复化高窗比较对每个上述对偶 $`D`$ 给出
 
+**(2)**
+
 ```math
-\mathrm{tr}(CD)\le\gamma(a')\mathrm{tr}(L_m D L_m^{\ast})+u_{\ast}+e_m, \qquad e_m\longrightarrow0 . \tag{2}
+\mathrm{tr}(CD)\le\gamma(a')\mathrm{tr}(L_m D L_m^{\ast})+u_{\ast}+e_m, \qquad e_m\longrightarrow0 .
 ```
 
 这里 $`L_m`$ 为有限秩的实低窗外平方映射，复化高窗乘子计入 $`1/2`$ 后至多为 $`u_{\ast}`$，高窗的迹至多为一。算子误差 $`e_m`$ 对全部迹一输入一致。对固定 $`m`$，$`\Lambda^2 Q_N`$ 自伴且强趋零，在 $`L_m^{\ast}`$ 的有限维像上范数趋零，故 $`\|L_m\Lambda^2Q_N\|\to0`$。低窗的迹对所有待检验 $`D`$ 均不超过该范数的平方。先令 $`N\to\infty`$，再令 $`m\to\infty`$，即得所需结论。即使双槽占据非常小，这里也先对归一化后的压缩使用一致界。[高频上界与秩阈值](../endpoints/rank-thresholds.zh-CN.md) · [实、复窗的误差估计](../endpoints/finite-windows.zh-CN.md)
 
 **保留系数与逃逸系数的交叉项。** 暂省下标 $`N`$，记 $`Q=Q_N`$，$`P=I-Q`$，$`Z_0=(P\otimes P)Z`$，$`Z_2=(Q\otimes Q)Z`$，$`Z_1=Z-Z_0-Z_2`$，$`t_j=\|Z_j\|^2`$。设 $`\Pi_1=P\otimes Q+Q\otimes P`$，$`E_{ij}=\langle CZ_i,Z_j\rangle`$，$`W=(P\otimes Q)Z`$。于是 $`\|W\|^2=t_1/2`$。双保留槽与双逃逸槽直接相连的唯一项满足
 
+**(3)**
+
 ```math
-|E_{02}|\le M_a t_1,\qquad M_a=2a\|K_a\|_\infty. \tag{3}
+|E_{02}|\le M_a t_1,\qquad M_a=2a\|K_a\|_\infty.
 ```
 
 $`K_a(s,t,u,v)`$ 是有序反对称张量规范下位于 $`s+t=u+v`$ 上的有界自然核，在前、后两对指标内各自反对称。先取简单楔 $`z=x\wedge y`$，令 $`w=(P\otimes Q)z`$。展开即得 $`z_0(s,t)z_2(u,v)=w(s,u)w(t,v)-w(s,v)w(t,u)`$。第二项中交换 $`u,v`$，所得积分与第一项相同。第一项的行 $`(s,u)`$ 具有差 $`d=s-u`$，列 $`(t,v)`$ 具有差 $`-d`$，每条固定差的行、列截段长度都至多为 $`2a`$。把 $`-d`$ 截段与 $`d`$ 截段配对，Schur 估计给每一项上界 $`M_a\|w\|^2`$。在积分平面上，各单系数坐标下零测集的原像仍是零测集，所以展开对平方可积因子亦成立。恒等式两侧给出有界二次型，差在所有简单楔上消失。经有限系数压缩与迹范数极限，其差对任意可行迹类 $`B`$ 配对为零。这就对任意正交 $`P,Q`$ 和任意因子秩证明了 (3)。[固定带宽压缩与 Plücker 换序](../endpoints/rank-rate.zh-CN.md#在原带宽上作系数压缩)
 
 **驻定方程。** 两槽同时施加 $`I+sQ`$ 保持可行性。将能量减去 $`\lambda`$ 倍的迹，在 $`s=0`$ 求导即得 $`\langle CZ,Z_1+2Z_2\rangle=\lambda(t_1+2t_2)`$。外平方压缩保持可行。若 $`t_2\gt 0`$，先将双槽块归一，再用 $`\mu_N`$ 估计，最后乘回 $`t_2`$，得 $`E_{22}\le\mu_N t_2`$。$`t_2=0`$ 时此式自动成立。重排驻定方程可得
 
+**(4)**
+
 ```math
-\lambda t_1+2(\lambda t_2-E_{22}) =\langle\Pi_1 CZ,Z_1\rangle+2E_{02}+2E_{12}. \tag{4}
+\lambda t_1+2(\lambda t_2-E_{22}) =\langle\Pi_1 CZ,Z_1\rangle+2E_{02}+2E_{12}.
 ```
 
 令 $`h=(\lambda-u_{\ast})/2\gt 0`$。充分大的 $`N`$ 满足 $`\mu_N\le\lambda-h`$。因 $`CZ`$ 是因子张量空间中的固定向量，强收敛给出 $`v_N=\|\Pi_1 CZ\|\to0`$。另有 $`|E_{12}|\le\|C\|\sqrt{t_1t_2}`$。结合 (3)、(4) 与 Young 不等式，得到
 
+**(5)**
+
 ```math
-h t_2\le v_N\sqrt{t_1}+(2M_a+\|C\|^2/h)t_1. \tag{5}
+h t_2\le v_N\sqrt{t_1}+(2M_a+\|C\|^2/h)t_1.
 ```
 
 又因 $`t_1\to0`$，(1) 得证。特别地，若沿某列逃逸系数子空间双槽占据为 $`\mu\gt 0`$、单槽占据仅为 $`O(\mu^2)`$，这一对偶就不能达到单位最优值。
@@ -54,22 +64,28 @@ h t_2\le v_N\sqrt{t_1}+(2M_a+\|C\|^2/h)t_1. \tag{5}
 
 令 $`R_\sigma`$ 是边际在符号 $`\sigma`$ 上的压缩，$`e_i^\sigma`$ 是其起作用的标准正交特征函数，特征值为 $`\alpha_i^\sigma\gt 0`$。令 $`c_{ij}`$ 为 $`Z`$ 在有序正负张量基中的向量系数。按 $`+,-,+,-`$ 的指标顺序记四槽协方差
 
+**(6)**
+
 ```math
-L_{ijkl}=\frac{\langle c_{ij},c_{kl}\rangle} {\sqrt{\alpha_i^+\alpha_j^-\alpha_k^+\alpha_l^-}}. \tag{6}
+L_{ijkl}=\frac{\langle c_{ij},c_{kl}\rangle} {\sqrt{\alpha_i^+\alpha_j^-\alpha_k^+\alpha_l^-}}.
 ```
 
 **定理 2。** 设一个给定对偶能量为 $`\lambda\gt 0`$，对每个旧带同号秩一系数变分均驻定。取权 $`w_i^\sigma\ge1`$ 满足 $`\sum_{\sigma,i}\alpha_i^\sigma(w_i^\sigma)^2\lt \infty`$。以 $`w_1,\ldots,w_4`$ 表示 (6) 的一个系数所对应的四个权。若在每个输出槽 $`h`$ 下，数组
 
+**(7)**
+
 ```math
-L_{ijkl}\,\frac{w_h}{\prod_{j'\ne h}w_{j'}} \tag{7}
+L_{ijkl}\,\frac{w_h}{\prod_{j'\ne h}w_{j'}}
 ```
 
 在四个独立 $`\ell^2`$ 单位球上定义有界四线性型，则每个较大的 $`b\lt 1`$ 都有一个同号系数剪切，能严格提高归一化对偶能量。利用交换两对有序指标的对称性，只须检验两种输出符号。因此，若旧带最优对偶在扩带后仍最优，每组可求和的权都必须至少在一种输出符号上失效。
 
 **证明。** 在 $`0\lt s\lt a`$ 取原始坐标剖面 $`f_i^\sigma(s)=w_i^\sigma\sqrt{\alpha_i^\sigma}\,e_i^\sigma(\sigma s)/\sqrt{1-s}`$，其余处延拓为零。权的求和条件给出 Hilbert 空间值 $`L^2\cap L^1`$ 剖面。$`T_\sigma^w`$ 表示 (7) 以符号 $`\sigma`$ 输出的有界三线性映射。若所有扩带的一阶配对在半径 $`b`$ 同时消失，则 $`0\lt s\lt b`$ 上的投影行方程为
 
+**(8)**
+
 ```math
-\lambda(1-s)f^\sigma(s)=\iint\ell(s,w,p)\, T_\sigma^w(f^{-\sigma}(w),f^\sigma(p),f^{-\sigma}(w+p-s))\,dw\,dp . \tag{8}
+\lambda(1-s)f^\sigma(s)=\iint\ell(s,w,p)\, T_\sigma^w(f^{-\sigma}(w),f^\sigma(p),f^{-\sigma}(w+p-s))\,dw\,dp .
 ```
 
 事实上，用归一化旧行检验一个固定输出坐标，再乘其输出权。截断检验行中其余系数后，因子向量在 $`L^2(dw)`$ 收敛。另一混合因子在 $`L^2(dp\,dv)`$ 收敛。以 $`v=w+p-s`$ 换元，它们的标量配对在有界区域的 $`L^1(ds\,dw\,dp)`$ 收敛。另一方面，三个加权剖面的坐标截断在 $`L^1`$ 收敛，由 (7) 可知 (8) 的右端在 $`L^1(ds;\ell^2)`$ 收敛。逐个输出坐标正是先前所得的极限。从而无需对尚未控制的误差使用无界对角映射。[投影行方程与解析延拓](../plateau/correlations.zh-CN.md)
@@ -84,8 +100,10 @@ L_{ijkl}\,\frac{w_h}{\prod_{j'\ne h}w_{j'}} \tag{7}
 
 任一正迹类 Plücker 对偶均有
 
+**(9)**
+
 ```math
-0\preceq B\preceq 2\Lambda^2(R^{1/2}). \tag{9}
+0\preceq B\preceq 2\Lambda^2(R^{1/2}).
 ```
 
 令 $`A_\nu`$ 为元素是 $`\langle z_\nu,e_i\wedge e_j\rangle`$ 的实斜对称矩阵。$`\sum A_\nu^{\ast}A_\nu`$ 与 $`\sum A_\nu A_\nu^{\ast}`$ 均等于 $`2R`$。在有序张量空间令 $`S=\sum A_\nu\otimes A_\nu`$，该级数按算子范数收敛。四指标关系给出 $`B_{ik,jl}-B_{il,jk}=B_{ij,kl}`$，所以 $`S`$ 在外平方上的限制等于 $`B`$。由 Cauchy–Schwarz 不等式并交换两槽，$`|\langle Sx,y\rangle|`$ 同时受 $`2\|(\sqrt R\otimes I)x\|\|(I\otimes\sqrt R)y\|`$ 和 $`2\|(I\otimes\sqrt R)x\|\|(\sqrt R\otimes I)y\|`$ 控制。在有限个正边际特征方向所张空间的张量平方上压缩，记 $`D`$ 为所限边际。对条带 $`0\le\mathrm{Re}z\le1`$ 上的矩阵系数

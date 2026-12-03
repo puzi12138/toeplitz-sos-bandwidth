@@ -6,14 +6,18 @@
 
 **定理。** 存在可有效计算的绝对常数 $`K`$，使得对所有 $`n\ge2`$、$`0\le b/n\le A\lt 1`$ 及 $`r\in\mathbb N\cup\{\infty\}`$，
 
+**(1)**
+
 ```math
-\big|[g_{n,r}(b)]_\beta-[g_r(b/n)]_\beta\big| \le\frac{K}{n(1-A)}. \tag{1}
+\big|[g_{n,r}(b)]_\beta-[g_r(b/n)]_\beta\big| \le\frac{K}{n(1-A)}.
 ```
 
 特别地可取 $`A=b/n`$，右侧为 $`K/(n-b)`$。对每个正整数 $`r`$ 及 $`0\le a\le A\lt 1`$ 还有
 
+**(2)**
+
 ```math
-0\le[\gamma(a)]_\beta-[g_r(a)]_\beta \le\frac{K}{\sqrt r(1-A)}. \tag{2}
+0\le[\gamma(a)]_\beta-[g_r(a)]_\beta \le\frac{K}{\sqrt r(1-A)}.
 ```
 
 只要两边乘子均超过 $`\beta`$，估计就适用于乘子本身。证明只用当前带宽上的最优性，不要求在第二条带上同时取等。式 (1) 在固定内带的 $`n^{-1}`$ 阶是否最优尚待确定。
@@ -40,8 +44,10 @@ K_0(p,q,u,v)= \frac{\sigma(p,q)\sigma(u,v)\,m(p,q,u,v)} {2\sqrt{d_p d_q d_u d_v}
 
 对固定行，将核绝对值平方沿列纤维积分。其上界是 $`\int_0^\infty\max(t,x)^{-2}\,dx=2/t`$，这里的四个分支与核平方的因子 $`1/4`$ 相消。格点用测度 $`n^{-1}\sum`$ 时，每个单调函数的平移格和至多比积分多首项除以 $`n`$，所以相应上界为 $`2/t+1/(nt^2)`$。设 $`Z`$ 是取值于实 Hilbert 空间的反对称列因子，在迹一情形下有 $`\|Z\|_2=1`$，令 $`W=CZ`$。在纤维上的 Cauchy–Schwarz 不等式之后，对 $`q`$ 积分，以 $`(q,u)\mapsto(u,p+q-u)`$ 换元。格点映射 $`(j,k)\mapsto(k,i+j-k)`$ 同样单射。记 $`M=\sup_{I_{A'}^4}|K_0|\le 1/(2c)`$。直接以 $`M`$ 作界，每条连续纤维长度至多二，每条格点纤维最多 $`2n+1`$ 项。以普通 $`\ell^2`$ 表示格点行范数，得到
 
+**(3)**
+
 ```math
-\sup_p\|W(p,\cdot)\|_{2}\le \sqrt{2}M\,\|Z\|_2,\qquad \sup_i\|(C_nZ)_{i,\cdot}\|_{\ell^2}\le\sqrt{3/n}\,M\,\|Z\|_{\ell^2}. \tag{3}
+\sup_p\|W(p,\cdot)\|_{2}\le \sqrt{2}M\,\|Z\|_2,\qquad \sup_i\|(C_nZ)_{i,\cdot}\|_{\ell^2}\le\sqrt{3/n}\,M\,\|Z\|_{\ell^2}.
 ```
 
 应用前述核平方的纤维积分上界，(3) 中的连续行常数可改为 $`\sqrt{2/c}`$；当 $`nc\ge1`$，格点行常数可改为 $`\sqrt{3/(nc)}`$。以下还需平移一个或多个槽时的算子范数。几乎处处，$`K_\zeta`$ 对单个槽的导数绝对值不超过
@@ -56,8 +62,10 @@ K_0(p,q,u,v)= \frac{\sigma(p,q)\sigma(u,v)\,m(p,q,u,v)} {2\sqrt{d_p d_q d_u d_v}
 
 取范数不超过一的因子 $`X`$，两槽同时删掉系数集合 $`O`$ 得 $`Y`$。将能量差写为 $`\langle CX,X-Y\rangle+\langle CY,X-Y\rangle`$。遗漏的坐标对按第一槽属于 $`O`$ 和仅第二槽属于 $`O`$ 分开，用 (3) 分别估计行和列。以 $`R`$ 表示共同的行常数，可取 $`R=\sqrt3M`$，利用改进估计可取 $`R=\sqrt{3/c}`$（格点要求 $`nc\ge1`$）。于是
 
+**(4)**
+
 ```math
-|E(X)-E(Y)|\le4R\int_O\|X(p,\cdot)\|_2\,dp,\qquad |E_n(X)-E_n(Y)|\le\frac{4R}{\sqrt n} \sum_{i\in O}\|X_{i,\cdot}\|_{\ell^2}. \tag{4}
+|E(X)-E(Y)|\le4R\int_O\|X(p,\cdot)\|_2\,dp,\qquad |E_n(X)-E_n(Y)|\le\frac{4R}{\sqrt n} \sum_{i\in O}\|X_{i,\cdot}\|_{\ell^2}.
 ```
 
 ## 从整数网格到同一半径的连续带
@@ -76,8 +84,10 @@ K_0(p,q,u,v)= \frac{\sigma(p,q)\sigma(u,v)\,m(p,q,u,v)} {2\sqrt{d_p d_q d_u d_v}
 
 取能量 $`\lambda=g_r(a)\gt \beta`$ 的连续最优因子 $`Z`$。在圆周 Fourier 频率上取实偶低窗 $`l(k/N)`$ 和高窗 $`h(k/N)`$，满足 $`l^4+h^4=1`$，$`l`$ 在 $`[-1,1]`$ 上为一、在 $`(-2,2)`$ 外为零。记低窗算子为 $`L_N`$，置 $`Z_N=L_N^{\otimes2}Z`$、$`t_N=\|Z_N\|^2`$。则
 
+**(5)**
+
 ```math
-\lambda\le E(\zeta^{\otimes2}Z_N)+u_{\ast}(1-t_N)+e_N,\qquad |e_N|\le C/(s^2 N). \tag{5}
+\lambda\le E(\zeta^{\otimes2}Z_N)+u_{\ast}(1-t_N)+e_N,\qquad |e_N|\le C/(s^2 N).
 ```
 
 直接用四槽核的 Lipschitz 常数 $`O(s^{-2})`$ 可得 (5) 的误差。以下用平移纤维估计把它加强为 $`|e_N|\le C/(sN)`$。把平移从一个输出槽移到输入槽时，通过替换输入积分变量，两算子作用于同一平移后的输入和。两个核之间只差固定槽位移，故范数差由 $`40/s`$ 乘位移总长控制。低窗及高窗减恒等的卷积核有一致有界的绝对积分，且其一阶绝对矩为 $`O(1/N)`$。依次移动各窗后，同一槽上的两个四次幂之和是恒等，代价为 $`O(1/(sN))`$。另以每变量次数不超过 $`N`$ 的 Jackson 多项式逼近三变量核 $`K_\zeta(p,q,u,p+q-u)`$。三坐标的平移 $`x,y,z`$ 在第四实参中产生 $`x+y-z`$，故用同一纤维估计对三份 Jackson 核的一阶矩积分，算子误差仍为 $`O(1/(sN))`$。多项式核在高频上仅连接四个频率同号的项。正负两个块在实输入上等能；将正频率系数乘 $`\sqrt2`$ 并视作复空间的实化，两个块的和恰是实化复能量的一半。它按迹的上界为 $`u_{\ast}`$。高窗迹至多为 $`1-t_N`$，因为对任何两个频率 $`i,j`$ 有 $`l_i^2l_j^2+h_i^2h_j^2\le1`$，正频率映射在实零均值子空间上经 $`\sqrt2`$ 归一化等距，输出截断为收缩。这里 $`t_N`$ 是未乘 $`\zeta`$ 的低窗迹。[Fourier 分解及实化因子](../toeplitz-sos-threshold-selection.zh-CN.md)
@@ -104,8 +114,10 @@ K_0(p,q,u,v)= \frac{\sigma(p,q)\sigma(u,v)\,m(p,q,u,v)} {2\sqrt{d_p d_q d_u d_v}
 
 将自然核伸缩到固定参考带还有 $`|g_r(x)-g_r(y)|\le12(1-A)^{-3}|x-y|`$ 对 $`0\le x,y\le A\lt 1`$ 成立，统一于秩。用 (1) 比较 $`v_D`$ 以下各点；对其上各点用单调性比较 $`\lfloor n v_D\rfloor/n`$、$`v_D`$ 和端点。取 $`D=(\log n)/8`$，局部比较误差及向下取整的伸缩误差均以 $`n`$ 的负次幂衰减。对 (2) 取 $`D=(\log r)/16`$，再在 $`v_D`$ 两边使用单调性。于是存在可有效计算的绝对常数 $`K'`$ 使
 
+**(6)**
+
 ```math
-\sup_{r,\;0\le b\lt n}|[g_{n,r}(b)]_\beta-[g_r(b/n)]_\beta| \le\frac{K'}{\log^2(2+n)},\qquad \sup_{0\le a\le1}\big([\gamma(a)]_\beta-[g_r(a)]_\beta\big) \le\frac{K'}{\log^2(2+r)} . \tag{6}
+\sup_{r,\;0\le b\lt n}|[g_{n,r}(b)]_\beta-[g_r(b/n)]_\beta| \le\frac{K'}{\log^2(2+n)},\qquad \sup_{0\le a\le1}\big([\gamma(a)]_\beta-[g_r(a)]_\beta\big) \le\frac{K'}{\log^2(2+r)} .
 ```
 
 常数的有效性可由上面的具体核范数界与固定窗矩得到。格点窗有显式逆 Fourier 变换的四次衰减上界。圆周上的 $`l,h`$ 可在过渡段上取一对互补的多项式光滑阶跃函数，在两端至少前六阶导数为零，再除以两函数四次幂之和的四次方根。分母有一致正下界，通过分部积分即可有效控制 $`L_N`$ 及 $`H_N-I`$ 的卷积核绝对矩。Jackson 核取归一化的 Fejér 核平方，一阶绝对矩由其次数的倒数控制。[全带宽及整数角部定位](../full-width/README.zh-CN.md)
@@ -126,14 +138,18 @@ C_{\rm d}=\pi^2(48/e-8/e^2)\lt 164,\qquad C_{\rm c}=\frac{512\pi^2}{64-\sqrt{15}
 
 对每个整数 $`1\le k\lt n/2`$ 和每个实数 $`0\lt h\lt \sqrt r/2`$，都有
 
+**(7)**
+
 ```math
-D_n\le \frac Kk+ \frac{C_{\rm d}+C_{\rm c}}{\log^2(n/(2k))},\qquad H_r\le \frac Kh+ \frac{C_{\rm c}}{\log^2(\sqrt r/(2h))}. \tag{7}
+D_n\le \frac Kk+ \frac{C_{\rm d}+C_{\rm c}}{\log^2(n/(2k))},\qquad H_r\le \frac Kh+ \frac{C_{\rm c}}{\log^2(\sqrt r/(2h))}.
 ```
 
 连续端点估计 $`g_r(1)-g_r(v_D)\le C_{\rm c}/D^2`$ 对每个秩上限都成立。取迹一可行对偶，令 $`z`$ 为混合块的迹。损失在两种 Plücker 表示下的上界取较小者，得到 $`\pi^2\min\{32z,\sqrt{15}\,z+32(1-z)\}/(2D^2)`$。对 $`0\le z\le1`$ 取最大值即为 $`C_{\rm c}/D^2`$。每个局部窗和随后的深度重定位均为系数映射的外平方，所以每个所得对偶的能量至多是 $`g_r(v_D)`$ 乘其自身的迹；对平移位置积分后总迹至多为一。对原对偶取上确界即得所述秩内端点估计。离散端点估计用同一逐窗迹预算以及保持秩的角部嵌入，所得余项为 $`C_{\rm d}/D^2`$。[连续与离散窗损失的证明](../full-width/README.zh-CN.md)
 
 对 (7) 第一式取 $`D=\log(n/(2k))`$，使 $`v_D=1-k/n`$ 恰为网格点。在该半径以下，(1) 给出 $`K/k`$。在该半径以上，连续值介于 $`g_r(v_D)`$ 与 $`g_r(1)`$ 之间，格点值介于 $`g_{n,r}(nv_D)`$ 与 $`\max\{g_r(1),g_{n,r}(nv_D)\}+C_{\rm d}/D^2`$ 之间。截平是单调的 $`1`$-Lipschitz 映射，比较两个区间就得到双向估计。对第二式，先在 $`1-h/\sqrt r`$ 以下用 (2)，其上用 $`g_r`$ 的单调性及 $`\gamma`$ 的连续端点估计。对充分大的 $`n,r`$ 分别取 $`k=\lceil(\log n)^3\rceil`$、$`h=(\log r)^3`$，得渐近上界
 
+**(8)**
+
 ```math
-\limsup_{n\to\infty}(\log n)^2 D_n\le C_{\rm d}+C_{\rm c}\lt 249,\qquad \limsup_{r\to\infty}(\log r)^2 H_r\le4C_{\rm c}\lt 340 . \tag{8}
+\limsup_{n\to\infty}(\log n)^2 D_n\le C_{\rm d}+C_{\rm c}\lt 249,\qquad \limsup_{r\to\infty}(\log r)^2 H_r\le4C_{\rm c}\lt 340 .
 ```

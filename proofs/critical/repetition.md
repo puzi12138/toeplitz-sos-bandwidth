@@ -10,9 +10,11 @@ Suppose $`b_n/n\to a\in(0,1)`$. In the Frobenius-normalized coefficient basis, l
 
 **Uniform repetition theorem.** At every sufficiently large order choose an exact maximizing dual $`B_n`$. It can be chosen so that the following holds for all repetition factors with the same $`B_n`$. Repeat every raw diagonal coefficient on $`m`$ consecutive labels at order $`mn`$. With the centered offset block $`D`$ chosen from the set $`\mathcal D_m`$ below, denote the resulting energy after trace normalization by $`E_{n,m,D}`$. Then
 
+**(1)**
+
 ```math
 \lim_{n\to\infty}\ \sup_{\substack{m\ge2\\m\in\mathbb N,\ D\in\mathcal D_m}}
- \left|E_{n,m,D}-\left(\frac23+\frac{1}{3m^2}\right)\gamma(a)\right|=0. \tag{1}
+ \left|E_{n,m,D}-\left(\frac23+\frac{1}{3m^2}\right)\gamma(a)\right|=0.
 ```
 
 For fixed $`m`$ the energy therefore tends to $`(2/3+1/(3m^2))\lambda`$. Along any $`m_n\to\infty`$ it tends to $`2\lambda/3`$. Both choices of center at even $`m`$ are included in (1). The same result holds after applying the coarse lattice symmetry $`e_i\mapsto(-1)^i e_i`$. Whenever $`1\lt \lambda\lt 4/3`$, the selected exact coarse maximizers are strictly separating with a positive limiting margin, while all these copies eventually have normalized energy below one. Such radii occur immediately to the right of the continuous unit level by continuity. The unrestricted multipliers at the corresponding fine bandwidths still tend to $`\lambda`$.
@@ -27,8 +29,10 @@ The commutator kills every wedge involving the scalar diagonal. Compressing a po
 
 An old raw diagonal value $`x_i`$ has normalized coordinate $`c_i=\sqrt{n-|i|}\,x_i`$. Actual unscaled repetition of $`x_i`$ gives the normalized fine coordinate $`\sqrt{mn-|mi+d|}\,x_i`$ on each label $`mi+d`$, $`d\in D`$. Divide this whole coefficient map by $`m`$ to write it as
 
+**(2)**
+
 ```math
-L_{n,m,D}e_i=\sum_{d\in D}\sqrt{\frac{mn-|mi+d|}{m^2(n-|i|)}}\,e_{mi+d}. \tag{2}
+L_{n,m,D}e_i=\sum_{d\in D}\sqrt{\frac{mn-|mi+d|}{m^2(n-|i|)}}\,e_{mi+d}.
 ```
 
 This scalar cancels in the ratio of fine energy to trace. Its blocks are disjoint, avoid zero, and fit inside half-bandwidth $`mb_n+\lfloor m/2\rfloor\lt mn`$. With $`\bar d=m^{-1}\sum_{d\in D}d`$, the column metric is exactly
@@ -51,8 +55,10 @@ where each nonzero summand is its trace times a continuum optimizer at $`a`$. Th
 
 Pull the fine energy back to $`\Lambda^2(H\oplus H)`$ by $`\Lambda^2(L_{n,m,D}J_n^*)`$. These observables are uniformly bounded because $`J_n^*`$ is contractive, (2) is uniformly bounded, and the fine natural Gram has uniformly bounded fiber row and column sums on any fixed ambient band $`A\in(a,1)`$. On the first pure sector of $`L^2([-a,a])`$ their matrix elements converge to those of $`C_a`$. On the second they converge to those of $`\kappa_m C_a`$, where
 
+**(3)**
+
 ```math
-\kappa_m=\frac{m^2+2}{3m^2}.             \tag{3}
+\kappa_m=\frac{m^2+2}{3m^2}.
 ```
 
 Here are the details. For a smooth $`f`$ supported strictly inside the band and away from zero, the paired-cell adjoint on copy $`\nu=0,1`$ has value $`(-1)^{\nu i}n^{-1/2}f(i/n)+O_f(n^{-3/2})`$ at active label $`i`$. This follows by integrating over its paired cell. Missing labels, including zero, and incomplete paired cells at either endpoint do not meet a fixed test's support for large $`n`$. After (2), the coefficient at $`p=mi+d`$ differs from $`(mn)^{-1/2}(-1)^{\nu i}f(p/(mn))`$ by $`O_{a,f}((mn)^{-1/2}n^{-1})`$, giving an $`\ell^2`$ error of $`O(n^{-1})`$. Multilinearity gives the same convergence for fixed finite sums of simple wedges.

@@ -59,9 +59,10 @@ The full-band complex estimate gives a uniform bound on half of the complex mult
 
 Indeed $`3/5\gt (77/100)^2`$ and $`\sum_{j=0}^5(23/25)^j/j!\gt 5/2`$. Push any finite positive trace-one Plücker dual through the exterior squares of the two real coefficient maps. Each remains feasible on the corresponding finite-dimensional image because exterior squares preserve decomposability. The trace budget and the kernel error imply
 
+**(1)**
+
 ```math
 \gamma(p)\le\max\{\gamma(U_N),23/25\}+2s_d+t_{d,N}.
-\tag{1}
 ```
 
 [Complex multiplier bound and window norm estimates](https://github.com/puzi12138/math-research/blob/fe8c9095741569eaac181cf0b435b663b1ca1d0f/proofs/toeplitz-dual-compactness.md)

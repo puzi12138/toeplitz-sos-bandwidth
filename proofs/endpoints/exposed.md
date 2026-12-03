@@ -20,8 +20,10 @@ On any fixed Toeplitz band $`0\lt a\lt 1`$ the natural Gram $`C_a`$ of the half 
 
 Factor $`B=F^*F`$, with $`F:X\to K`$ Hilbert–Schmidt, and choose $`K=\overline{\mathrm{ran}F}`$. In an orthonormal coefficient basis, write $`z_{ij}=F(e_i\wedge e_j)=-z_{ji}`$. Feasibility is exactly
 
+**(1)**
+
 ```math
-\langle z_{ij},z_{kl}\rangle-\langle z_{ik},z_{jl}\rangle +\langle z_{il},z_{jk}\rangle=0. \tag{1}
+\langle z_{ij},z_{kl}\rangle-\langle z_{ik},z_{jl}\rangle +\langle z_{il},z_{jk}\rangle=0.
 ```
 
 For $`0\le D\le B`$ there is a unique positive contraction $`H`$ on $`K`$ with $`D=F^*HF`$. To see this, the quadratic form of $`D`$ on the preimages of vectors in $`\mathrm{ran}F`$ is well-defined and bounded by the squared norm there. Polarization and continuity give $`H`$. The signed version with $`-B\le D\le B`$ gives a self-adjoint contraction, by applying the positive version to $`(D+B)/2`$. Feasibility of a positive $`D`$ says that (1) holds with $`H`$ in every pairing. Consequently $`B`$ generates an extreme ray exactly when every bounded self-adjoint $`H`$ satisfying the modified (1) is scalar. For the reverse direction an arbitrary such $`H`$ can be rescaled and shifted to a positive contraction. A nonscalar perturbation then gives a nontrivial positive decomposition. The dense image of $`F`$ gives uniqueness throughout. Polar decomposition also gives $`\mathrm{ran}B^{1/2}=\mathrm{ran}F^*`$, as actual ranges.
@@ -30,8 +32,10 @@ For $`0\le D\le B`$ there is a unique positive contraction $`H`$ on $`K`$ with $
 
 Let $`u_{ij}`$, $`1\le i,j\le m`$, and $`v_{\alpha\beta}`$, $`1\le\alpha,\beta\le n`$, be finite signed arrays satisfying (1), with their output vectors regarded in a common real Hilbert space $`K_0`$. They may have overlapping or identical output vectors. Retain the two arrays as the pure blocks on the orthogonal direct sum of their *coefficient* spaces. Put the mixed vectors $`w_{i\alpha}`$ in a fresh output space perpendicular to $`K_0`$. Choose their Gram to be
 
+**(2)**
+
 ```math
-\langle w_{i\alpha},w_{j\beta}\rangle =M\delta_{ij}\delta_{\alpha\beta} +\tfrac12\langle u_{ij},v_{\alpha\beta}\rangle. \tag{2}
+\langle w_{i\alpha},w_{j\beta}\rangle =M\delta_{ij}\delta_{\alpha\beta} +\tfrac12\langle u_{ij},v_{\alpha\beta}\rangle.
 ```
 
 The second matrix is symmetric in the paired indices. Choosing $`M`$ larger than its operator norm gives a positive Gram. If the two pure output spaces are orthogonal, one can instead take every $`w_{i\alpha}=0`$. The equation with indices $`i,j,\alpha,\beta`$ follows by subtracting the two mixed pairings in (2). The equations with one or three new indices follow from orthogonality of the mixed and pure output spaces. All repeated-index identities are automatic by skew symmetry. This proves the extension. The new coefficient vectors may be scaled by any common factor $`t\gt 0`$ in this array. Pure new outputs then scale by $`t^2`$, mixed outputs by $`t`$. This preserves (1), fixes the old block, and makes its added trace as small as desired. At finite stages no bound on $`M`$ as dimensions grow is needed.
@@ -54,8 +58,10 @@ All pairings defined at a finite stage are fixed forever. The sum of squared nor
 
 For $`0\ne z\in S`$ the formula $`\ell_z(Fx)=\langle z,x\rangle`$ defines a nonzero linear functional on $`F(X_0)`$. It is well-defined because $`z\perp\ker F`$, and nonzero because $`X_0`$ is dense. Choose $`k_j`$ with $`\ell_z(k_j)\ne0`$. In every rank construction for this axis the rectangular submatrix of the wedge coordinates of $`z`$ is $`t^2\ell_z(k_j)I_m`$, for arbitrarily large $`m`$. Hence $`z`$ has infinite coefficient rank. This argument applies to the entire closed support, even when $`z`$ is outside $`\mathrm{ran}B^{1/2}`$. For any finite $`U`$ its wedge projection $`P`$ has finite-coefficient range, and
 
+**(3)**
+
 ```math
-(\overline{B^{1/2}\ker P})^\perp =\{h:B^{1/2}h\in\mathrm{ran}P\}=\ker B^{1/2}. \tag{3}
+(\overline{B^{1/2}\ker P})^\perp =\{h:B^{1/2}h\in\mathrm{ran}P\}=\ker B^{1/2}.
 ```
 
 This proves assertion 2, even with $`\overline{\mathrm{ran}B^{1/2}}`$ in place of $`B^{1/2}\mathrm{ran}P`$.
@@ -66,8 +72,10 @@ To remove arbitrary finite physical directions, let $`R_\pm`$ be the two sign co
 
 The original compression after normalization is $`B_0/T`$. For the trace-norm assertion decompose $`F`$ relative to $`P=\Lambda^2P_{U_0}`$ and its complement. The squared Hilbert–Schmidt norms of the columns are $`1`$ and $`T-1`$. Their off-diagonal Gram block has trace norm at most $`\sqrt{T-1}`$ by the Schatten inequality. Hence
 
+**(4)**
+
 ```math
-\|\widehat B-B_0\|_1\le[2(T-1)+2\sqrt{T-1}]/T . \tag{4}
+\|\widehat B-B_0\|_1\le[2(T-1)+2\sqrt{T-1}]/T .
 ```
 
 For an arbitrary trace-one feasible dual use increasing finite coefficient compressions and renormalize. They stay feasible, and converge in trace norm. Applying (4) proves density.
@@ -86,14 +94,18 @@ Faithful feasible states, those with $`\ker B=0`$, also form a dense $`G_\delta`
 
 Let $`C`$ be a bounded self-adjoint observable on $`X`$, and let $`\lambda`$ be an upper bound for its energy on the feasible trace-one states. Write $`G=\lambda I-C`$ and $`d(B)=\mathrm{tr}(GB)`$, allowing any finite positive trace. For a marked physical pair $`p,q`$, put $`e=p\wedge q`$, $`\mu=\|Fe\|^2`$, and $`P=\Lambda^2P_{\{p,q\}^\perp}`$. The compression $`PBP`$ is feasible because coefficient projection preserves (1). The rank-one operator $`ee^*`$ is feasible since $`e`$ is simple. With $`N=B-PBP-\mu ee^*`$, trace duality gives
 
+**(5)**
+
 ```math
-d(B)\ \ge\ \mu\bigl(\lambda-\langle Ce,e\rangle\bigr)-\|G\|\|N\|_1. \tag{5}
+d(B)\ \ge\ \mu\bigl(\lambda-\langle Ce,e\rangle\bigr)-\|G\|\|N\|_1.
 ```
 
 There is a quantitative estimate specific to these arrays. Let $`\delta`$ be the total trace added after this pair was installed. Decompose the kept coefficient wedge into its old part $`P_0`$ before the marked pair and its remaining part $`P_1`$. The discarded wedge equals $`\mathbb Re\oplus Q_1`$. The columns of $`FQ_1`$ through a coefficient earlier than the pair are zero. Every nonzero later column of $`FQ_1`$ is an old–new mixed output in (2) and is perpendicular both to $`Fe`$ and to all outputs in $`FP_0`$. Also $`Fe\perp FP_0`$ by construction. Set $`t=\|FQ_1\|_{\rm HS}^2`$ and $`u=\|FP_1\|_{\rm HS}^2`$. Then $`t+u=\delta`$. The diagonal block of $`N`$ on the discarded wedge is positive with trace $`t`$. Its other diagonal block is zero. The single off-diagonal block has trace norm at most $`\sqrt{\mu u}+\sqrt{tu}`$ by the Schatten inequality. Therefore
 
+**(6)**
+
 ```math
-\|B-PBP-\mu ee^*\|_1 \le t+2\sqrt{\mu u}+2\sqrt{tu} \le 2\sqrt{\mu\delta}+2\delta . \tag{6}
+\|B-PBP-\mu ee^*\|_1 \le t+2\sqrt{\mu u}+2\sqrt{tu} \le 2\sqrt{\mu\delta}+2\delta .
 ```
 
 At step $`l`$ the trace budget above gives $`\delta/\mu\le 2^{-l}`$. In the Toeplitz problem every fixed $`a\lt 1`$ has a number $`\eta_a\gt 0`$ such that $`\langle C_a e,e\rangle\le1-\eta_a`$ for every unit simple wedge $`e`$. Thus, whenever $`\lambda=\gamma(a)\ge1`$, the right side of (5) is strictly positive for all sufficiently late marked pairs. Every state in this particular exposed construction is strictly suboptimal, including those lying arbitrarily close to the true optimum. No uniform positive gap for the whole family follows, since the mass $`\mu`$ of the usable pair can tend to zero. [Uniform gap for simple wedges](https://github.com/puzi12138/math-research/blob/fe8c9095741569eaac181cf0b435b663b1ca1d0f/proofs/toeplitz-unit-level-duals.md)
@@ -106,24 +118,30 @@ Let $`B`$ be any positive trace-class Plücker dual with marginal $`R=\mathrm{Tr
 
 Choose an orthonormal basis of $`U`$ diagonalizing $`M`$. The orientation of $`e`$ affects none of the estimates. On the basis of the output space of $`F`$, write $`a_\nu,b_\nu\in W`$ for the coefficient rows of $`w\mapsto F(p\wedge w),F(q\wedge w)`$. Relation (1) gives $`P_{\Lambda^2W}Be=\sum_\nu a_\nu\wedge b_\nu`$. The sum converges absolutely and has norm at most $`\sqrt{t_pt_q}=\sqrt{\det M}`$ by Cauchy–Schwarz. On the sector $`U\wedge W`$ the squared norm of the projection of $`Be`$ is at most $`\mu(t_p+t_q)`$, by Cauchy–Schwarz applied to $`Fe`$ and each one-slot column. These sectors are orthogonal. Thus $`\|Be-\mu e\|^2\le\det M+\mu\mathrm{tr}M`$ and $`\|Be\|^2\le\det(\mu I_U+M)=4\det R_U`$. Multilinearity of the wedge and the transformation law for a two-dimensional Gram determinant give, for arbitrary $`x,y\in V`$,
 
+**(7)**
+
 ```math
-\|B(x\wedge y)\|^2 \le4\bigl(r_B(x)r_B(y)-\langle Rx,y\rangle^2\bigr). \tag{7}
+\|B(x\wedge y)\|^2 \le4\bigl(r_B(x)r_B(y)-\langle Rx,y\rangle^2\bigr).
 ```
 
 For every $`\sigma\gt 0`$, the spectral part $`B_\sigma=B\mathbf1_{[\sigma,\infty)}(B)`$ satisfies $`B_\sigma\preceq B^2/\sigma`$. Projecting $`x\otimes y`$ to the unit antisymmetric embedding gives $`(x\wedge y)/\sqrt2`$. Hence $`J_{B_\sigma}(x,y)\le 2r_B(x)r_B(y)/\sigma`$ at every pair, whether or not the spectral part is feasible. Relative to the marginal of the original $`B`$, divergence of the opposite-sign occupation ratio on any two tails must already occur in $`B-B_\sigma`$ for every fixed $`\sigma\gt 0`$.
 
 For the natural Gram $`C\ge0`$, write $`G=\lambda I-C`$, $`d=\mathrm{tr}(GB)`$, $`g=\lambda-\langle Ce,e\rangle`$ and $`h_e=\|(I-ee^*)Ce\|`$. Assume $`\lambda`$ is an upper bound for the feasible trace-one energy, so $`d,g\ge0`$. Then every feasible $`B`$ satisfies
 
+**(8)**
+
 ```math
-\mu g\ \le\ \lambda\sqrt{\det M} +h_e\sqrt{\det M+\mu\mathrm{tr}M} +\sqrt{d\mu g}. \tag{8}
+\mu g\ \le\ \lambda\sqrt{\det M} +h_e\sqrt{\det M+\mu\mathrm{tr}M} +\sqrt{d\mu g}.
 ```
 
 Indeed represent $`B`$ by a column factor $`Z=\sum_\nu z_\nu\otimes k_\nu`$, with $`z_\nu=F^*k_\nu`$. In the basis of $`U`$ just chosen take the coefficient shear $`I+sA`$ with $`Ap=u q`$, $`Aq=u^{-1}p`$, $`A|_W=0`$ and $`u\gt 0`$. Its determinant on $`U`$ is $`1-s^2`$. Write $`Z_e`$ for the factor in $`\mathbb Re`$. The exterior image of $`Z`$ is $`Z+sY-s^2Z_e`$, where $`\|Y\|^2=u^2t_p+u^{-2}t_q`$. This uses orthogonality of the $`q\wedge W`$ and $`p\wedge W`$ images. Every exterior pushforward is feasible for all real $`s`$. Its deficit, averaged at $`s`$ and $`-s`$, is a nonnegative polynomial $`d+a_2s^2+\mu g s^4`$. Thus $`a_2\ge-2\sqrt{d\mu g}`$, including zero constant or leading coefficients. On the other hand $`a_2=\langle GY,Y\rangle-2\langle GZ,Z_e\rangle`$, with $`G`$ acting on the wedge factor. Here $`G\preceq\lambda I`$, and $`\langle GZ,Z_e\rangle=\langle Ge,Be\rangle\ge\mu g-h_e\|Be-\mu e\|`$. Taking the infimum over $`u\gt 0`$ gives (8), including vanishing $`t_p`$ or $`t_q`$.
 
 In particular let $`K=\|G\|\gt 0`$ and $`\mu\gt 0`$. The quadratic coefficient also satisfies $`\langle GY,Y\rangle\le K\|Y\|^2`$ and $`h_e\le K`$. At exact optimality $`d=0`$, using $`\sqrt{\det M}\le \mathrm{tr}M/2`$ and inverting $`y=x/2+\sqrt{x+x^2/4}`$ gives
 
+**(9)**
+
 ```math
-\frac{\mathrm{tr}M}{\mu} \ \ge\ \frac{(g/K)^2}{1+g/K}. \tag{9}
+\frac{\mathrm{tr}M}{\mu} \ \ge\ \frac{(g/K)^2}{1+g/K}.
 ```
 
 There is also a lower bound linear in $`g/K`$. Every vector in $`p\wedge V`$ is simple, so $`G`$ restricts to a positive form there, and likewise on $`q\wedge V`$. Write $`Z_p,Z_q`$ for the two one-slot sectors and $`t=\mathrm{tr}M`$. Cauchy–Schwarz within each positive form gives $`|\langle G(Z_p+Z_q),Z_e\rangle|\le\sqrt{K\mu g}(\sqrt{t_p}+\sqrt{t_q})\le\sqrt{2K\mu g t}`$. Using $`u=1`$ in the shear and bounding the fully external term by $`K\sqrt{\det M}\le Kt/2`$ yields $`\mu g\le Kt+\sqrt{2K\mu g t}+\sqrt{d\mu g}`$. At an exact optimizer this gives $`t/\mu\ge g/[(2+\sqrt3)K]`$.

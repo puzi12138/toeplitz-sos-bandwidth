@@ -15,20 +15,22 @@ t=\mathrm{tr}S,\quad \tau=\mathrm{tr}P+\mathrm{tr}Q,\quad
 
 The half-deficit pairing is $`\delta+\tau-2\langle K,Y\rangle`$. Let $`\kappa`$ bound $`|K[x,y]|`$ on pairs of unit simple bivectors. One may use $`\kappa=\|U\|\le1`$. Define the mass of a bivector to be the sum of the absolute plane coefficients in its skew normal form, and put $`d(Y)=\min_{\|e\|=1}\mathrm{mass}(Y^Te)`$. Strict separation requires both
 
+**(1)**
+
 ```math
 \delta+(1-\kappa)\tau \lt  2\kappa d(Y)
  \le 2\sqrt2\,\kappa\,\sigma_3(Y),\qquad
  \delta\lt (\sqrt{3/2}\,\kappa-1)\tau .
- \tag{1}
 ```
 
 When $`Y`$ has rank at most two, the pairing is at least $`\delta+(1-\kappa)\tau`$. There is no restriction on the rank of $`S`$.
 
 There is also a sufficient SOS condition on the spaces themselves. Write $`\rho=\|\Pi_E\Pi_F\|`$ for the cosine of their smallest principal angle in the common depth space, and let $`v\le1`$ bound the norm of the transferred operator on the common depth domain. The entire three-by-five restriction is SOS at coefficient one whenever
 
+**(2)**
+
 ```math
 v(1+\rho^2)\le 1+\sqrt{2/3}.
- \tag{2}
 ```
 
 In particular, $`\rho\le(2/3)^{1/4}`$ suffices. The real profiles may change sign.
@@ -63,10 +65,11 @@ Every positive zero-alternation covariance of rank at most two in dimension five
 
 Factor $`Q'=BB^T`$ with simple columns $`b_j'`$. The matrix $`A=Y(Q')^\dagger B`$ satisfies $`AB^T=Y`$ and $`AA^T\preceq P`$. All its columns $`a_j`$ are simple in a three-dimensional space. Consequently
 
+**(3)**
+
 ```math
 2\sum_j\|a_j\|\|b_j'\|\le\mathrm{tr}P+\mathrm{tr}Q'=\mu(Y),
  \qquad 2|\langle K,Y\rangle|\le\kappa\mu(Y).
- \tag{3}
 ```
 
 ## Full row rank and principal angles
@@ -75,9 +78,10 @@ For any unit $`e\in\Lambda^2 E`$, project the left side of $`Y`$ to get $`Y_0=(I
 
 Let $`P_i`$ delete the $`i`$-th vector in an orthonormal basis of $`\Lambda^2E`$, so $`\sum_iP_i=2I`$. Reciprocal scaling of the two diagonals of a minimizing completion gives $`\mathrm{tr}P=\mathrm{tr}Q=\mu(Y)/2`$ for $`Y\ne0`$. The same scaling on each projected completion gives $`\mu(P_iY)\le2\sqrt{\mathrm{tr}(P_iP)\mathrm{tr}Q}`$. Cauchy–Schwarz now yields
 
+**(4)**
+
 ```math
 \tfrac12\sum_i\mu(P_iY)\le\sqrt{3/2}\,\mu(Y).
- \tag{4}
 ```
 
 Apply (3) to the three projections and use $`Y=\tfrac12\sum_iP_iY`$ to obtain the second bound in (1).

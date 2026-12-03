@@ -6,14 +6,18 @@ At bandwidth ratio $`a`$, let $`g_r(a)`$ be the supremum of the half-commutator 
 
 **Theorem.** With one effective absolute constant $`K`$, for $`0\le b/n\le A\lt 1`$, every $`n\ge2`$, and every $`r\in\mathbb N\cup\{\infty\}`$,
 
+**(1)**
+
 ```math
-|[g_{n,r}(b)]_\beta-[g_r(b/n)]_\beta| \le {K\over n(1-A)}. \tag{1}
+|[g_{n,r}(b)]_\beta-[g_r(b/n)]_\beta| \le {K\over n(1-A)}.
 ```
 
 Moreover, for every finite $`r`$ and $`0\le a\le A`$,
 
+**(2)**
+
 ```math
-0\le[\gamma(a)]_\beta-[g_r(a)]_\beta \le {K\over \sqrt r(1-A)}. \tag{2}
+0\le[\gamma(a)]_\beta-[g_r(a)]_\beta \le {K\over \sqrt r(1-A)}.
 ```
 
 At a near-critical band these are estimates for the unclipped values whenever both exceed $`\beta`$. In particular taking $`A=b/n`$ gives $`K/(n-b)`$ with no rank factor. No regularity of eigenfunctions, rate of decay of an individual optimizer, or equality at a second bandwidth is assumed. The order of the error in (1) has not been shown optimal. We first prove both comparisons with $`(1-A)^{-2}`$; the shifted-fiber estimate below saves one power.
@@ -30,16 +34,20 @@ The product uses four slots with multiplicity, and $`\sigma`$ gives the antisymm
 
 Let $`Z`$ denote the antisymmetric Hilbert-valued column factor of a trace-one maximizing test and $`W=CZ`$. The Hilbert–Schmidt norm of $`Z`$ is one. On the auxiliary band the continuous Gram has
 
+**(3)**
+
 ```math
-\sup_p\|W(p,\cdot)\|_2\le cM\|Z\|_2,\qquad \sup_i\|(C_nZ)_{i,\cdot}\|_{\ell^2}\le cM n^{-1/2}\|Z\|_{\ell^2}. \tag{3}
+\sup_p\|W(p,\cdot)\|_2\le cM\|Z\|_2,\qquad \sup_i\|(C_nZ)_{i,\cdot}\|_{\ell^2}\le cM n^{-1/2}\|Z\|_{\ell^2}.
 ```
 
 Indeed at fixed $`p,q`$ use Cauchy–Schwarz on the fiber in $`u`$ and then integrate in $`q`$; the change $`(u,q)\mapsto(u,p+q-u)`$ has Jacobian one. In the grid version there are at most $`2n+1`$ terms in each sum, and $`(k,j)\mapsto(k,i+j-k)`$ is injective. These operator estimates hold for all factors. On the *original* band a rank-capped optimizer at positive height $`\lambda`$ satisfies $`\lambda Z(p,\cdot)=P_E W(p,\cdot)`$ for the projection onto its closed row span, and the identical finite row equation. This follows by differentiating the trace-normalized quotient under the two-slot action of each real rank-one coefficient variation. Such changes preserve feasibility and the rank cap. Finite optima are attained. Continuum attainment above $`u_{\ast}`$ also holds at fixed rank: use the capped multiplier for the finite-rank low-frequency image, the unrestricted complex bound for the high image, continuity in radius and trace tightness under the two windows. Rank is closed in trace norm. [Rank-capped attainment](../endpoints/rank-thresholds.md) · [Projected row equation](../toeplitz-bandwidth-shape.md)
 
 In particular all optimizing inputs of energy $`\gt \beta`$ have row norm at most $`cM/\beta`$ in the continuum, or $`cM/(\beta\sqrt n)`$ on the grid. The following estimate explains why an $`L^1`$ row bound is sufficient for cutting the output. For a factor $`X`$ of norm at most one, let $`Y`$ be its restriction in both slots and $`O`$ the omitted coefficient set. Expand the difference of the two energies as $`\langle CX,X-Y\rangle+\langle CY,X-Y\rangle`$. Partition the omitted pairs into those with first slot in $`O`$ and the remainder with second slot in $`O`$. Use (3) and antisymmetry, bounding the row norms of $`X-Y`$ on the first set and their column norms on the second by those of $`X`$. This gives respectively
 
+**(4)**
+
 ```math
-|E(X)-E(Y)|\le cM\int_O\|X(p,\cdot)\|_2\,dp,\qquad |E_n(X)-E_n(Y)|\le {cM\over\sqrt n}\sum_{i\in O}\|X_{i,\cdot}\|_2 . \tag{4}
+|E(X)-E(Y)|\le cM\int_O\|X(p,\cdot)\|_2\,dp,\qquad |E_n(X)-E_n(Y)|\le {cM\over\sqrt n}\sum_{i\in O}\|X_{i,\cdot}\|_2 .
 ```
 
 ## From the integer grid to its exact continuum band
@@ -58,8 +66,10 @@ The negative half has the same bound. By (4) clipping both outputs to precisely 
 
 Take a continuum maximizer at height $`\lambda=g_r(a)\gt \beta`$. The smooth real low frequency multiplier $`L_N`$ equals one on $`|k|\le N`$ and zero on $`|k|\ge2N`$. Put $`Z_N=L_N^{\otimes2}Z`$ and $`t_N=\|Z_N\|^2`$. The real low / complex high decomposition gives
 
+**(5)**
+
 ```math
-\lambda\le E(\zeta^{\otimes2}Z_N)+u_{\ast}(1-t_N)+c s^{-2}/N. \tag{5}
+\lambda\le E(\zeta^{\otimes2}Z_N)+u_{\ast}(1-t_N)+c s^{-2}/N.
 ```
 
 The energy estimate holds on every real input: translations of a window from one slot to another cost at most its first absolute moment times the kernel Lipschitz constant and the fiber length. The translated smooth low and high-minus-identity windows have first moment $`O(N^{-1})`$. A degree-$`N`$ Jackson approximation of the Lipschitz kernel also separates the two conjugate high blocks with $`O(s^{-2}/N)`$ operator error. The two sign blocks give half the realified complex energy, hence the coefficient $`u_{\ast}`$. The norm budget for the high map uses the **uncut** low trace $`t_N`$. All absolute constants can be bounded from the fixed window moments and circle length. [Fourier comparison in operator norm](../toeplitz-sos-threshold-selection.md)
@@ -110,8 +120,10 @@ Every common real log-depth window, the exact integer-corner embedding, dilation
 
 Here $`g_r(1)=\sup_{a\lt 1}g_r(a)`$. Local dilation of the fixed-reference kernel also gives a Lipschitz bound $`c(1-A)^{-3}`$ on $`[0,A]`$, independent of the cap. To globalize (1), take $`L=(\log n)/8`$, use (1) below $`v_L`$, and above it use monotonicity with $`\lfloor n v_L\rfloor/n`$, including its rounding error. To globalize (2), take $`L=(\log r)/16`$ for $`r\ge2`$, compare at $`v_L`$ and use monotonicity. After increasing an effective absolute constant,
 
+**(6)**
+
 ```math
-\sup_{r,\,0\le b\lt n}|[g_{n,r}(b)]_\beta-[g_r(b/n)]_\beta|\le {K'\over\log^2(2+n)},\qquad \sup_{0\le a\le1}\big([\gamma(a)]_\beta-[g_r(a)]_\beta\big)\le {K'\over\log^2(2+r)} . \tag{6}
+\sup_{r,\,0\le b\lt n}|[g_{n,r}(b)]_\beta-[g_r(b/n)]_\beta|\le {K'\over\log^2(2+n)},\qquad \sup_{0\le a\le1}\big([\gamma(a)]_\beta-[g_r(a)]_\beta\big)\le {K'\over\log^2(2+r)} .
 ```
 
 The constants are effective: one may fix the explicit grid windows and their moment majorants from the finite-order comparison. For the circle low/high partition use a smooth compact transition, or two complementary polynomial smoothsteps normalized by their fourth-power norm with six zero derivatives at the ends. Their Fourier kernels have computably bounded zeroth and first absolute moments by integration by parts. The squared Fejér kernel gives the Jackson constant by its first absolute moment. All row, counting and Schur bounds above use fixed finite interval lengths. [Full-width localization](../full-width/README.md)
@@ -136,14 +148,18 @@ C_{\rm d}=\pi^2(48/e-8/e^2)\lt 164,\qquad C_{\rm c}=\frac{512\pi^2}{64-\sqrt{15}
 
 For every integer $`1\le k\lt n/2`$ and every real $`0\lt h\lt \sqrt r/2`$,
 
+**(7)**
+
 ```math
-D_n\le \frac Kk+ \frac{C_{\rm d}+C_{\rm c}}{\log^2(n/(2k))},\qquad H_r\le \frac Kh+ \frac{C_{\rm c}}{\log^2(\sqrt r/(2h))}. \tag{7}
+D_n\le \frac Kk+ \frac{C_{\rm d}+C_{\rm c}}{\log^2(n/(2k))},\qquad H_r\le \frac Kh+ \frac{C_{\rm c}}{\log^2(\sqrt r/(2h))}.
 ```
 
 The improved continuum endpoint estimate $`g_r(1)-g_r(v_L)\le C_{\rm c}/L^2`$ holds at every cap. For a trace-one feasible test with mixed-block mass $`z`$, the two equivalent Plücker expressions bound its integrated window energy loss by $`\pi^2\min\{32z,\sqrt{15}\,z+32(1-z)\}/(2L^2)`$. Maximizing over $`0\le z\le1`$ gives $`C_{\rm c}/L^2`$. Each window and the relocation of its depths act by an exterior-square coefficient map. Each resulting state therefore has energy at most $`g_r(v_L)`$ times its own trace, and the integrated traces sum to at most one. Taking the supremum proves the rank-capped estimate. The discrete endpoint inequality uses $`C_{\rm d}/L^2`$ by the same individual trace budget and the cap-preserving corner embedding. [Continuous and discrete window bounds](../full-width/README.md)
 
 For the first bound in (7), choose $`L=\log(n/(2k))`$, so that $`v_L=1-k/n`$ is exactly a mesh point. Up to that radius (1) costs at most $`K/k`$. Above it, monotonicity bounds the continuum values between $`g_r(v_L)`$ and $`g_r(1)`$. The discrete values lie between $`g_{n,r}(nv_L)`$ and $`\max\{g_r(1),g_{n,r}(nv_L)\}+C_{\rm d}/L^2`$. Clipping is monotone and one-Lipschitz. These two intervals give (7) in both directions. For the second bound apply (2) up to $`1-h/\sqrt r`$ and the continuum endpoint estimate for $`\gamma`$ thereafter, using monotonicity of $`g_r`$. With $`k=\lceil(\log n)^3\rceil`$ and $`h=(\log r)^3`$ for sufficiently large arguments, this yields the upper bounds
 
+**(8)**
+
 ```math
-\limsup_{n\to\infty}(\log n)^2 D_n\le C_{\rm d}+C_{\rm c}\lt 249,\qquad \limsup_{r\to\infty}(\log r)^2 H_r\le4C_{\rm c}\lt 340 . \tag{8}
+\limsup_{n\to\infty}(\log n)^2 D_n\le C_{\rm d}+C_{\rm c}\lt 249,\qquad \limsup_{r\to\infty}(\log r)^2 H_r\le4C_{\rm c}\lt 340 .
 ```

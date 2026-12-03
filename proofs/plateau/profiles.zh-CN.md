@@ -19,8 +19,10 @@ $`E=\mathrm{span}\{G_i\}`$ 正是积分行 $`\int v(s)Z(s,\cdot)\,ds`$ 的线性
 
 令 $`W=C_bZ`$，即对每个列因子施加 $`C_b`$。对任意有界实秩一系数映射 $`D`$，用 $`\bigwedge^2(I+\epsilon D)`$ 推前 $`B`$。消失二次型的拉回仍是消失二次型，故此推前保持可行。其目标减去 $`\lambda`$ 倍的迹在 $`\epsilon=0`$ 取最大值零。求导所得的两项由反对称性相等。取 $`Dg=\langle v,g\rangle u`$ 并让 $`u,v`$ 任意变化，得到 $`W(s,\cdot)-\lambda Z(s,\cdot)`$ 几乎处处垂直于 $`E`$。又有 $`Z(s,\cdot)\in E`$，因此
 
+**(1)**
+
 ```math
-\lambda Z(s,\cdot)=P_E W(s,\cdot). \tag{1}
+\lambda Z(s,\cdot)=P_E W(s,\cdot).
 ```
 
 在固定和纤维 $`s+t=u+v`$ 上，归一化张量核为
@@ -37,10 +39,12 @@ K(s,t,u,v)=\frac{\sigma(s,t)\sigma(u,v)}{2}\,
 
 在 $`0\lt x\le a`$ 置 $`f_i^\pm(x)=e_i(\pm x)/\sqrt{1-x}`$，在实直线上其余部分延零。以 $`G_i`$ 与式 (1) 配对后，两侧在 $`0\lt s\lt b`$ 上均满足
 
+**(2)**
+
 ```math
 \lambda(1-s)\sum_j A_{ij} f_j^\pm(s)
  =\sum_{l,j,k}\langle c_{il},c_{jk}\rangle\,
-   \mathcal T(f_l^\mp,f_j^\pm,f_k^\mp)(s). \tag{2}
+   \mathcal T(f_l^\mp,f_j^\pm,f_k^\mp)(s).
 ```
 
 正侧输出取 $`(s,-w)`$，输入取 $`(p,-v)`$，其中 $`w,p,v\gt 0`$，且 $`v=p+w-s`$。交换两输入的次序时，$`Z`$ 和 $`\sigma`$ 同时变号，两种次序的贡献相等，抵消了 $`K`$ 中的因子 $`1/2`$。代入原始剖面后，三个内部槽的深度平方根约去。将式 (1) 乘以 $`\sqrt{1-s}`$，其左侧得到式 (2) 的 $`1-s`$。同时反转全部物理符号即得另一侧方程，系数内积相同。
@@ -53,12 +57,14 @@ $`\mathcal T(F,G,H)(s)`$ 关于 $`(w,p)`$ 的双重积分以 $`F(w)G(p)H(v)\ell`
 
 令 $`\check H(t)=H(-t)`$，以星号表示实直线上的卷积。对三项绝对值分别固定 $`s-w=p-v`$、$`s-p=w-v`$、$`p+w=s+v`$ 先积分，各换元的 Jacobian 绝对值均为一。于是
 
+**(3)**
+
 ```math
 \begin{aligned}
 2\mathcal T(F,G,H)
  &=F*(G*\check H)-F*\bigl(|\cdot|\,(G*\check H)\bigr)\\ &\quad-G*\bigl(|\cdot|\,(F*\check H)\bigr)
        -\check H*\bigl(|\cdot-1|\,(F*G)\bigr).
-\end{aligned} \tag{3}
+\end{aligned}
 ```
 
 右端在整条实线上有定义。这里只在 $`0\lt s\lt b`$ 时使用它与物理积分的等价性，此时各有贡献的幅值均落在 $`(0,1)`$。当 $`a\lt b`$ 时，旧带全部剖面在 $`(a,b)`$ 为零，而式 (2) 在这段上仍然成立。结合导数的阶乘界，就可在同一正乘子的窄带上排除所有有限秩最优对偶。[有限秩刚性证明](rank.zh-CN.md)

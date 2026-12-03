@@ -26,8 +26,10 @@ J_t e_i=\sqrt{1-t^2}\sum_{\alpha\ge0}t^\alpha e_{i,\alpha}, \qquad L_t=\bigwedge
 
 **表示定理。** 迹一可行算子 $`B`$ 支撑在 $`S`$ 上，当且仅当存在 $`(-1,1)`$ 上的概率测度 $`\eta`$ 和 $`W_0`$ 上一族依迹范数可测的迹一可行算子 $`K(t)`$，使
 
+**(1)**
+
 ```math
-B=\int_{(-1,1)} L_tK(t)L_t^*\,d\eta(t). \tag{1}
+B=\int_{(-1,1)} L_tK(t)L_t^*\,d\eta(t).
 ```
 
 积分在迹范数下成立。$`\eta`$ 唯一，$`K(t)`$ 在相差 $`\eta`$ 零测集的意义下唯一。当模板 $`U`$ 的维数为 $`d\lt \infty`$ 时，积分中的每一个状态的秩均至多为 $`\binom d2`$，允许在零测集上选取任一可行版本。
@@ -44,8 +46,10 @@ F(e_{i,\alpha}\wedge e_{j,\beta})=w_{ij,\alpha+\beta}, \qquad w_{ji,s}=-w_{ij,s}
 
 以及迹恒等式
 
+**(2)**
+
 ```math
-\sum_{i\lt j}\sum_{s\ge0}(s+1)\|w_{ij,s}\|^2=\mathrm{tr}B . \tag{2}
+\sum_{i\lt j}\sum_{s\ge0}(s+1)\|w_{ij,s}\|^2=\mathrm{tr}B .
 ```
 
 固定四个模板指标 $`i,j,k,l`$ 及总次数 $`N\ge1`$，对 $`0\le h\le N`$ 置
@@ -56,8 +60,10 @@ F(e_{i,\alpha}\wedge e_{j,\beta})=w_{ij,\alpha+\beta}, \qquad w_{ji,s}=-w_{ij,s}
 
 对完整的四个指标 $`(i,\alpha),(j,\beta),(k,\chi),(l,\delta)`$ 使用 Plücker 关系，得到
 
+**(3)**
+
 ```math
-f(\alpha+\beta)-g(\alpha+\chi)+p(\alpha+\delta)=0,\qquad \alpha+\beta+\chi+\delta=N . \tag{3}
+f(\alpha+\beta)-g(\alpha+\chi)+p(\alpha+\delta)=0,\qquad \alpha+\beta+\chi+\delta=N .
 ```
 
 模板指标允许重复。从任意总和为 $`N-1`$ 的四个非负下标开始，在 $`\alpha,\beta,\chi,\delta`$ 四个位置分别选一个加一，所得 (3) 的左端依次记为 $`E_\alpha,E_\beta,E_\chi,E_\delta`$。它们均为零。作下列组合，其中所有 $`g`$ 项和 $`p`$ 项都两两消去，
@@ -68,8 +74,10 @@ f(\alpha+\beta)-g(\alpha+\chi)+p(\alpha+\delta)=0,\qquad \alpha+\beta+\chi+\delt
 
 取 $`(\alpha,\beta,\chi,\delta)=(0,h,N-1-h,0)`$ 就遍及 $`h=0,\ldots,N-1`$，所以 $`f`$ 在整条反对角线上为常值。$`N=0`$ 时只有一个取值。由此对任意两个模板楔指标 $`I,J`$ 和任意 $`m,n\ge0`$ 有
 
+**(4)**
+
 ```math
-\langle w_{I,m},w_{J,n}\rangle=A_{IJ,m+n}. \tag{4}
+\langle w_{I,m},w_{J,n}\rangle=A_{IJ,m+n}.
 ```
 
 支撑条件原只保证这项依赖于 $`(m,n)`$。全部四指标关系进一步使它只依赖于 $`m+n`$，包括两个楔用到四个不同模板指标的情形。
@@ -96,8 +104,10 @@ $`\Sigma`$ 是取值于正迹类算子的有限测度。它在迹范数下的可
 
 由 (2)、Tonelli 定理及几何级数，
 
+**(5)**
+
 ```math
-\mathrm{tr}B =\int_{[-1,1]}\sum_{s\ge0}(s+1)t^{2s}\,d\mu(t) =\int_{[-1,1]}(1-t^2)^{-2}\,d\mu(t), \tag{5}
+\mathrm{tr}B =\int_{[-1,1]}\sum_{s\ge0}(s+1)t^{2s}\,d\mu(t) =\int_{[-1,1]}(1-t^2)^{-2}\,d\mu(t),
 ```
 
 端点处被积函数取 $`+\infty`$。总迹有限排除了 $`\mu`$ 在任一端点有原子。置 $`d\eta(t)=(1-t^2)^{-2}d\mu(t)`$，$`-1\lt t\lt 1`$，则其总质量为一。式 (1) 右侧在楔 $`(i,\alpha;j,\beta)`$ 与 $`(k,\chi;l,\delta)`$ 之间的矩阵元为

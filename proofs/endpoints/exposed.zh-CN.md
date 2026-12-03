@@ -24,8 +24,10 @@
 
 令 $`F:X\to K`$ 为 Hilbert–Schmidt 映射，$`A=F^*F`$，取 $`K=\overline{\mathrm{ran}F}`$。对系数空间的标准正交基 $`(e_i)`$，记 $`z_{ij}=F(e_i\wedge e_j)=-z_{ji}`$。可行性等价于每四个标签的方程
 
+**(1)**
+
 ```math
-\langle z_{ij},z_{kl}\rangle-\langle z_{ik},z_{jl}\rangle +\langle z_{il},z_{jk}\rangle=0. \tag{1}
+\langle z_{ij},z_{kl}\rangle-\langle z_{ik},z_{jl}\rangle +\langle z_{il},z_{jk}\rangle=0.
 ```
 
 在有限维空间，式 (1) 对应的四形式生成可分解楔的全部二次 Plücker 关系。在可分 Hilbert 空间，将有界消失二次型用递增的有限系数空间作外平方压缩，每个压缩仍是有限维关系。相应的外平方投影强收敛到恒等算子，迹类算子的压缩则在迹范数下收敛。对有限测试成立的式 (1) 因此给出全体约束。[有限维 Plücker 关系](https://github.com/puzi12138/math-research/blob/fe8c9095741569eaac181cf0b435b663b1ca1d0f/proofs/toeplitz-unit-level-duals.zh-CN.md)
@@ -36,8 +38,10 @@
 
 设已有有限系数空间的列 $`u_{ij}`$ 满足 (1)。在一个正交的新系数空间上给定另一组满足 (1) 的列 $`v_{\alpha\beta}`$。把两组输出都放在同一实空间 $`K_0`$ 中，可以预先指定它们的相互内积。保留这两个纯块，在与 $`K_0`$ 正交的新输出空间中补齐混合列 $`w_{i\alpha}`$，规定它们的 Gram 矩阵为
 
+**(2)**
+
 ```math
-G_{i\alpha,j\beta} =M\delta_{ij}\delta_{\alpha\beta} +\tfrac12\langle u_{ij},v_{\alpha\beta}\rangle . \tag{2}
+G_{i\alpha,j\beta} =M\delta_{ij}\delta_{\alpha\beta} +\tfrac12\langle u_{ij},v_{\alpha\beta}\rangle .
 ```
 
 第二项关于配对指标 $`(i,\alpha),(j,\beta)`$ 对称。选 $`M`$ 大于其算子范数，即有正定 Gram，可用 $`G^{1/2}`$ 的列实现。若两组纯输出互相正交，也可直接令所有混合列为零。在两个旧标签和两个新标签的方程中，$`G_{i\alpha,j\beta}-G_{i\beta,j\alpha}=\langle u_{ij},v_{\alpha\beta}\rangle`$，恰好给出 (1) 所需的差。三个标签属于同一组时各项都是纯列与混合列的内积，均为零。重复指标由反对称性抵消。
@@ -104,8 +108,10 @@ Q=-\sum_j 2^{-j}|g_j\rangle\langle g_j|.
 
 在等距反对称张量的系数矩阵中，此子矩阵仅多出固定的非零因子 $`1/\sqrt2`$。所以 $`z`$ 的系数秩至少为每个这样的 $`m`$，必为无限。这个推导直接覆盖整个闭支撑 $`S`$。对 $`P=\bigwedge^2P_U`$ 和有限维 $`U`$，
 
+**(3)**
+
 ```math
-(\overline{B^{1/2}\ker P})^\perp =\{h:B^{1/2}h\in\mathrm{ran}P\}=\ker B^{1/2}. \tag{3}
+(\overline{B^{1/2}\ker P})^\perp =\{h:B^{1/2}h\in\mathrm{ran}P\}=\ker B^{1/2}.
 ```
 
 这是因为 $`B^{1/2}h\in S`$，而 $`\mathrm{ran}P=\bigwedge^2U`$ 中的每个系数矩阵秩有限。取正交补便得到定理第二项。
@@ -132,8 +138,10 @@ r_B(p),r_B(q)\le \mu/T,\qquad \frac{J_B(p,q)}{r_B(p)\,r_B(q)}\ge\frac{T}{2\mu}.
 
 最后，种子空间上的未归一化主块恰是 $`B_0`$。将 $`F`$ 分为 $`\bigwedge^2U_0`$ 的列和其正交补的列，两者 Hilbert–Schmidt 范数的平方分别为 $`1`$ 和 $`T-1`$。由 Schatten 范数不等式，非对角 Gram 块的迹范数至多为 $`\sqrt{T-1}`$，因而
 
+**(4)**
+
 ```math
-\|B-B_0\|_1\le \frac{2(T-1)+2\sqrt{T-1}}{T}. \tag{4}
+\|B-B_0\|_1\le \frac{2(T-1)+2\sqrt{T-1}}{T}.
 ```
 
 对任意原始迹一可行对偶，先向递增的有限系数空间压缩并除以压缩迹，可行性由外平方推前保持，归一化压缩在迹范数下趋于原始对偶。对这些有限种子使用 (4) 并令新增迹趋于零，得到所述稠密性。
@@ -158,16 +166,20 @@ P=\bigwedge\nolimits^2 P_{\mathrm{span}\{p,q\}^\perp}.
 
 $`PAP`$ 是系数投影的外平方推前，保持可行性。$`e`$ 可分解，所以 $`|e\rangle\langle e|`$ 也可行。令 $`N=A-PAP-\mu|e\rangle\langle e|`$，利用 $`d(PAP)\ge0`$ 和迹配对不等式，得到
 
+**(5)**
+
 ```math
-d(A)\ \ge\ \mu\bigl(\lambda-\langle Ce,e\rangle\bigr) -\|G\|\|N\|_1 . \tag{5}
+d(A)\ \ge\ \mu\bigl(\lambda-\langle Ce,e\rangle\bigr) -\|G\|\|N\|_1 .
 ```
 
 现令 $`\delta`$ 为这组标记安装之后新增的全部迹。将保留的楔空间分为 $`P_0`$ 与 $`P_1`$ 两个正交部分，前者由在标记前已存在的旧系数作楔张成，后者容纳其余保留列。删去的部分由 $`\mathbb R e`$ 及其正交补 $`Q_1`$ 构成，仍以 $`P_0,P_1,Q_1`$ 表示各自的投影。$`FQ_1`$ 中涉及更早系数的列在安装标记时均为零。其余非零列总是某个后续步骤中的旧新混合列，当时被置于全新的正交输出空间，所以垂直于 $`Fe`$ 及 $`\mathrm{ran}(FP_0)`$。又有 $`Fe\perp\mathrm{ran}(FP_0)`$。置 $`t=\|FQ_1\|_{\mathrm{HS}}^2`$、$`u=\|FP_1\|_{\mathrm{HS}}^2`$，便有 $`t+u=\delta`$。
 
 在删去的部分上，$`N`$ 的对角块是迹为 $`t`$ 的正算子。在保留部分上其对角块为零。穿过这两个部分的单个非对角块，只有 $`Fe`$ 与 $`FP_1`$、$`FQ_1`$ 与 $`FP_1`$ 的配对可以贡献。因此它的迹范数至多为 $`\sqrt{\mu u}+\sqrt{tu}`$，由此得到
 
+**(6)**
+
 ```math
-\|A-PAP-\mu|e\rangle\langle e|\|_1 \le t+2\sqrt{\mu u}+2\sqrt{tu} \le 2\sqrt{\mu\delta}+2\delta . \tag{6}
+\|A-PAP-\mu|e\rangle\langle e|\|_1 \le t+2\sqrt{\mu u}+2\sqrt{tu} \le 2\sqrt{\mu\delta}+2\delta .
 ```
 
 若标记安装于第 $`l`$ 步，后续每步的迹预算给出 $`\delta/\mu\le\sum_{j\gt l}2^{-j}=2^{-l}`$。对每个固定的 $`0\lt a\lt 1`$，存在 $`\eta_a\gt 0`$ 使得所有单位简单楔的实际自然目标满足 $`\langle C_a e,e\rangle\le1-\eta_a`$。当 $`\lambda=\gamma(a)\ge1`$ 时，式 (5) 除以 $`\mu`$ 后，其右侧至少为 $`\eta_a-\|\lambda I-C_a\|(2\sqrt{\delta/\mu}+2\delta/\mu)`$，在每个充分晚的标记处严格为正。因此这一稠密族中的**每个带标记暴露点都严格低于实际最优值**。它们仍能使目标任意逼近 $`\gamma(a)`$，因为给出正差额的标记质量 $`\mu`$ 可以任意小。[简单楔的一致严格间隙](https://github.com/puzi12138/math-research/blob/fe8c9095741569eaac181cf0b435b663b1ca1d0f/proofs/toeplitz-unit-level-duals.zh-CN.md)
@@ -178,8 +190,10 @@ d(A)\ \ge\ \mu\bigl(\lambda-\langle Ce,e\rangle\bigr) -\|G\|\|N\|_1 . \tag{5}
 
 前面的迹范数估计用到了标记的拼接位置。以下结论直接适用于任意真实可行对偶。设 $`A=\sum_\nu|z_\nu\rangle\langle z_\nu|`$ 是有限迹的正可行算子，$`R=R_A`$ 为任一槽的边际。对任意两个系数向量 $`x,y`$，有
 
+**(7)**
+
 ```math
-\|A(x\wedge y)\|^2\le 4\bigl(r_A(x)r_A(y)-\langle Rx,y\rangle^2\bigr). \tag{7}
+\|A(x\wedge y)\|^2\le 4\bigl(r_A(x)r_A(y)-\langle Rx,y\rangle^2\bigr).
 ```
 
 取系数空间中任一二维平面 $`U`$ 及其标准正交基 $`p,q`$，令 $`e=p\wedge q`$、$`\mu=\langle Ae,e\rangle`$、$`R_U=P_U R|_U`$、$`M=2R_U-\mu I_U`$。将列因子展开为
@@ -220,8 +234,10 @@ g=\lambda-\langle Ce,e\rangle,\qquad h_e=\|(I-|e\rangle\langle e|)Ce\| .
 
 由于 $`|e\rangle\langle e|`$ 可行，$`g\ge0`$。对每个二维系数平面均有
 
+**(8)**
+
 ```math
-\mu g\ \le\ \lambda\sqrt{\det M} +h_e\sqrt{\det M+\mu\mathrm{tr}M} +\sqrt{d\mu g}. \tag{8}
+\mu g\ \le\ \lambda\sqrt{\det M} +h_e\sqrt{\det M+\mu\mathrm{tr}M} +\sqrt{d\mu g}.
 ```
 
 为证 (8)，沿用 $`M`$ 的标准正交本征基 $`p,q`$，对 $`u\gt 0`$ 取实系数映射 $`L`$ 使 $`Lp=u q`$、$`Lq=u^{-1}p`$、$`L|_{U^\perp}=0`$。对任意 $`v\in\mathbb R`$，$`\bigwedge^2(I+vL)`$ 的推前保持可行，每个列因子变为
@@ -246,8 +262,10 @@ c_2=\sum_\nu\langle Gw_\nu,w_\nu\rangle-2\langle Ge,Ae\rangle .
 
 设 $`\mu\gt 0`$ 且 $`K=\|\lambda I-C\|\gt 0`$。用 $`G\le K I`$ 重作第一个上界，取 $`h_e\le K`$、$`\det M\le t^2/4`$。对于精确最优的 $`A`$，$`d=0`$，置 $`x=t/\mu`$、$`y=g/K`$，便有 $`y\le x/2+\sqrt{x+x^2/4}`$。右端严格递增，解得
 
+**(9)**
+
 ```math
-\frac{\mathrm{tr}M}{\mu}\ge\frac{(g/K)^2}{1+g/K}. \tag{9}
+\frac{\mathrm{tr}M}{\mu}\ge\frac{(g/K)^2}{1+g/K}.
 ```
 
 对每个固定 $`0\lt a\lt 1`$ 且 $`\lambda=\gamma(a)\ge1`$，简单楔间隙保证 $`g\ge\eta_a\gt 0`$。因此任一精确最优对偶在每个二维平面上都满足这个相对下界。特别地，前节标记族有 $`t\le\delta`$ 且 $`\delta/\mu\to0`$，式 (8) 同样排除其最优性。

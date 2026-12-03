@@ -8,8 +8,10 @@ Fix a positive integer $`r`$. The real quantity $`g_r(a)`$ is the supremum of th
 
 Given rational $`0\lt a\lt a'\lt a''\le A\lt 1`$, construct a real finite-dimensional space $`U_R\subset V_{a'}`$ and a complex finite-dimensional space $`U_C\subset V_{a''}^{\mathbb C}`$. Write $`g_r(U_R)`$ and $`c_r(U_C)`$ for the restricted optima. Let $`m=\max\{g_r(U_R),c_r(U_C)/2\}`$. With the two errors $`e_R,e_C`$ below, one has
 
+**(1)**
+
 ```math
-m-12(1-A)^{-3}(a''-a)\ \le\ g_r(a) \le\ m+e_R+\tfrac12e_C. \tag{1}
+m-12(1-A)^{-3}(a''-a)\ \le\ g_r(a) \le\ m+e_R+\tfrac12e_C.
 ```
 
 Each error tends effectively to zero at fixed enlarged bands. The constants do not depend on $`r`$.
@@ -44,8 +46,10 @@ where $`P_+`$ retains positive frequencies and the second target is complex with
 
 In any entry of the polynomial approximant the four frequency arguments differ by at most $`2d/N`$. Replacing three arguments by the first one costs at most $`120d/N`$ across the two window products, whose fourth powers then sum to one. All surviving high indices have the same sign, and the two signed high energies agree on real tensors. After $`\rho`$, the exterior square of $`E_1`$ has twice the positive-positive tensor amplitude. Multiplying its squared energy by $`1/2`$ restores the contribution of the two signs. The low and both same-sign high tensor windows share the squared norm budget one. Returning to the exact tensor Gram on both sides therefore costs at most $`2s_d`$. Applying Schur's bound to the entrywise error gives
 
+**(2)**
+
 ```math
-g_r(a)\le\max\{g_r(U_R),c_r(a')/2\}+ e_R,\qquad e_R=2s_d+\frac{120LH_0(4d+1)^2d}{N}. \tag{2}
+g_r(a)\le\max\{g_r(U_R),c_r(a')/2\}+ e_R,\qquad e_R=2s_d+\frac{120LH_0(4d+1)^2d}{N}.
 ```
 
 Every exterior coefficient map preserves feasibility and the real rank cap. Apply the bound to each window image and add its scalar energy and trace.
@@ -62,8 +66,10 @@ The denominator is at least $`2^{-3/4}`$, so every window is Lipschitz with cons
 
 On an entry of the polynomial approximant the four arguments occur in an interval of length at most $`2d/N`$. At most seven translates can be active across them. Replacing three arguments of every product by the first one changes the sum by at most $`500d/N`$. The same row and column count gives an operator error $`500LH_0(4d+1)^2d/N`$. Returning to the exact kernel before and after the windows costs at most $`2s_d`$. Pulling both errors back by $`\rho`$ costs a factor at most two. With $`H_0,s_d`$ evaluated for this second enlargement we obtain
 
+**(3)**
+
 ```math
-c_r(a')\le c_r(U_C)+e_C,\qquad e_C=4s_d+\frac{1000LH_0(4d+1)^2d}{N}. \tag{3}
+c_r(a')\le c_r(U_C)+e_C,\qquad e_C=4s_d+\frac{1000LH_0(4d+1)^2d}{N}.
 ```
 
 ## Recovering a real test and enclosing the finite values

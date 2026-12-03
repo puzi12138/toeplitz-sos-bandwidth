@@ -15,8 +15,10 @@ r_B(x)=\langle Rx,x\rangle .
 
 **定理一（单个系数变分）。** 设 $`B`$ 的商 $`\lambda=\mathrm{tr}(C_aB)\gt 0`$，且在每个旧符号半带的秩一系数变分下此商驻定。旧带最优对偶均有此性质。若存在有限常数 $`M`$ 使
 
+**(1)**
+
 ```math
-J_B(x,y)\le M r_B(x)r_B(y)\qquad (x\in H_+,\ y\in H_-), \tag{1}
+J_B(x,y)\le M r_B(x)r_B(y)\qquad (x\in H_+,\ y\in H_-),
 ```
 
 则对任意 $`b\in(a,1)`$，存在一个符号 $`\sigma`$、该侧旧带中的 $`f`$ 以及同侧支撑于 $`\{a\lt |s|\lt b\}`$ 的 $`g`$，使得以 $`I+t\,g\langle f,\cdot\rangle`$ 的外平方推送 $`B`$ 后，对适当符号的充分小非零 $`t`$，迹归一化后的商严格超过 $`\lambda`$。特别地，若 $`B`$ 在 $`a`$ 处最优且满足 (1)，则每个 $`a\lt b\lt 1`$ 都有 $`\gamma(b)\gt \gamma(a)`$。当 $`\lambda=1`$ 时，这给出原系数下的严格非平方和见证，取适当的有限系数压缩仍保留严格性。
@@ -25,9 +27,11 @@ J_B(x,y)\le M r_B(x)r_B(y)\qquad (x\in H_+,\ y\in H_-), \tag{1}
 
 **定理二（必要的异号集中）。** 若 $`\gamma(a)=\gamma(b)=1`$，则 $`a`$ 处每个迹一最优对偶必有以下性质。从 $`R_+`$ 和 $`R_-`$ 的正特征值对应本征向量中各删去任意有限个，记其张成空间为 $`V_+`$、$`V_-`$。则
 
+**(2)**
+
 ```math
 \sup_{\substack{x\in H_+\ominus V_+,\,y\in H_-\ominus V_-\\r_B(x)r_B(y)\gt 0}}
-\frac{J_B(x,y)}{r_B(x)r_B(y)}=\infty . \tag{2}
+\frac{J_B(x,y)}{r_B(x)r_B(y)}=\infty .
 ```
 
 式 (2) 也允许删去两侧任意有限维系数子空间。两个符号侧的 $`R_+`$、$`R_-`$ 各自都有无限秩，对同号纯块的秩没有限制。对于全边缘算子 $`R`$，任意删去有限个正特征值本征方向的张成空间 $`V`$ 后，在 $`x,y\in V^\perp`$ 上该比值仍无界，此处的 $`x,y`$ 可以混合两种符号。上述关于单个最优对偶的谱与秩结论也适用于任何 $`\gamma(a)=\gamma(b)\gt 0`$ 的等值区间。在单位半径集内任取严格位于其右端点左侧的紧集，对固定 $`M`$ 满足 (1) 的任意秩迹一可行对偶，其目标值与一有统一正间隙。若两个符号侧中至少有一个的边缘秩有固定上界，也有统一正间隙，且无须为该侧的正特征值给出统一下界。
@@ -55,9 +59,11 @@ P_{\sigma\tau}(u,v)=\sum_{ij}\frac{c_{ij}^{\sigma\tau}u_i v_j}
 
 在有限支撑上，其平方范数等于 $`J_B(\sum_i u_i e_i^\sigma/\sqrt{\alpha_i^\sigma},\sum_j v_j e_j^\tau/\sqrt{\alpha_j^\tau})`$，由稠密性延拓。交换两个符号和输入次序时，整体乘 $`-1`$。记两侧序列 Hilbert 空间为 $`K_\sigma`$，定义 $`T_\sigma:K_\tau\times K_\sigma\times K_\tau\to K_\sigma`$，
 
+**(3)**
+
 ```math
 \langle h,T_\sigma(u,v,w)\rangle
-   =\langle P_{\sigma\tau}(h,u),P_{\sigma\tau}(v,w)\rangle . \tag{3}
+   =\langle P_{\sigma\tau}(h,u),P_{\sigma\tau}(v,w)\rangle .
 ```
 
 这给出范数至多为 $`M`$ 的三线性映射。除以本征值平方根只在初始的有限和上进行。
@@ -71,8 +77,10 @@ F^\sigma(s)=\left(\frac{\sqrt{\alpha_i^\sigma}e_i^\sigma(\sigma s)}
 
 且在实轴其余部分延零。由已得连续有界的行及 $`b\lt 1`$，有 $`F^\sigma\in C_c\cap L^1\cap L^\infty`$。记 $`v=w+p-s`$，$`\ell`$ 为折叠长度。投影行方程成为
 
+**(4)**
+
 ```math
-\lambda(1-s)F^\sigma(s)=\iint \ell\,T_\sigma(F^\tau(w),F^\sigma(p),F^\tau(v))\,dw\,dp,\qquad 0\lt s\lt b . \tag{4}
+\lambda(1-s)F^\sigma(s)=\iint \ell\,T_\sigma(F^\tau(w),F^\sigma(p),F^\tau(v))\,dw\,dp,\qquad 0\lt s\lt b .
 ```
 
 确实，$`Z(\sigma p,\tau v)=\sqrt{(1-p)(1-v)}P_{\sigma\tau}(F^\sigma(p),F^\tau(v))`$。以 $`G_i^\sigma`$ 检验时，输出行 $`W_b(\sigma s,t)`$ 的 $`t`$ 坐标仅支撑在相反符号 $`\tau`$，而 $`G_i^\sigma(\tau w)=\sqrt{1-w}\,P_{\sigma\tau}(\epsilon_i,F^\tau(w))`$，其中 $`\epsilon_i`$ 为标准坐标向量。$`G_i^\sigma`$ 的同号部分进入行的正交归一化和边缘特征值，其张量系数不需要任何乘积界。将这两个等式代入驻定配对，三个内侧深度权重相消，两种输入取向的相等项消去等距核的 $`1/2`$。再乘 $`\sqrt{1-s}`$ 即得 (4)。有限坐标投影在 $`L^2`$ 中收敛到原张量，并在每个 $`F^\sigma`$ 的紧值域上一致收敛。有界的 $`P_{\sigma\tau}`$ 保证这些连续表达式与原张量的相应部分一致。
@@ -81,8 +89,10 @@ F^\sigma(s)=\left(\frac{\sqrt{\alpha_i^\sigma}e_i^\sigma(\sigma s)}
 
 在 (4) 的积分支撑上有
 
+**(5)**
+
 ```math
-2\ell=1-|s-w|-|s-p|-|p+w-1| . \tag{5}
+2\ell=1-|s-w|-|s-p|-|p+w-1| .
 ```
 
 因此两倍 (4) 的四个积分分别可以先将两个输入卷积，乘以 $`\phi`$，再同外层输入卷积，最后作固定的有界三线性缩并。四个权重依次为 $`1,|x|,|x|,|x-1|`$，第三个输入的反射对应 $`v=w+p-s`$。第一个差使用 $`s-w=p-v`$，第二个差使用 $`s-p=w-v`$，最后一个和使用 $`s+v=p+w`$。内层卷积在相应的射影张量积中取值，$`\|u\otimes v\|_\pi=\|u\|\|v\|`$。外层也可在射影张量积上进行。交换输入次序之后，(3) 仍给相同范数界的缩并。各次积分均为 Bochner 积分。
@@ -93,10 +103,12 @@ F^\sigma(s)=\left(\frac{\sqrt{\alpha_i^\sigma}e_i^\sigma(\sigma s)}
 
 下述阶乘估计说明每次求导所产生跳跃的支撑和阶数。对可能仅在整数处分片的紧支撑函数 $`f`$，记 $`m_j(f)`$ 为各开整数区间上的普通 $`j`$ 阶导数范数之上确界。归纳中已构造的各阶导数均在每个端点有有限单侧极限。记 $`[f]_k=f(k+)-f(k-)`$。当 $`n\ge2`$ 且两函数已有至 $`n-1`$ 阶分片导数时，$`f*g`$ 的 $`n`$ 阶普通导数在开整数区间上由下列三组项给出
 
+**(6)**
+
 ```math
 f'_{\rm reg}*g^{(n-1)}_{\rm reg},\qquad
 \sum_k[f]_k\otimes g^{(n-1)}_{\rm reg}(\cdot-k),\qquad
-\sum_{j=0}^{n-2}\sum_k f^{(j+1)}_{\rm reg}(\cdot-k)\otimes[g^{(n-2-j)}]_k . \tag{6}
+\sum_{j=0}^{n-2}\sum_k f^{(j+1)}_{\rm reg}(\cdot-k)\otimes[g^{(n-2-j)}]_k .
 ```
 
 这里第一项是按原顺序取张量积的卷积。(6) 来自分布恒等式 $`(Df)*(D^{n-1}g)`$。两个整数点处的跳跃相卷只产生支撑于整数的分布，在开区间上消失。最后一组是与点质量导数相卷所得的普通部分。分片低阶导数、末阶导数及其单侧极限足以分部积分得到这条分布式。第一项的连续性来自第一因子在 $`L^1`$ 中的平移连续及第二因子有界。其他各项在每个开整数区间内部连续，并在端点有单侧极限。这就给出该分布导数在这些区间上的普通导数代表。所有卷积的支撑长度、涉及的整数结点数均有固定上界。
@@ -107,8 +119,10 @@ f'_{\rm reg}*g^{(n-1)}_{\rm reg},\qquad
 
 对给定见证和选定的新增方向，实际测得的行配对给出增益下界。记 $`Z_f=\int f(s)Z(s,\cdot)\,ds`$、$`w=\langle\int g(s)W_b(s,\cdot)\,ds,Z_f\rangle`$，并设 $`w\ne0`$。令 $`D_0=g\langle f,\cdot\rangle`$，其剪切后的列因子恰为 $`Z+tY`$，其中 $`Y=(D_0\otimes I+I\otimes D_0)Z`$。因为反对称性给 $`(D_0\otimes D_0)Z=0`$。含有一个新坐标的两项正交，故 $`\langle Y,Z\rangle=0`$、$`\|Y\|^2=2\|g\|^2r_B(f)`$、$`\langle C_b Z,Y\rangle=2w`$。略去 $`Y`$ 的非负二次能量，再对 $`t`$ 取最大，得到
 
+**(7)**
+
 ```math
-\gamma(b)\ge \frac{\lambda+\sqrt{\lambda^2+8|w|^2/(\|g\|^2r_B(f))}}2\gt \lambda . \tag{7}
+\gamma(b)\ge \frac{\lambda+\sqrt{\lambda^2+8|w|^2/(\|g\|^2r_B(f))}}2\gt \lambda .
 ```
 
 在各自符号区间内用阶梯函数充分逼近 $`f,g`$ 即可保留 $`w\ne0`$。给定原见证的实际配对后，(7) 就是一条严格增益证书。[带宽变分](../toeplitz-bandwidth-shape.zh-CN.md)

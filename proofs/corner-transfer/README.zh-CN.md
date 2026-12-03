@@ -33,8 +33,10 @@ T_c=1+cL+c^2J,\qquad E_c=\lambda+cR,\qquad R=\lambda L .
 
 特别地，对所有 $`c\ge0`$ 有精确公式
 
+**(1)**
+
 ```math
-E_c-T_c=(\lambda-1)(1+cL)-c^2J,\qquad 0\lt J\le m^2 . \tag{1}
+E_c-T_c=(\lambda-1)(1+cL)-c^2J,\qquad 0\lt J\le m^2 .
 ```
 
 对单侧令 $`D_{ij}=\int_0^\infty f_i(t)f_j(t)\,dt`$。单个系数槽平移后的度量为 $`I+cD`$。在反对称张量坐标中，$`L,J`$ 分别是 $`B`$ 与 $`D\otimes I+I\otimes D`$、$`D\otimes D`$ 的配对，$`D`$ 在两个符号侧分别作用。由 $`L_j^{(1)}=\sum_{i=0}^j L_i`$ 以及普通 Laguerre 正交关系得 $`D_{jj}=1`$，从而各侧均有 $`0\lt D\preceq mI`$。

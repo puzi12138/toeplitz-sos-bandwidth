@@ -20,18 +20,21 @@ With finite coefficient support each signed marginal has a positive least eigenv
 
 For $`\sigma\in\{+,-\}`$ let $`E_\sigma`$ be the closed span in the row Hilbert space $`L^2(I_A;\ell^2_\nu)`$ of $`Z_g=\int g(s)Z(s,\cdot)\,ds`$ with $`g`$ in the old sign $`\sigma`$. Write $`H_\sigma(s)=P_{E_\sigma}W(\sigma s,\cdot)`$ for positive magnitude $`s`$. There is a least integer $`m\ge0`$ for which the following two old one-sided derivatives are not both zero,
 
+**(1)**
+
 ```math
 v_\sigma=\lambda \left.\frac{d^m}{ds^m} Z(\sigma s,\cdot)\right|_{s=a-},
 \qquad
 A_B=\frac{2(\|v_+\|^2+\|v_-\|^2)}
            {\lambda(2m+1)(m!)^2}\gt 0 .
-\tag{1}
 ```
 
 All the lower one-sided derivatives exist and vanish at both ends. The derivative uses increasing positive magnitude $`s`$ on each side. Write $`S_h=I_{a+h}\setminus I_a`$. A sign-preserving exterior coefficient map $`D`$ is any bounded map from the old space into $`L^2(S_h)`$ carrying each old sign into the new half of the same sign. Use the inclusion on the old interval in $`I+D`$. Let $`P_{a-h}`$ denote old coefficient restriction to $`I_{a-h}`$. Then
 
+**(2)**
+
 ```math
-\begin{aligned} \sup_D\mathcal Q\big((I+D)^{\otimes2}Z\big) &=\lambda+A_Bh^{2m+1}+o(h^{2m+1}),\\ \mathcal Q\big(P_{a-h}^{\otimes2}Z\big) &=\lambda-A_Bh^{2m+1}+o(h^{2m+1}) \end{aligned} \qquad(h\downarrow0). \tag{2}
+\begin{aligned} \sup_D\mathcal Q\big((I+D)^{\otimes2}Z\big) &=\lambda+A_Bh^{2m+1}+o(h^{2m+1}),\\ \mathcal Q\big(P_{a-h}^{\otimes2}Z\big) &=\lambda-A_Bh^{2m+1}+o(h^{2m+1}) \end{aligned} \qquad(h\downarrow0).
 ```
 
 Restricting the first supremum to maps with at most one exterior direction on each sign gives the same leading coefficient. Every exterior graph preserves dual feasibility and rank, since projecting its coefficient map back onto the old band gives the identity. If $`B`$ attains $`\gamma(a)`$, (2) gives a lower bound for $`\gamma(a+h)`$ and excludes a constant interval to the right of $`a`$. The two equalities in (2) describe the fixed dual and its specified coefficient changes. Neither an upper bound for the unrestricted gain of $`\gamma`$ nor a witness-independent bound on $`m`$ or $`A_B`$ is asserted.
@@ -59,11 +62,12 @@ Expand $`Z`$ in the signed coefficient bases with vector coefficients $`c_{i\sig
 
 is trilinear of norm at most $`M`$, with $`d,v`$ in the sign $`\sigma`$ and $`u,w`$ in the opposite sign. For $`0\lt s\lt A`$, putting $`r=w+p-s`$, the signed projected field is
 
+**(3)**
+
 ```math
 V_\sigma(s):=\sqrt{1-s}\,U_\sigma^*H_\sigma(s)
 =\iint \ell(s,w,p,r)\,
 \mathcal T_\sigma(F_{-\sigma}(w),F_\sigma(p),F_{-\sigma}(r))\,dw\,dp .
-\tag{3}
 ```
 
 Only positive magnitudes in the support enter this integral. Its folded length is the minimum of the four magnitudes and their four complementary depths. To see (3), the old mixed entry at $`(\sigma p,-\sigma r)`$ is $`\sqrt{(1-p)(1-r)}P_{\sigma,-\sigma}(F_\sigma(p),F_{-\sigma}(r))`$. The corresponding opposite-sign entry of $`g_i^\sigma`$ is $`\sqrt{1-w}P_{\sigma,-\sigma}(\epsilon_i,F_{-\sigma}(w))`$. These identities follow by finite coordinate truncation in $`L^2`$. Both input orientations in the kernel give the same contribution by antisymmetry. They remove the factor $`1/2`$, and the three inner depth weights cancel. In these coordinates stationarity on the old band reads $`\lambda(1-s)F_\sigma(s)=V_\sigma(s)`$.
@@ -82,12 +86,13 @@ Indeed the jump contribution is at most $`\mathrm{Var}(\theta)|t|\max\|V_\sigma\
 
 If some old endpoint value is nonzero, take $`m=0`$. Otherwise the two zero extensions are continuous on the line, including at zero by the row bound. Inspect their first old derivatives at $`a`$. When both vanish, the zero extensions are $`C^1`$ on the open intervals between integers, with bounded one-sided derivatives at zero. Inductively, if all old boundary derivatives through $`n-1`$ vanish, the profiles are $`C^{n-1}`$ on these unit intervals with bounded one-sided derivatives through that order. For $`n\ge2`$ the distributional identity $`D^n(F*G)=DF*D^{n-1}G`$ gives on open unit intervals
 
+**(4)**
+
 ```math
 (F*G)^{(n)}
 =F'_{\rm pw}*G^{(n-1)}_{\rm pw}
  +\sum_{k\in\mathbb Z}\sum_{j=0}^{n-2}
  F^{(n-1-j)}_{\rm pw}(\,\cdot-k)\otimes[G^{(j)}_{\rm pw}]_k .
-\tag{4}
 ```
 
 Here derivatives are ordinary on the cells, the bracket is the right limit minus the left limit, and the outer factor $`F`$ is continuous. Formula (4) follows by expanding $`D^{n-1}G`$ into its piecewise density and the derivatives of its jump atoms. Extra distributions at integer sums vanish on the open cells. The regular convolution is continuous by translation of $`F'_{\rm pw}`$ in $`L^1`$, and all terms have one-sided limits. The inner weight is affine on each cell. Applying (4) successively to the inner and outer convolutions gives a $`C^n`$ exterior expression for $`H_\sigma`$ throughout the cell containing $`a`$, and hence the next old derivative of the row at $`a`$. The multiplier $`\sqrt{1-s}`$ and its reciprocal are smooth and nonzero near $`a`$, so vanishing through a given order is identical for the rows and raw profiles.
@@ -96,10 +101,11 @@ If this process never stopped, let $`m_j(f)`$ denote the supremum norm of the or
 
 The finite stopping order therefore exists. At this order the exterior field is $`C^m`$ across $`a`$ and the old stationary row gives, in Hilbert norm,
 
+**(5)**
+
 ```math
 H_\sigma(a+t)=\frac{t^m}{m!}v_\sigma+o(t^m),\qquad
 Z(\sigma(a-t),\cdot)=\frac{(-t)^m}{\lambda m!}v_\sigma+o(t^m).
-\tag{5}
 ```
 
 ## A prescribed exterior direction
@@ -112,11 +118,12 @@ e_h(\sigma(a+t))=\sqrt{2m+1}\,h^{-m-1/2}t^m,\qquad 0\lt t\lt h ,
 
 zero elsewhere. Under the rank-one shear $`I+\epsilon e_h\langle g,\cdot\rangle`$ the new factor is exactly $`Z+\epsilon Y`$. Its two summands are orthogonal, $`\|Y\|^2=2\|u\|^2`$, and $`\langle W,Y\rangle=2\langle\int e_h(\sigma s) H_\sigma(s)\,ds,u\rangle`$. The integral is $`h^{m+1/2}v_\sigma/[m!\sqrt{2m+1}]+o(h^{m+1/2})`$. The diagonal energy of $`Y/\|Y\|`$ is $`O(h)`$ by the strip bound. The larger eigenvalue of the real $`2`$-by-$`2`$ compression with first diagonal $`\lambda`$ gives the asymptotic formula for the maximum over $`\epsilon`$,
 
+**(6)**
+
 ```math
 \sup_\epsilon \mathcal Q(Z+\epsilon Y)-\lambda
 =\frac{2|\langle v_\sigma,u\rangle|^2}
 {\lambda(2m+1)(m!)^2\|u\|^2}\,h^{2m+1}+o(h^{2m+1}).
-\tag{6}
 ```
 
 The positivity in (6) uses a single fixed old direction. Different old directions may be needed to approach the full coefficient in (1).
@@ -127,16 +134,18 @@ Write $`T=(D\otimes I)Z`$, $`Y=(D\otimes I+I\otimes D)Z`$ and $`V=(D\otimes D)Z`
 
 For the mixed part $`V_{\rm mix}`$ one has
 
+**(7)**
+
 ```math
 \|V_{\rm mix}\|^2\le 2M y_+^2 y_-^2\le (M/2)y^4 .
-\tag{7}
 ```
 
 Indeed sum the product bound over $`x=D_+^*e_i`$, $`y'=D_-^*d_j`$ for orthonormal bases of the new halves. Parseval identifies the two sums of marginal masses with $`y_+^2,y_-^2`$, and antisymmetry supplies the second orientation. This proof applies to all bounded $`D`$. Equal-sign entries of $`V`$ pair to zero with $`W`$, so $`|\langle W,V\rangle|\le\|\mathbf1_{S_h^2}W\|\sqrt{M/2}\,y^2=o(1)y^2`$ uniformly in $`D`$. Set $`k_h^2=\sum_\sigma\int_0^h\|H_\sigma(a+t)\|^2dt`$. The objective of the new unnormalized factor minus $`\lambda`$ times its trace is at most
 
+**(8)**
+
 ```math
 4 k_h y-(2\lambda-o(1))y^2-(\lambda-O(h))\|V\|^2 .
-\tag{8}
 ```
 
 Here the strip compression bounds the entire quadratic remainder on $`Y+V`$ by $`O(h)(2y^2+\|V\|^2)`$. In particular a large pure exterior component still has a nonpositive net coefficient for small $`h`$. A nonpositive numerator gives no improvement. For a positive numerator the new squared norm is at least one, so maximizing the upper quadratic in $`y`$ gives a quotient gain at most $`(2/\lambda+o(1))k_h^2`$.

@@ -36,36 +36,44 @@ G_i(t)=\sum_jc_{ij}e_j(t),\qquad A_{ij}=\langle G_i,G_j\rangle ,
 
 其中 $`c_{ij}=-c_{ji}`$，$`G_i`$ 的内积取在 $`L^2(I_b;\mathbb R^r)`$ 中。系数支撑的最小性保证 $`A`$ 正定。置 $`W=C_b Z`$，即逐列施加交换子 Gram，再置 $`E=\mathrm{span}\{G_i\}`$。较宽带上的行驻定方程为
 
+**(1)**
+
 ```math
-\lambda Z(s,\cdot)=P_E W(s,\cdot) .                                      \tag{1}
+\lambda Z(s,\cdot)=P_E W(s,\cdot) .
 ```
 
 事实上，沿任一有界实系数映射 $`I+tD`$ 的二次外幂推前 $`B`$，目标减 $`\lambda`$ 倍迹在 $`t=0`$ 有最大值零。求导得到的两槽项因反对称性而相等。取秩一映射 $`Df=\langle v,f\rangle u`$，先任取 $`u`$，再任取 $`v`$，即得 $`W(s,\cdot)-\lambda Z(s,\cdot)`$ 几乎处处垂直于所有积分行 $`\int v(t)Z(t,\cdot)\,dt`$，它们张成 $`E`$。在固定和纤维上，Gram 核的分子为四标签绝对值及其到一距离的最小值，因而不超过 $`|s|`$，分母在 $`I_b`$ 上有正下界。先在一条纤维上使用 Cauchy–Schwarz，再对第二标签积分，得 $`\|W(s,\cdot)\|\le C_b|s|\|Z\|_2`$。先对连续输入验证行连续性，再由一致行界和稠密性推广到 $`L^2`$。由 (1) 及 $`A`$ 可逆，每个 $`e_i`$ 都连续且在零附近为 $`O(|s|)`$。
 
 定义原始系数剖面 $`f_i^\pm(x)=e_i(\pm x)/\sqrt{1-x}`$，$`0\lt x\le a`$，其余处延零。记 $`\check H(x)=H(-x)`$，星号表示实直线上的卷积。将 (1) 与 $`G_i`$ 配对，有
 
+**(2)**
+
 ```math
 \lambda(1-s)\sum_j A_{ij} f_j^\pm(s)
  =\sum_{\ell,j,k}\langle c_{i\ell},c_{jk}\rangle\,
-     \mathcal T(f_\ell^\mp,f_j^\pm,f_k^\mp)(s),\qquad 0\lt s\lt b,               \tag{2}
+     \mathcal T(f_\ell^\mp,f_j^\pm,f_k^\mp)(s),\qquad 0\lt s\lt b,
 ```
 
 其中
+
+**(3)**
 
 ```math
 \begin{aligned}
 2\mathcal T(F,G,H)
 ={}&F*(G*\check H)-F*\bigl(|\cdot|\,(G*\check H)\bigr)\\ &-G*\bigl(|\cdot|\,(F*\check H)\bigr)
       -\check H*\bigl(|\cdot-1|\,(F*G)\bigr).
-\end{aligned}\tag{3}
+\end{aligned}
 ```
 
 为核对系数，设输出为正标签 $`s`$ 和负标签 $`-w`$，输入为正标签 $`p`$ 和负标签 $`-v`$。固定和给出 $`v=w+p-s`$。两种输入次序抵消了反对称核中的因子 $`1/2`$，三个内部槽的深度平方根约去，输出槽再乘 $`\sqrt{1-s}`$ 得到 (2)。两侧反号给出另一条方程。设 $`\ell`$ 为 $`s,w,p,v`$ 及其到一的四个距离的最小值。这四个标签的极大值与极小值之和为 $`p+w`$，之差为 $`|s-w|+|s-p|`$。故 $`2\ell=1-|s-w|-|s-p|-|p+w-1|`$。分别固定 $`s-w=p-v`$、$`s-p=w-v`$、$`p+w=s+v`$ 作卷积，即得 (3)，各换元的 Jacobian 绝对值均为一。[分符号行方程的推导](profiles.zh-CN.md)
 
 **任一正等值水平上的起始估计。** 令 $`\Delta_h F(x)=F(x+h)-F(x)`$，$`h\gt 0`$。式 (3) 的每项为 $`F*K`$，其中 $`K=\phi(G*H)`$，$`\phi`$ 为 $`1,|x|,|x-1|`$ 之一，$`F,G,H`$ 来自有限个剖面及其反射。它们均紧支撑，故 $`K\in L^1`$。给定 $`\eta\gt 0`$，由 Riemann–Lebesgue 引理，同一个 $`R`$ 可使所有这些固定的 $`K`$ 满足 $`\sup_{|\xi|\gt R}|\widehat K(\xi)|\le\eta`$。由 Plancherel 定理并在 $`|\xi|\le R`$ 使用 $`|e^{ih\xi}-1|\le Rh`$，有
 
+**(4)**
+
 ```math
-\|\Delta_h(F*K)\|_2\le C_R h+\eta\|\Delta_h F\|_2.                       \tag{4}
+\|\Delta_h(F*K)\|_2\le C_R h+\eta\|\Delta_h F\|_2.
 ```
 
 在 $`(0,b-h)`$ 对 (2) 取差分。$`\lambda(1-s-h)A`$ 的逆一致有界，权因子的差分项至多为常数乘 $`h\|f\|_2`$。每个剖面跨过零点的差分在 $`(-h,0)`$ 上具有 $`O(h^{3/2})`$ 的 $`L^2`$ 范数，因为 $`f_i^\pm(x)=O(x)`$。若 $`h\lt b-a`$，$`(b-h,\infty)`$ 上两项都已为零。记 $`X_h=\max_{i,\pm}\|\Delta_h f_i^\pm\|_2`$，反射不改变此范数。于是 (4) 给出
@@ -91,20 +99,24 @@ D^{n-1}v=v_{[n-1]}\,dx+
 
 在开整数单元内，这一卷积的正则部分为
 
+**(5)**
+
 ```math
 \begin{aligned}
 (u*v)_{[n]}(x)={}&(u_{[1]}*v_{[n-1]})(x)
  +\sum_k [u]_k\,v_{[n-1]}(x-k)\\ &+\sum_{k}\sum_{j=0}^{n-2}
           [v_{[j]}]_k\,u_{[n-1-j]}(x-k).
-\end{aligned}\tag{5}
+\end{aligned}
 ```
 
 各点质量之间的卷积只在整数节点有支撑。第一项由 $`u_{[1]}`$ 的 $`L^1`$ 平移连续性给出连续函数，其余各项逐单元连续且有单侧极限。结合低阶公式，(5) 确实给出经典单元导数和下一阶所需的单侧极限。存在仅依赖支撑范围的 $`C`$ 使
 
+**(6)**
+
 ```math
 M_n(u*v)\le C\left[
      (M_1(u)+M_0(u))M_{n-1}(v)
-     +\sum_{j=0}^{n-2} M_j(v)M_{n-1-j}(u)\right].                         \tag{6}
+     +\sum_{j=0}^{n-2} M_j(v)M_{n-1-j}(u)\right].
 ```
 
 在本证明的两次使用中，第一输入都是连续的原剖面或其反射，(5) 的第二项实际上为零。

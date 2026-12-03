@@ -20,18 +20,21 @@
 
 对 $`\sigma\in\{+,-\}`$，在行 Hilbert 空间 $`L^2(I_A;\ell^2_\nu)`$ 中，令 $`E_\sigma`$ 为所有旧同号收缩 $`Z_g=\int g(s)Z(s,\cdot)\,ds`$ 的闭包，其中 $`g`$ 支撑在符号 $`\sigma`$ 的旧半带。对正幅度变量 $`s`$ 记 $`H_\sigma(s)=P_{E_\sigma}W(\sigma s,\cdot)`$。存在最小的整数 $`m\ge0`$，使得以下两个从旧带内取的导数并非都为零，
 
+**(1)**
+
 ```math
 v_\sigma=\lambda \left.\frac{d^m}{ds^m} Z(\sigma s,\cdot)\right|_{s=a-},
 \qquad
 A_B=\frac{2(\|v_+\|^2+\|v_-\|^2)}
            {\lambda(2m+1)(m!)^2}\gt 0 .
-\tag{1}
 ```
 
 在两端，所有低于 $`m`$ 阶的单侧导数都存在且为零。两侧均沿正幅度 $`s`$ 递增的方向求导。设 $`S_h=I_{a+h}\setminus I_a`$。保号外带系数映射 $`D`$ 是从旧系数空间到 $`L^2(S_h)`$ 的有界线性映射，把每一侧的旧系数送入新增同号半带。$`I+D`$ 中的 $`I`$ 表示旧系数的自然嵌入，$`P_{a-h}`$ 表示把旧系数限制到 $`I_{a-h}`$。则
 
+**(2)**
+
 ```math
-\begin{aligned} \sup_D\mathcal Q\big((I+D)^{\otimes2}Z\big) &=\lambda+A_Bh^{2m+1}+o(h^{2m+1}),\\ \mathcal Q\big(P_{a-h}^{\otimes2}Z\big) &=\lambda-A_Bh^{2m+1}+o(h^{2m+1}) \end{aligned} \qquad(h\downarrow0). \tag{2}
+\begin{aligned} \sup_D\mathcal Q\big((I+D)^{\otimes2}Z\big) &=\lambda+A_Bh^{2m+1}+o(h^{2m+1}),\\ \mathcal Q\big(P_{a-h}^{\otimes2}Z\big) &=\lambda-A_Bh^{2m+1}+o(h^{2m+1}) \end{aligned} \qquad(h\downarrow0).
 ```
 
 第一式即使每侧最多只许一个新增方向，首项仍相同。所有这样的扩张都保持对偶可行性和秩，因为把系数变换投影回旧带就得到恒等映射。若 $`B`$ 达到 $`\gamma(a)`$，第一式给出 $`\gamma(a+h)`$ 的下界，并排除从 $`a`$ 向右的常值区间。式 (2) 的两项等式针对固定见证及指定系数变换。整体系数乘子 $`\gamma`$ 的增益还可来自其他见证和变换，且 $`m,A_B`$ 均可依赖于 $`B`$。
@@ -59,11 +62,12 @@ K(s,t,p,r)=\frac{\eta(s,t)\eta(p,r)
 
 定义三线性映射 $`\mathcal T_\sigma`$，其范数至多为 $`M`$。这里 $`d,v`$ 属于符号 $`\sigma`$ 的坐标空间，$`u,w`$ 属于相反一侧。设 $`0\lt s\lt A`$，$`r=w+p-s`$。同号投影场满足
 
+**(3)**
+
 ```math
 V_\sigma(s):=\sqrt{1-s}\,U_\sigma^*H_\sigma(s)
 =\iint \ell(s,w,p,r)\,
 \mathcal T_\sigma(F_{-\sigma}(w),F_\sigma(p),F_{-\sigma}(r))\,dw\,dp .
-\tag{3}
 ```
 
 积分只涉及支撑内的正幅度，折叠长度 $`\ell`$ 是四个幅度及其四个互补深度的最小值。为验证式 (3)，旧异号张量在 $`(\sigma p,-\sigma r)`$ 的值为 $`\sqrt{(1-p)(1-r)}P_{\sigma,-\sigma}(F_\sigma(p),F_{-\sigma}(r))`$，$`g_i^\sigma`$ 在相反一侧的对应值为 $`\sqrt{1-w}P_{\sigma,-\sigma}(\epsilon_i,F_{-\sigma}(w))`$。在有限系数坐标中展开并取 $`L^2`$ 极限即得这两个恒等式。反对称性使核的两种输入定向贡献相等，抵去 $`1/2`$，三个内部深度权也约掉。旧带的驻定方程因此写成 $`\lambda(1-s)F_\sigma(s)=V_\sigma(s)`$。
@@ -82,12 +86,13 @@ D_1(t)\le C_\varepsilon |t|+C\varepsilon D_1(t).
 
 若某侧旧端点值非零，取 $`m=0`$。否则两个零延拓在整线上连续，其中原点的连续性由行核估计给出。检查两个旧端点一阶导数。若它们也均为零，零延拓在各整数之间的开区间内为 $`C^1`$，且在原点具有有界的单侧一阶导数。归纳地，若所有到 $`n-1`$ 阶的旧边界导数都消失，则剖面在这些单位区间上是 $`C^{n-1}`$，直到该阶的各导数都有有界单侧极限。对 $`n\ge2`$，由分布恒等式 $`D^n(F*G)=DF*D^{n-1}G`$，在开单位区间上得到
 
+**(4)**
+
 ```math
 (F*G)^{(n)}
 =F'_{\rm pw}*G^{(n-1)}_{\rm pw}
  +\sum_{k\in\mathbb Z}\sum_{j=0}^{n-2}
  F^{(n-1-j)}_{\rm pw}(\,\cdot-k)\otimes[G^{(j)}_{\rm pw}]_k .
-\tag{4}
 ```
 
 其中导数是各开区间上的普通导数，方括号表示右极限减左极限，外因子 $`F`$ 在整线上连续。把 $`D^{n-1}G`$ 展开为分段普通导数及跳跃原子的各阶导数，就得到式 (4)。只支撑在整数结点之和的分布在开区间上为零。第一卷积项连续，因为 $`F'_{\rm pw}`$ 在 $`L^1`$ 中平移连续，其他项也都有所需的单侧极限。内层权函数在每个开区间上仿射。先对内卷积、再对外卷积使用式 (4)，即可得到 $`H_\sigma`$ 在含 $`a`$ 的整个开整数区间内的 $`C^n`$ 表达式（在实际带上用式 (3)）。这也给出旧行在 $`a`$ 的下一阶单侧导数。因 $`\sqrt{1-s}`$ 及其倒数在 $`a`$ 附近光滑且非零，行与原始剖面到某阶为止同时消失是等价的。
@@ -96,10 +101,11 @@ D_1(t)\le C_\varepsilon |t|+C\varepsilon D_1(t).
 
 故最小阶数 $`m`$ 有限。此阶的外部投影场在 $`a`$ 的两侧为 $`C^m`$。结合旧带驻定等式，可在行 Hilbert 范数中写出
 
+**(5)**
+
 ```math
 H_\sigma(a+t)=\frac{t^m}{m!}v_\sigma+o(t^m),\qquad
 Z(\sigma(a-t),\cdot)=\frac{(-t)^m}{\lambda m!}v_\sigma+o(t^m).
-\tag{5}
 ```
 
 ## 指定一个新增方向
@@ -112,11 +118,12 @@ e_h(\sigma(a+t))=\sqrt{2m+1}\,h^{-m-1/2}t^m,\qquad 0\lt t\lt h ,
 
 其余位置取零。秩一剪切 $`I+\epsilon e_h\langle g,\cdot\rangle`$ 的新因子恰为 $`Z+\epsilon Y`$。这两项正交，$`\|Y\|^2=2\|u\|^2`$，而 $`\langle W,Y\rangle=2\langle\int e_h(\sigma s) H_\sigma(s)\,ds,u\rangle`$。积分值为 $`h^{m+1/2}v_\sigma/[m!\sqrt{2m+1}]+o(h^{m+1/2})`$。由条带压缩界，$`Y/\|Y\|`$ 的对角能量为 $`O(h)`$。取首个对角元为 $`\lambda`$ 的实二阶压缩的最大特征值，得到对 $`\epsilon`$ 优化的实际商增益
 
+**(6)**
+
 ```math
 \sup_\epsilon \mathcal Q(Z+\epsilon Y)-\lambda
 =\frac{2|\langle v_\sigma,u\rangle|^2}
 {\lambda(2m+1)(m!)^2\|u\|^2}\,h^{2m+1}+o(h^{2m+1}).
-\tag{6}
 ```
 
 式 (6) 的正首项只需一个固定的旧系数方向。逼近式 (1) 中的完整系数时可以改变旧方向。
@@ -127,16 +134,18 @@ e_h(\sigma(a+t))=\sqrt{2m+1}\,h^{-m-1/2}t^m,\qquad 0\lt t\lt h ,
 
 对 $`V`$ 的异号部分有
 
+**(7)**
+
 ```math
 \|V_{\rm mix}\|^2\le 2M y_+^2 y_-^2\le (M/2)y^4 .
-\tag{7}
 ```
 
 取两侧外带的正交归一基 $`(e_i),(d_j)`$，在乘积界中代入 $`x=D_+^*e_i`$、$`y'=D_-^*d_j`$ 并求和。由 Parseval 恒等式，两组边缘质量之和分别为 $`y_+^2,y_-^2`$，反对称性给出反向的相同贡献。此证明适用于所有有界 $`D`$。$`V`$ 的同号部分与 $`W`$ 的配对为零，故 $`|\langle W,V\rangle|\le\|\mathbf1_{S_h^2}W\|\sqrt{M/2}\,y^2=o(1)y^2`$，其中误差对 $`D`$ 一致。记 $`k_h^2=\sum_\sigma\int_0^h\|H_\sigma(a+t)\|^2dt`$。未归一化的新目标减去新迹的 $`\lambda`$ 倍，其上界为
 
+**(8)**
+
 ```math
 4 k_h y-(2\lambda-o(1))y^2-(\lambda-O(h))\|V\|^2 .
-\tag{8}
 ```
 
 条带压缩将 $`Y+V`$ 上的全部二次余项控制为 $`O(h)(2y^2+\|V\|^2)`$。因此即便外侧同号部分很大，其总系数在小 $`h`$ 时仍为非正。只有正的增益分子会增大商，此时新因子的平方范数至少是一。对式 (8) 的 $`y`$ 二次式取上界，商的增益至多为 $`(2/\lambda+o(1))k_h^2`$。

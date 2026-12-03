@@ -17,9 +17,11 @@ The full continuous multiplier at proportional bandwidth $`A`$ is $`\gamma(A)`$.
 
 There is a self-adjoint operator $`Q^W`$ with the following expansion and lower bound in the order of self-adjoint operators. The error is in operator norm.
 
+**(1)**
+
 ```math
 C_n^W=C_\infty^W+n^{-2}Q^W+O_W(n^{-3}),\qquad
-Q^W\succeq\frac{\pi^2}{12}C_\infty^W. \tag{1}
+Q^W\succeq\frac{\pi^2}{12}C_\infty^W.
 ```
 
 For a real exterior vector $`z`$, let $`Z`$ be its antisymmetric kernel under the isometry sending $`f\wedge g`$ to $`(f\otimes g-g\otimes f)/\sqrt2`$. On positive magnitudes set
@@ -46,9 +48,11 @@ At a fixed lag $`u-w`$, put $`T=1-|u-w|`$ and $`y=\min(u,w)`$. The kernel $`\min
 
 Subtracting the expansion at $`2n`$ from the one at $`n`$ gives
 
+**(2)**
+
 ```math
 C_n^W-C_{2n}^W\succeq
-       \frac{\pi^2}{16n^2}C_\infty^W-K_W n^{-3}I. \tag{2}
+       \frac{\pi^2}{16n^2}C_\infty^W-K_W n^{-3}I.
 ```
 
 ## Optimizing over Gram representations and rank
@@ -57,18 +61,22 @@ For $`V\subset W`$ with $`\dim V\ge2`$, let $`g_{n,r}(V)`$ maximize $`\mathrm{tr
 
 Use an optimizer at order $`2n`$ as the abstract dual at order $`n`$. Both metric traces are $`1+O_{W,M}(n^{-M})`$. Its continuous energy differs from its normalized fine energy by $`O_W(n^{-2})`$. Equation (2) then gives, uniformly over $`V`$ and all integers $`r\ge1`$, including the unrestricted maximum,
 
+**(3)**
+
 ```math
 g_{n,r}(V)\ge
-   \left(1+\frac{\pi^2}{16n^2}\right)g_{2n,r}(V)-K'_W n^{-3}. \tag{3}
+   \left(1+\frac{\pi^2}{16n^2}\right)g_{2n,r}(V)-K'_W n^{-3}.
 ```
 
 ## Strict sign reversal
 
 Assume $`\gamma(A)\gt 1`$. There are a fixed smooth ambient space $`W`$, an integer $`d`$, and a smooth one-parameter family of $`d`$-dimensional subspaces of $`W`$ such that, for every sufficiently large $`n`$, a member $`V_n`$ satisfies
 
+**(4)**
+
 ```math
 g_{2n}(V_n)=1-\frac{\pi^2}{32n^2},\qquad
-g_n(V_n)\ge 1+\frac{\pi^2}{32n^2}-O_W(n^{-3}). \tag{4}
+g_n(V_n)\ge 1+\frac{\pi^2}{32n^2}-O_W(n^{-3}).
 ```
 
 Indeed strictness and finite-dimensional approximation give smooth orthonormal profiles $`f_1,\ldots,f_d`$ supported strictly inside the band away from zero, whose continuous subspace multiplier exceeds one. One can approximate a strict finite witness and orthonormalize the approximating profiles, since exterior pushforward preserves feasibility and the natural Gram is bounded. Choose smooth orthonormal $`u_1,\ldots,u_d`$ supported strictly on the positive half-band, orthogonal to all $`f_i`$. Such functions exist after imposing finitely many orthogonality conditions. Take

@@ -16,17 +16,21 @@ Extend the coefficient sequence $`u_i`$ by zero at missing labels. Embed it isom
 
 The cell length and the two-by-two orthogonality identity give $`\|J_nu\|^2=\sum_i|u_i|^2`$. Write $`\widetilde B_n=(\Lambda^2J_n)B_n(\Lambda^2J_n)^*`$. These operators are relatively compact in trace norm. In the orthogonal decomposition of the wedge of $`H\oplus H`$ into its first pure sector, mixed sector and second pure sector, their possible limits, as the near-optimal sequence varies, are exactly
 
+**(1)**
+
 ```math
 tB_0\ \oplus\ 0\ \oplus\ (1-t)B_1,
-          \qquad 0\le t\le1,\quad B_0,B_1\in\mathcal O_a . \tag{1}
+          \qquad 0\le t\le1,\quad B_0,B_1\in\mathcal O_a .
 ```
 
 In particular both the mixed-sector mass and the coherence between the two pure sectors tend to zero in trace norm. The characterization includes sequences $`k_n/n\to a`$ approaching the left endpoint of a plateau from below.
 
 **Proof.** Use the real Schwartz interpolation windows $`E_{\nu,n}`$ in the continuous compactness theorem, with spatial cutoff $`\zeta=1`$ near $`I_a`$ and real kernels $`\phi_\nu`$ of integral one. For each fixed smooth compactly supported $`\psi`$, in the old coefficient space,
 
+**(2)**
+
 ```math
-\|J_{\nu,n}^*\psi-E_{\nu,n}^*\psi\|_2=O_\psi(1/n). \tag{2}
+\|J_{\nu,n}^*\psi-E_{\nu,n}^*\psi\|_2=O_\psi(1/n).
 ```
 
 Indeed the cell integral for the first adjoint is $`(-1)^{\nu i}n^{-1/2}\psi(i/n)+O_\psi(n^{-3/2})`$ per active label. The second adjoint, after the change of variables $`x=ns-i`$, has the same leading term since $`\zeta(i/n)=1`$. The absolute first moment of $`\phi_\nu`$ bounds the remainder by $`\|(\zeta\psi)'\|_\infty n^{-3/2}\int |x\phi_\nu(x)|\,dx`$. There are $`O(n)`$ labels. Both adjoints are contractions, so their difference tends strongly to zero on fixed tests in $`H`$. This carries over to exterior squares on each fixed wedge test by multilinearity and density.

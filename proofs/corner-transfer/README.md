@@ -33,8 +33,10 @@ T_c=1+cL+c^2J,\qquad E_c=\lambda+cR,\qquad R=\lambda L .
 
 In particular,
 
+**(1)**
+
 ```math
-E_c-T_c=(\lambda-1)(1+cL)-c^2J,\qquad 0\lt J\le m^2. \tag{1}
+E_c-T_c=(\lambda-1)(1+cL)-c^2J,\qquad 0\lt J\le m^2.
 ```
 
 For the trace calculation let $`D_{ij}=\int_0^\infty f_i(t)f_j(t)\,dt`$. The translated one-slot metric is $`I+cD`$ on each sign copy. In the antisymmetric tensor realization $`L`$ and $`J`$ are the pairings with $`D\otimes I+I\otimes D`$ and $`D\otimes D`$, where $`D`$ acts separately on each copy. The identity $`L_j^{(1)}=\sum_{i=0}^j L_i`$ and ordinary Laguerre orthogonality give $`D_{jj}=1`$, hence $`0\lt D\preceq mI`$ on each copy.

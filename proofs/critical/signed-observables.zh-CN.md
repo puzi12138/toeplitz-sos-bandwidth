@@ -6,24 +6,30 @@
 
 在 $`H_+,H_-`$ 上分别取有界实自伴观测 $`X,Y`$，定义未中心化的最大归一化关联
 
+**(1)**
+
 ```math
 \rho(B)=\sup_{X,Y}
  \frac{|\mathrm{tr}(B_m(X\otimes Y))|}
-      {2\sqrt{\mathrm{tr}(R_+X^2)\mathrm{tr}(R_-Y^2)}} . \tag{1}
+      {2\sqrt{\mathrm{tr}(R_+X^2)\mathrm{tr}(R_-Y^2)}} .
 ```
 
 只取分母为正的观测，空上确界在此定义为零。分母使用完整的单槽边缘质量，包含两侧同号纯块的贡献。Cauchy–Schwarz 不等式给出 $`\rho(B)\le1`$。
 
 **定理。** 设 $`D=C|_{H_+\otimes H_-}`$，$`U`$ 为下文的定和转移核，记 $`u=\|U\|`$，$`L=\|D\|`$。若可行对偶 $`B`$ 达到 $`\lambda=\gamma(a)\gt u`$，则
 
+**(2)**
+
 ```math
-\rho(B)\le\frac{3\lambda+L}{4\lambda+L-u}\lt 1 . \tag{2}
+\rho(B)\le\frac{3\lambda+L}{4\lambda+L-u}\lt 1 .
 ```
 
 特别地，在每个 $`\gamma(a)=1`$ 的带宽处，所有精确最优解都满足
 
+**(3)**
+
 ```math
-\rho(B)\le\frac7{7+(1-a)^2}\lt 1 . \tag{3}
+\rho(B)\le\frac7{7+(1-a)^2}\lt 1 .
 ```
 
 结论覆盖单点单位水平、正长度单位水平的两个端点及其内部，对偶秩不受限制。
@@ -32,9 +38,11 @@
 
 在共同的物理深度 $`p=1-|s|\in[1-a,1]`$ 坐标中，$`D(p,q;r,t)`$ 沿 $`p-q=r-t`$ 积分，核为 $`\min_{x\in\{p,q,r,t\}}(x,1-x)/\sqrt{pqrt}`$。在正负实正交基 $`e_i,f_\alpha`$ 中记其矩阵元为 $`D_{i\alpha,j\beta}`$。考虑两个重排
 
+**(4)**
+
 ```math
 U_{i\beta,j\alpha}=D_{i\alpha,j\beta},
- \qquad \mathcal D_{ij,\alpha\beta}=D_{i\alpha,j\beta}. \tag{4}
+ \qquad \mathcal D_{ij,\alpha\beta}=D_{i\alpha,j\beta}.
 ```
 
 第一项的积分约束为 $`p+t=r+q`$。第二项从 $`H_-\otimes H_-`$ 映到 $`H_+\otimes H_+`$，约束为 $`p-r=q-t`$。四深度的对称长度、归一化分母和积分雅可比都保持，所以第二项与 $`D`$ 酉等价。对四个基向量取原核的四线性配对，即得一般基中的公式。
@@ -45,31 +53,36 @@ U_{i\beta,j\alpha}=D_{i\alpha,j\beta},
 
 对 $`B`$ 取列因子，记各楔坐标的列向量为 $`z_{ij},z_{\alpha\beta},z_{i\alpha}`$。同号坐标反对称，混合坐标按正号在前定向。令 $`Z`$ 为整个列因子，$`Z_m`$ 为其混合扇区部分。四个带符号标签满足
 
+**(5)**
+
 ```math
 \langle z_{i\alpha},z_{j\beta}\rangle
  =\langle z_{i\beta},z_{j\alpha}\rangle+\langle z_{ij},z_{\alpha\beta}\rangle .
- \tag{5}
 ```
 
 先设 $`X,Y`$ 的谱有限，各特征子空间允许无限维。在各自的正交基中记本征值为 $`x_i,y_\alpha`$。设 $`b=\mathrm{tr}(B_m(X\otimes Y))=\sum_{i,\alpha} x_i y_\alpha\|z_{i\alpha}\|^2`$，并记
+
+**(6)**
 
 ```math
 \begin{aligned}
  m_+&=\sum_{i,\alpha}x_i^2\|z_{i\alpha}\|^2,&
  m_-&=\sum_{i,\alpha}y_\alpha^2\|z_{i\alpha}\|^2,& m_0&=m_++m_-,\\  p_+&=\sum_{i,j}x_i^2\|z_{ij}\|^2,&
  p_-&=\sum_{\alpha,\beta}y_\alpha^2\|z_{\alpha\beta}\|^2,& p&=p_++p_-,\\  r&=\sum_{i,\alpha}(x_i-y_\alpha)^2\|z_{i\alpha}\|^2=m_0-2b .
-\end{aligned} \tag{6}
+\end{aligned}
 ```
 
 两个纯块的和均计入两种次序。于是 $`m_++p_+=2\mathrm{tr}(R_+X^2)`$，$`m_-+p_-=2\mathrm{tr}(R_-Y^2)`$，并且 $`|b|\le\sqrt{m_+m_-}`$。
 
 将 (5) 乘以 $`D_{i\alpha,j\beta}x_i y_\alpha`$ 后求和，得到
 
+**(7)**
+
 ```math
 \langle D Z_m,(X\otimes Y)Z_m\rangle
  =\langle (X\otimes I)Z_m,U(I\otimes Y)Z_m\rangle
      +\langle A_X,\mathcal D A_Y\rangle
- \le u\sqrt{m_+m_-}+L\sqrt{p_+p_-}. \tag{7}
+ \le u\sqrt{m_+m_-}+L\sqrt{p_+p_-}.
 ```
 
 这里 $`(A_X)_{ij}=x_i z_{ij}`$、$`(A_Y)_{\alpha\beta}=y_\alpha z_{\alpha\beta}`$ 均按全部有序指标排列。换位后，第一项的 $`x_i`$ 落在 $`(i,\beta)`$，$`y_\alpha`$ 落在 $`(j,\alpha)`$。先把两符号系数压到有限个本征基向量上，(7) 只含有限和。这些压缩在列因子上按 Hilbert 范数收敛，结合 (4) 的有界性即得极限等式。
@@ -92,8 +105,10 @@ T_4=\sum_{i,\alpha}x_i^2y_\alpha^2\|z_{i\alpha}\|^2+
 
 再用 $`2b=m_0-r`$ 以及算术–几何平均不等式，得到
 
+**(8)**
+
 ```math
-(\lambda-u)m_0\le2\lambda r+(3\lambda+L)p+2\sqrt{d\lambda T_4}. \tag{8}
+(\lambda-u)m_0\le2\lambda r+(3\lambda+L)p+2\sqrt{d\lambda T_4}.
 ```
 
 固定 $`Z`$ 时，每一项对 $`X,Y`$ 的算子范数都连续。用观测自身的有限谱阶梯函数作算子范数逼近，即得到任意有界自伴观测的 (7)–(8)。
@@ -112,9 +127,11 @@ T_4=\sum_{i,\alpha}x_i^2y_\alpha^2\|z_{i\alpha}\|^2+
 
 在混合扇区，若两槽都在所取子空间内，该坐标对端点平方和 $`m_0`$ 的计数为二，对 $`b`$ 为一，对平方差 $`r`$ 为零。若仅一槽在内，对 $`m_0`$ 与 $`r`$ 的计数均为一，对 $`b`$ 为零。纯扇区中，内侧双槽各计二，内侧单槽各计一。两端指示函数乘积的平方，恰在双槽均在内时取一。因此 $`m_0=2\mu+t_m,\ r=t_m,\ p=2\eta+t_p,\ T_4=\mu+\eta`$。代入 (8) 得到包含非零亏损的估计
 
+**(8a)**
+
 ```math
 2(\lambda-u)\mu\le(\lambda+u)t_m+(3\lambda+L)(2\eta+t_p)
-                     +2\sqrt{d\lambda(\mu+\eta)}. \tag{8a}
+                     +2\sqrt{d\lambda(\mu+\eta)}.
 ```
 
 当 $`\gamma(a)=1`$ 时，每个精确最优对偶均有 $`\eta+t_m+t_p\ge(1-a)^2\mu/7`$。事实上 $`u\le1-(1-a)^2`$、$`L\le4`$，而 (8a) 右边前两项之和至多为 $`14(\eta+t_m+t_p)`$。在固定的 $`\lambda\gt u`$ 处，若 $`\mu_j\gt 0`$、$`(\eta_j+t_{m,j}+t_{p,j})/\mu_j\to0`$ 且 $`d_j=o(\mu_j)`$，则 (8a) 两侧除以 $`\mu_j`$ 即给出矛盾。这里允许 $`\mu_j\to0`$。
@@ -123,9 +140,11 @@ T_4=\sum_{i,\alpha}x_i^2y_\alpha^2\|z_{i\alpha}\|^2+
 
 固定 $`\lambda=\gamma(a)\gt u`$ 的带宽。假设一列迹一可行对偶的亏损 $`d_j\to0`$，上述归一化下有 $`b_j\to1`$。由 $`|b_j|\le\sqrt{m_+m_-}`$，必有 $`m_\pm\to1,\ p,r\to0`$。因此
 
+**(9)**
+
 ```math
 \liminf_j d_j T_{4,j}\ge(\lambda-u)^2/\lambda,\qquad
- T_{4,j}\le\max(\|X_j\|,\|Y_j\|)^2 . \tag{9}
+ T_{4,j}\le\max(\|X_j\|,\|Y_j\|)^2 .
 ```
 
 为核对后式，令 $`M=\max(\|X_j\|,\|Y_j\|)`$。$`T_4`$ 中每个坐标的端点权重满足 $`x^2y^2\le M^2(x^2+y^2)/2`$，相加得到 $`T_4\le M^2(m_0+p)/2=M^2`$。

@@ -19,8 +19,10 @@ The space $`E=\mathrm{span}\{G_i\}`$ is the span of the integrated rows $`\int v
 
 Put $`W=C_bZ`$, with the operator acting on each column. For a bounded rank-one real coefficient map $`D`$, push $`B`$ forward by $`\bigwedge^2(I+\epsilon D)`$. The pushforward is feasible because every relation pulls back to a relation. Its energy minus $`\lambda`$ times its trace attains zero at $`\epsilon=0`$. The two terms obtained on differentiating are equal by antisymmetry. Taking $`Dg=\langle v,g\rangle u`$ for arbitrary $`u,v`$ shows that $`W(s,\cdot)-\lambda Z(s,\cdot)`$ is orthogonal to $`E`$ for almost every $`s`$. Since $`Z(s,\cdot)\in E`$,
 
+**(1)**
+
 ```math
-\lambda Z(s,\cdot)=P_E W(s,\cdot). \tag{1}
+\lambda Z(s,\cdot)=P_E W(s,\cdot).
 ```
 
 On a fiber $`s+t=u+v`$ the normalized tensor kernel is
@@ -37,10 +39,12 @@ Here $`\sigma(s,t)`$ equals $`1`$ for $`s\gt 0\gt t`$, $`-1`$ for $`t\gt 0\gt s`
 
 For $`0\lt x\le a`$ write $`f_i^\pm(x)=e_i(\pm x)/\sqrt{1-x}`$, extended by zero to the rest of the real line. Pair (1) with $`G_i`$. Then for $`0\lt s\lt b`$ both sign sectors satisfy
 
+**(2)**
+
 ```math
 \lambda(1-s)\sum_j A_{ij} f_j^\pm(s)
  =\sum_{l,j,k}\langle c_{il},c_{jk}\rangle\,
-   \mathcal T(f_l^\mp,f_j^\pm,f_k^\mp)(s). \tag{2}
+   \mathcal T(f_l^\mp,f_j^\pm,f_k^\mp)(s).
 ```
 
 For the positive output use the pair $`(s,-w)`$ and the input $`(p,-v)`$, with $`w,p,v\gt 0`$ and $`v=p+w-s`$. The reversed input contributes equally, since both $`Z`$ and $`\sigma`$ change sign. This cancels the $`1/2`$ in $`K`$. Substituting the three input profiles cancels the three interior square-root factors. Multiplying (1) by $`\sqrt{1-s}`$ gives $`1-s`$ on the left of (2). Reversing all physical signs gives the other equation with the same coefficient inner products.
@@ -53,12 +57,14 @@ The integrand of $`\mathcal T(F,G,H)(s)`$ in $`(w,p)`$ is $`F(w)G(p)H(v)\ell`$, 
 
 Write $`\check H(t)=H(-t)`$ and use ordinary convolution on the real line. Integrating first at fixed $`s-w=p-v`$, $`s-p=w-v`$, or $`p+w=s+v`$, respectively, has unit Jacobian in each case. The resulting equation for the trilinear map is
 
+**(3)**
+
 ```math
 \begin{aligned}
 2\mathcal T(F,G,H)
  &=F*(G*\check H)-F*\bigl(|\cdot|\,(G*\check H)\bigr)\\ &\quad-G*\bigl(|\cdot|\,(F*\check H)\bigr)
        -\check H*\bigl(|\cdot-1|\,(F*G)\bigr).
-\end{aligned} \tag{3}
+\end{aligned}
 ```
 
 The right side is defined on the line. Equality with the physical integral is needed only for $`0\lt s\lt b`$, where contributing magnitudes lie in $`(0,1)`$. For $`a\lt b`$ all of the old profiles vanish on $`(a,b)`$, where (2) still holds. The factorial derivative estimates use this open interval to exclude every finite-rank optimizer at a positive common multiplier. [Finite-rank rigidity](rank.md)

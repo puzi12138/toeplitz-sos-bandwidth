@@ -8,18 +8,20 @@ Let $`B`$ be a positive trace-one feasible Plücker dual on the exterior square 
 
 Let $`P_c`$ project to the edges in class $`c`$, $`P=\sum_c P_c`$, and $`S_0=\sum_cP_cBP_c`$. There are positive feasible $`D_c`$, each supported on the edge span of its class, such that their sum $`D`$ converges in Hilbert–Schmidt norm and
 
+**(1)**
+
 ```math
 \|B-D\|_{\rm HS}\le
  \left(\sqrt{22}+2\sqrt{2\binom k4}\right)\sqrt\epsilon.
- \tag{1}
 ```
 
 When $`k\le4`$ they are sums of simple positive projectors. For $`k=4`$ one has the additional bounds
 
+**(2)**
+
 ```math
 \mathrm{tr}D\le1+2\sqrt\epsilon,\qquad
    \|B-D\|_{\rm HS}\le(\sqrt{22}+2)\sqrt\epsilon .
- \tag{2}
 ```
 
 For $`k=2,3`$, take $`D=S_0`$. In (1) for general $`k`$ only the individual blocks are asserted to be finite-trace feasible duals.
@@ -28,9 +30,10 @@ First, $`\|B-S_0\|_{\rm HS}^2\le22\epsilon`$ for any comparison graph. To see th
 
 For each four-vertex set $`Q`$, write $`r_Q`$ for the signed Plücker sum of the three matchings in $`S_0`$, using increasing vertex order. If at least one matching contributes inside a class, any other matching consisting of two included edges must lie in the same class, since the two matchings form a four-cycle. Thus any nonzero $`r_Q`$ belongs to a unique class. The missing terms of the original equation then have at least one edge outside $`G`$. Each disjoint unordered pair is associated with just one $`Q`$, and ordered matrix entries include its transpose. The preceding $`2\epsilon`$ bound and Cauchy–Schwarz on at most two missing terms give
 
+**(3)**
+
 ```math
 \sum_Q |r_Q|^2\le2\epsilon .
- \tag{3}
 ```
 
 For every $`r_Q\ne0`$ choose two disjoint edge-basis vectors $`u,v`$ belonging to a matching within its class. Add $`|r_Q|(u\pm v)(u\pm v)^{\ast}`$, choosing the sign to cancel $`r_Q`$ in the oriented equation. Its only off-diagonal wedge pairing is on $`Q`$. This changes no other Plücker equation and preserves positivity. Within a class at most $`\binom k4`$ corrections occur, each of Hilbert–Schmidt norm $`2|r_Q|`$. The class spaces are orthogonal. Apply Cauchy–Schwarz inside each class and sum the squares over classes to get a Hilbert–Schmidt correction of norm at most $`2\sqrt{2\binom k4\epsilon}`$. This proves (1) and the asserted feasibility of every corrected block.
@@ -41,13 +44,14 @@ For $`k=4`$, a nonsingleton class on $`Q`$ contains a four-cycle. When all three
 
 Fix $`0\lt A\lt A_0\lt A'\lt 1`$. Let $`p_k(A')`$ be the supremum of the continuous Toeplitz natural half-commutator energy on all positive trace-one feasible duals carried by at most $`k`$ coefficient directions at radius $`A'`$. Then $`p_k(A')\le g_{\binom k2}(A')`$, where $`g_r`$ is the true multiplier on duals of rank at most $`r`$. For $`2\le k\le4`$ one has $`p_k(A')=s(A')\lt 1`$, the supremum on the simple wedges. Put $`c=\max(p_k(A'),u_{\ast})`$, with the established high-frequency multiplier bound $`u_{\ast}\lt 23/25`$. There is a finite constant $`K_{A,k}`$ for fixed intermediate radii such that for all feasible trace-one duals and all the comparison graphs above,
 
+**(4)**
+
 ```math
 \begin{aligned}
  E_a(B)&\le c+K_{A,k}\epsilon^{1/4}, &&a\le A,
 \\  E_{n,b}(B)&\le c+K_{A,k}\bigl(\epsilon^{1/4}+n^{-1}\bigr),
                                                &&b/n\le A .
 \end{aligned}
-\tag{4}
 ```
 
 To verify the role of (1), let $`L`$ be the exterior square of the real low-frequency coefficient window into $`I_{A'}`$, with frequency cutoff $`2N`$. Its range has dimension at most $`d_N=\binom{4N+1}{2}`$. Each $`LD_cL^{\ast}`$ is positive feasible and supported on at most $`k`$ coefficient directions. For this fixed $`L`$ the partial sums of $`LD_cL^{\ast}`$ converge in trace norm, since their Hilbert–Schmidt convergence takes place in a finite-dimensional output. The sum therefore has energy at most $`p_k(A')\mathrm{tr}(LDL^{\ast})`$, also when the unwindowed $`D`$ has infinite trace. In particular

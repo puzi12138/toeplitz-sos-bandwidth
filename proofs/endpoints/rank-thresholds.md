@@ -12,16 +12,20 @@ The original polynomial in diagonal coefficient vectors $`x,y`$ is $`2\|x\wedge 
 
 A trace-one Plücker dual on $`\bigwedge^2 V`$ is a positive trace-class operator $`B`$ that pairs to zero with every bounded symmetric form vanishing on all simple wedges $`x\wedge y`$. Write $`\mathcal B_r(V)`$ for such duals of operator rank at most the positive integer $`r`$. Define
 
+**(1)**
+
 ```math
-\begin{aligned} g_{n,r}(b)&=\sup_{B\in\mathcal B_r(V_{n,b})}\mathrm{tr}(C_{n,b}B), \\ g_r(a)&=\sup_{B\in\mathcal B_r(V_a)}\mathrm{tr}(C_aB), \\ d_{n,r}&=\max\{0\le b\lt n:g_{n,r}(b)\le1\}, \\ a_r&=\inf\bigl(\{0\lt a\lt 1:g_r(a)\gt 1\}\cup\{1\}\bigr). \end{aligned} \tag{1}
+\begin{aligned} g_{n,r}(b)&=\sup_{B\in\mathcal B_r(V_{n,b})}\mathrm{tr}(C_{n,b}B), \\ g_r(a)&=\sup_{B\in\mathcal B_r(V_a)}\mathrm{tr}(C_aB), \\ d_{n,r}&=\max\{0\le b\lt n:g_{n,r}(b)\le1\}, \\ a_r&=\inf\bigl(\{0\lt a\lt 1:g_r(a)\gt 1\}\cup\{1\}\bigr). \end{aligned}
 ```
 
 The value on a zero wedge space is zero. Write $`\gamma`$ for the unrestricted continuum multiplier and $`[a_-,a_+]=\{a:\gamma(a)=1\}`$, where $`0\lt a_-\le a_+\lt 1`$. The largest grid bandwidth passing **all** ranks is $`b_{\rm SOS}(n)`$, precisely the threshold for the original polynomial to be a sum of squares. The unrestricted selection theorem gives $`b_{\rm SOS}(n)/n\to a_-`$. [Continuum normalization and duality](https://github.com/puzi12138/math-research/blob/fe8c9095741569eaac181cf0b435b663b1ca1d0f/proofs/toeplitz-sos-bandwidth-limit.md) · [Unrestricted selection theorem](../toeplitz-sos-threshold-selection.md)
 
 **Theorem.** For every fixed $`r`$, one has $`d_{n,r}/n\to a_r`$ and $`a_r\downarrow a_+`$ as $`r\to\infty`$. In particular
 
+**(2)**
+
 ```math
-\lim_{r\to\infty}\lim_{n\to\infty}\frac{d_{n,r}}{n}=a_+,\qquad \lim_{n\to\infty}\lim_{r\to\infty}\frac{d_{n,r}}{n}=a_-. \tag{2}
+\lim_{r\to\infty}\lim_{n\to\infty}\frac{d_{n,r}}{n}=a_+,\qquad \lim_{n\to\infty}\lim_{r\to\infty}\frac{d_{n,r}}{n}=a_-.
 ```
 
 The limits agree exactly when the unit level of $`\gamma`$ is a single point. A proper threshold $`a_r\lt 1`$ is the unique radius with $`g_r=1`$. If $`a_r=1`$, all proper radii have $`g_r\lt 1`$. Both cases occur among the rank bounds. The strict gap for rank one and two gives $`a_1=a_2=1`$, and a strict finite-dimensional continuum witness above $`a_+`$ gives $`a_r\lt 1`$ for all sufficiently large fixed $`r`$. [Low-rank gap and coefficient support](https://github.com/puzi12138/math-research/blob/fe8c9095741569eaac181cf0b435b663b1ca1d0f/proofs/toeplitz-unit-level-duals.md)
@@ -30,8 +34,10 @@ The limits agree exactly when the unit level of $`\gamma`$ is a single point. A 
 
 For every bounded real coefficient map $`E`$, pushing $`B`$ forward by $`R=\bigwedge^2E`$ preserves positivity and the homogeneous Plücker constraints. Indeed, every relation pulls back to a relation since $`R(x\wedge y)=Ex\wedge Ey`$. The image $`RBR^*`$ has rank at most $`r`$, even for a real-linear map into a realified complex space. A nonzero image can be normalized by its trace. Coefficient inclusion gives monotonicity in the bandwidth. Unitary dilation to $`[-1,1]`$ fixes the test class, and the operator-norm bound for the dilated natural Gram gives, with $`g_r(0)=0`$,
 
+**(3)**
+
 ```math
-|g_r(x)-g_r(y)|\le 12(1-A)^{-3}|x-y|,\qquad 0\le x,y\le A\lt 1. \tag{3}
+|g_r(x)-g_r(y)|\le 12(1-A)^{-3}|x-y|,\qquad 0\le x,y\le A\lt 1.
 ```
 
 Put
@@ -42,16 +48,20 @@ u_*=\max\{4(1-\sqrt{3/5}),\,\log(5/2),\,3/4\}\lt 23/25\lt 1.
 
 If $`a_j\to a\lt 1`$ and $`B_j\in\mathcal B_r(V_{a_j})`$ have objectives tending to $`\lambda=g_r(a)\gt u_*`$, their zero extensions are relatively compact in trace norm. To prove it, fix $`a\lt a'\lt 1`$ and a cutoff equal to one on a neighborhood of $`[-a,a]`$, supported in $`(-a',a')`$. The low Fourier window has finite-rank exterior map $`R_{0,N}`$ and trace $`t_{j,N}=\mathrm{tr}(R_{0,N}B_jR_{0,N}^*)`$. Its energy is at most $`g_r(a')t_{j,N}`$. The complex high window costs at most $`u_*`$ per unit of trace after the realification factor $`1/2`$. Their traces sum to at most one. The fixed-cutoff operator error $`e_N`$ tends to zero. Take a finite-rank orthogonal projection $`P_N\succeq R_{0,N}^*R_{0,N}`$. Then
 
+**(4)**
+
 ```math
-\limsup_{j\to\infty}\mathrm{tr}((I-P_N)B_j) \le\frac{g_r(a')-\lambda+e_N}{g_r(a')-u_*}. \tag{4}
+\limsup_{j\to\infty}\mathrm{tr}((I-P_N)B_j) \le\frac{g_r(a')-\lambda+e_N}{g_r(a')-u_*}.
 ```
 
 The denominator is at least $`\lambda-u_*\gt 0`$. Choose $`a'`$ close to $`a`$ using (3), then take $`N`$ large. For positive trace-one $`B`$ one has $`\|B-P_NBP_N\|_1\le2\sqrt{\mathrm{tr}((I-P_N)B)}`$. The finite-dimensional compressions are relatively compact, which gives trace-norm precompactness of the sequence. A limit is positive, has trace one and rank at most $`r`$, and satisfies all the Plücker constraints. It is supported in $`V_a`$ by first cutting outside every $`V_{a+\eta}`$. Its energy is obtained by pairing with the same bounded Gram on a larger band. In particular $`g_r(a)`$ is attained. [Real and complex Fourier windows](https://github.com/puzi12138/math-research/blob/fe8c9095741569eaac181cf0b435b663b1ca1d0f/proofs/toeplitz-dual-compactness.md)
 
 A rank-constrained optimizer $`B`$ is stationary under the old-band coefficient maps $`I+tD`$ for rank-one $`D`$ within either sign, since both signs of $`t`$ are allowed and normalization preserves the cap. Its one-coordinate support has dimension at most $`2r`$. Thus its signed marginals have finite rank and satisfy the opposite-sign product bound in the stationary contact theorem. For $`\lambda=g_r(a)\gt u_*`$ that theorem gives a finite integer $`m\ge0`$ and $`A_B\gt 0`$ with
 
+**(5)**
+
 ```math
-g_r(a+h)\ \ge\ \lambda+A_Bh^{2m+1}+o(h^{2m+1}) \qquad(h\downarrow0). \tag{5}
+g_r(a+h)\ \ge\ \lambda+A_Bh^{2m+1}+o(h^{2m+1}) \qquad(h\downarrow0).
 ```
 
 Indeed, the improving exterior maps are coefficient graphs whose projection back to the old band is the identity, so the resulting tests obey the cap. The best sign-preserving graph gains $`A_Bh^{2m+1}+o(h^{2m+1})`$, and cropping this same optimizer loses that leading amount. Inclusion now gives $`g_r(b)\gt g_r(a)`$ for every $`a\lt b\lt 1`$. Taking $`\lambda=1`$ and using continuity proves the strict sign assertions for $`a_r`$. [Stationary contact theorem](../plateau/contact.md) · [Independent finite-rank rigidity proof](../plateau/rank.md)
@@ -60,14 +70,18 @@ Indeed, the improving exterior maps are coefficient graphs whose projection back
 
 Extend $`g_r`$ by $`g_r(1)=\sup_{a\lt 1}g_r(a)`$. For every fixed rank bound $`r`$,
 
+**(6)**
+
 ```math
-\lim_{n\to\infty}\max_{0\le b\lt n}|g_{n,r}(b)-g_r(b/n)|=0 . \tag{6}
+\lim_{n\to\infty}\max_{0\le b\lt n}|g_{n,r}(b)-g_r(b/n)|=0 .
 ```
 
 For the interior upper bound take $`b_n/n\to a\lt 1`$ and $`a\lt a'\lt 1`$. The two real Fourier interpolation maps into $`V_{a'}`$ have exterior squares satisfying
 
+**(7)**
+
 ```math
-\sum_{\nu=0}^1 R_{\nu,n}^*R_{\nu,n}\preceq I,\qquad \left\|C_{n,b_n}-\sum_{\nu=0}^1R_{\nu,n}^*C_{a'}R_{\nu,n}\right\|=o(1). \tag{7}
+\sum_{\nu=0}^1 R_{\nu,n}^*R_{\nu,n}\preceq I,\qquad \left\|C_{n,b_n}-\sum_{\nu=0}^1R_{\nu,n}^*C_{a'}R_{\nu,n}\right\|=o(1).
 ```
 
 Apply this estimate to a grid test. Each of its two images has energy at most $`g_r(a')`$ times its own trace. Adding the two scalar inequalities proves $`\limsup_n g_{n,r}(b_n)\le g_r(a')`$. Equation (3) permits $`a'\downarrow a`$.
@@ -76,8 +90,10 @@ For the lower bound take a fixed rank-capped continuum test on a finite coeffici
 
 At $`b_n/n\to1`$ apply the full-width log-depth windows separately to a given test. Their integrated exterior trace is at most the input trace. A window of highest occupied integer depth exceeding $`n/2`$ belongs to the proper band $`\lfloor a_L n\rfloor`$ below. The other windows are disjoint Hankel corners. The finite Laguerre coefficient embedding preserves the physical Gram and coefficient inner product there. Clipping the finite list of embedded profiles and dilating to half depth gives energies tending to the original one on proper continuum bands. These coefficient operations preserve the rank cap. The corner quotient is therefore at most $`g_r(1)`$. The published integer localization error now gives, for $`L\gt 0`$,
 
+**(8)**
+
 ```math
-g_{n,r}(n-1)\le \max\{g_r(1),\,g_{n,r}(\lfloor a_Ln\rfloor)\}+164/L^2, \qquad a_L=1-e^{-L}/2 . \tag{8}
+g_{n,r}(n-1)\le \max\{g_r(1),\,g_{n,r}(\lfloor a_Ln\rfloor)\}+164/L^2, \qquad a_L=1-e^{-L}/2 .
 ```
 
 Take $`n\to\infty`$ using the interior result and then $`L\to\infty`$. Monotonicity supplies the lower bound from every fixed proper band. Thus $`g_{n,r}(b_n)\to g_r(a)`$ for every convergent sequence of radii in $`[0,1]`$, proving (6) by compactness. [Full-width localization and exact Laguerre embedding](../full-width/README.md)
@@ -88,8 +104,10 @@ For fixed $`r`$ every radius below $`a_r`$ passes the finite rank tests eventual
 
 On input an integer $`r\ge1`$ and a rational $`\epsilon\gt 0`$, a single algorithm returns rationals $`0\le p\lt q\le1`$ with $`q-p\lt \epsilon`$ and $`p\le a_r\le q`$. Here is an explicit procedure. For rational $`0\lt a\lt a'\le A\lt 1`$, let $`U_N\subset V_{a'}`$ be the cutoff trigonometric space of the real low window, and put $`\beta=23/25`$. Its high window has cost at most $`\beta`$. From (3) and the effective window estimate,
 
+**(9)**
+
 ```math
-\max(m_r,\beta)-12(1-A)^{-3}(a'-a) \ \le\ \max(g_r(a),\beta)\ \le\ \max(m_r,\beta)+e, \qquad m_r=g_r(U_N). \tag{9}
+\max(m_r,\beta)-12(1-A)^{-3}(a'-a) \ \le\ \max(g_r(a),\beta)\ \le\ \max(m_r,\beta)+e, \qquad m_r=g_r(U_N).
 ```
 
 After choosing $`a'`$ close to $`a`$, the kernel approximation and then the window size can be chosen effectively to make $`e`$ arbitrarily small. Explicitly a uniform kernel error $`\eta`$ from a trigonometric polynomial of degree $`d`$ and sup bound $`M`$ on a circle of length $`L=5`$ gives $`e=2L\eta+120LM(4d+1)^2d/N`$ for $`N\gt 2d`$. The estimate applies to individual images, so no rank constraint is lost. [Effective window parameters and error bounds](../threshold-location/threshold-bracketing.md)
@@ -108,8 +126,10 @@ At any $`a\lt 1`$ with $`\gamma(a)\gt u_*`$, the equality $`g_r(a)=\gamma(a)`$ h
 
 For $`a_+\lt x\lt 1`$ let $`R(x)`$ be the least rank of a strictly superunit continuum test, and let $`\mathcal O_+`$ be the set of unrestricted trace-one optimizers at $`a_+`$. Then
 
+**(10)**
+
 ```math
-R(x)=\min\{r:a_r\lt x\},\qquad \lim_{x\downarrow a_+}R(x)=\min_{B\in\mathcal O_+}\mathrm{rank}B . \tag{10}
+R(x)=\min\{r:a_r\lt x\},\qquad \lim_{x\downarrow a_+}R(x)=\min_{B\in\mathcal O_+}\mathrm{rank}B .
 ```
 
 where the minimum on the right is $`+\infty`$ if all optimizing duals have infinite rank. Indeed, $`R(x)`$ increases weakly as $`x`$ decreases. If a finite cap first saturates at rank $`r_*`$, all smaller thresholds exceed $`a_+`$ and $`R(x)=r_*`$ for $`x`$ sufficiently close to $`a_+`$. If no cap saturates, every fixed cap is eventually insufficient as $`x\downarrow a_+`$. The finite-order consequence inside a positive-length plateau is different. For $`b_n/n\to x`$ with $`a_-\lt x\lt a_+`$, strict grid witnesses exist for all sufficiently large $`n`$ since $`b_{\rm SOS}(n)/n\to a_-`$. Their least possible rank tends to infinity, since (6) gives a strict subunit bound at each fixed rank. At a superunit $`x`$ which is not a threshold $`a_r`$, the least grid rank equals $`R(x)`$ for all sufficiently large orders by the same strict comparisons.
@@ -118,8 +138,10 @@ where the minimum on the right is $`+\infty`$ if all optimizing duals have infin
 
 For **every** sequence of integers $`r(n)\to\infty`$,
 
+**(11)**
+
 ```math
-a_-\le\liminf_{n\to\infty}\frac{d_{n,r(n)}}n \le\limsup_{n\to\infty}\frac{d_{n,r(n)}}n\le a_+. \tag{11}
+a_-\le\liminf_{n\to\infty}\frac{d_{n,r(n)}}n \le\limsup_{n\to\infty}\frac{d_{n,r(n)}}n\le a_+.
 ```
 
 The lower bound uses $`d_{n,r(n)}\ge b_{\rm SOS}(n)`$. For each fixed $`j`$, eventually $`r(n)\ge j`$ and hence $`d_{n,r(n)}\le d_{n,j}`$. Taking $`n\to\infty`$ and then $`j\to\infty`$ gives the upper bound.
@@ -128,8 +150,10 @@ For **each prescribed** function $`v(n)\to\infty`$, there **exists** a nondecrea
 
 The multiplier values themselves satisfy, for every $`r(n)\to\infty`$,
 
+**(12)**
+
 ```math
-\lim_{n\to\infty}\max_{0\le b\lt n}|g_{n,r(n)}(b)-\gamma(b/n)|=0 . \tag{12}
+\lim_{n\to\infty}\max_{0\le b\lt n}|g_{n,r(n)}(b)-\gamma(b/n)|=0 .
 ```
 
 At each proper band finite coefficient compression gives $`g_j\uparrow\gamma`$. At full width the two suprema over proper bands and finite ranks commute, giving the same identity. All functions are continuous on $`[0,1]`$, so Dini's theorem gives uniform convergence of $`g_j`$ to $`\gamma`$. For every fixed $`j`$, the grid objective is eventually between $`g_{n,j}(b)`$ and the unrestricted $`\gamma_{n,b}`$ at every bandwidth. Apply (6) and unrestricted full-width uniform convergence, then let $`j\to\infty`$ to obtain (12). Thus the function values converge along every path whose cap tends to infinity, even when the two orders of limits select different unit thresholds. [Unrestricted uniform convergence](../full-width/README.md)

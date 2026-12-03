@@ -28,8 +28,10 @@ J_t e_i=\sqrt{1-t^2}\sum_{\alpha\ge0}t^\alpha e_{i,\alpha}, \qquad L_t=\bigwedge
 
 **Representation theorem.** A trace-one feasible $`B`$ is supported on $`S`$ if and only if there are a probability measure $`\eta`$ on $`(-1,1)`$ and a trace-norm measurable family $`K(t)`$ of trace-one feasible operators on $`W_0`$ such that
 
+**(1)**
+
 ```math
-B=\int_{(-1,1)} L_tK(t)L_t^*\,d\eta(t). \tag{1}
+B=\int_{(-1,1)} L_tK(t)L_t^*\,d\eta(t).
 ```
 
 The integral converges in trace norm. The measure $`\eta`$ is unique, and $`K(t)`$ is unique up to $`\eta`$-null sets. In the finite-template case every integrand is a feasible state of rank at most $`\binom d2`$.
@@ -46,8 +48,10 @@ F(e_{i,\alpha}\wedge e_{j,\beta})=w_{ij,\alpha+\beta}, \qquad w_{ji,s}=-w_{ij,s}
 
 Indeed the difference of any two coefficient wedges giving the same specified coordinate is perpendicular to $`S`$ and is killed by $`F`$. Thus
 
+**(2)**
+
 ```math
-\sum_{i\lt j}\sum_{s\ge0}(s+1)\|w_{ij,s}\|^2=\mathrm{tr}B . \tag{2}
+\sum_{i\lt j}\sum_{s\ge0}(s+1)\|w_{ij,s}\|^2=\mathrm{tr}B .
 ```
 
 Fix four base labels $`i,j,k,l`$ and an integer $`N\ge1`$. For $`0\le h\le N`$ set
@@ -58,8 +62,10 @@ Fix four base labels $`i,j,k,l`$ and an integer $`N\ge1`$. For $`0\le h\le N`$ s
 
 The four-index relation for the full labels $`(i,\alpha),(j,\beta),(k,\chi),(l,\delta)`$ gives
 
+**(3)**
+
 ```math
-f(\alpha+\beta)-g(\alpha+\chi)+p(\alpha+\delta)=0,\qquad \alpha+\beta+\chi+\delta=N . \tag{3}
+f(\alpha+\beta)-g(\alpha+\chi)+p(\alpha+\delta)=0,\qquad \alpha+\beta+\chi+\delta=N .
 ```
 
 These relations also hold for repeated base labels. Start with any four nonnegative indices of sum $`N-1`$. Write $`E_\alpha,E_\beta,E_\chi,E_\delta`$ for the left sides of (3) obtained by adding one to the indicated index. All four expressions vanish. Pairwise cancellation of the $`g`$ and $`p`$ terms gives
@@ -70,8 +76,10 @@ These relations also hold for repeated base labels. Start with any four nonnegat
 
 Taking $`(\alpha,\beta,\chi,\delta)=(0,h,N-1-h,0)`$ covers every $`h=0,\ldots,N-1`$, so $`f`$ is constant along the entire antidiagonal. At $`N=0`$ there is just one entry. It follows that for every pair of base wedges $`I,J`$ and all $`m,n\ge0`$,
 
+**(4)**
+
 ```math
-\langle w_{I,m},w_{J,n}\rangle=A_{IJ,m+n}. \tag{4}
+\langle w_{I,m},w_{J,n}\rangle=A_{IJ,m+n}.
 ```
 
 Thus the Plücker equations make each entire matrix entry depend only on the total degree. Separate Hankel dependence of the input columns alone would only give dependence on the ordered pair $`(m,n)`$.
@@ -98,8 +106,10 @@ Here is the density construction, also for an infinite template. Take the scalar
 
 By (2), Tonelli's theorem and the geometric series,
 
+**(5)**
+
 ```math
-\mathrm{tr}B =\int_{[-1,1]}\sum_{s\ge0}(s+1)t^{2s}\,d\mu(t) =\int_{[-1,1]}(1-t^2)^{-2}\,d\mu(t), \tag{5}
+\mathrm{tr}B =\int_{[-1,1]}\sum_{s\ge0}(s+1)t^{2s}\,d\mu(t) =\int_{[-1,1]}(1-t^2)^{-2}\,d\mu(t),
 ```
 
 where the integrand is $`+\infty`$ at the endpoints. The finite trace excludes either endpoint atom. Set $`d\eta(t)=(1-t^2)^{-2}d\mu(t)`$ on $`(-1,1)`$. Its mass is one. The $`(i,\alpha;j,\beta)`$ vs. $`(k,\chi;l,\delta)`$ entry of the proposed integral (1) is

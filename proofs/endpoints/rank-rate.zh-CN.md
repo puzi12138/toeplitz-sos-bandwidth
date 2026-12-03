@@ -12,14 +12,18 @@
 
 **定理。** 设 $`a_-\lt a_+`$，在 $`a_-`$ 固定一个迹为一的最优对偶 $`B`$。存在 $`K\lt \infty`$，使得对每个固定的 $`1/3\lt \epsilon\lt 1`$ 及一切充分大的 $`n`$，在带宽 $`b=\lfloor a_-n+n^\epsilon\rfloor`$ 存在可行对偶 $`D_n`$ 满足
 
+**(1)**
+
 ```math
-\mathrm{tr}D_n=1,\qquad \mathrm{rank}D_n\le K n^{4/3},\qquad \mathrm{tr}(C_{n,b}D_n)\ge 1+\frac{c_B}{2n^2} \ge 1+\frac{\pi^2}{24n^2}. \tag{1}
+\mathrm{tr}D_n=1,\qquad \mathrm{rank}D_n\le K n^{4/3},\qquad \mathrm{tr}(C_{n,b}D_n)\ge 1+\frac{c_B}{2n^2} \ge 1+\frac{\pi^2}{24n^2}.
 ```
 
 其中 $`c_B`$ 为 $`B`$ 的带符号格点误差系数，常数 $`K`$ 在选择 $`\epsilon`$ 之前即可固定。对每个满足 $`b_n/n\to x`$、$`a_-\lt x\lt a_+`$ 的序列，都有 $`m_n(b_n)\to\infty`$，且在充分大的 $`n`$ 上有 $`m_n(b_n)\le K n^{4/3}`$。对连续带宽的每个 $`x\in[a_-,a_+)`$，存在 $`C_x\lt \infty`$ 使得
 
+**(2)**
+
 ```math
-0\lt 1-g_r(x)\le C_x r^{-3/2} \qquad (r\ge r_x). \tag{2}
+0\lt 1-g_r(x)\le C_x r^{-3/2} \qquad (r\ge r_x).
 ```
 
 还可以把试验移入旧带。若 $`1/2\lt a\lt a'\lt 1`$ 且 $`\gamma(a)=\gamma(a')=1`$，则存在 $`\rho,\kappa,K'\gt 0`$，使得对一切充分大的 $`n`$，带宽 $`\lfloor an-\rho\sqrt n\rfloor`$ 已有一个迹一可行对偶，秩至多为 $`K'n^{4/3}`$、能量至少为 $`1+\kappa n^{-2}`$。特别地，若单位水平集有正长度，可取 $`a=a_-`$（已证下界给出 $`a_-\gt 1/2`$）。此时在 $`b=\lfloor a_-n\rfloor`$，原多项式对所有充分大的阶数均非平方和。单位水平集为单点时，该整数带宽处的符号仍未确定。
@@ -28,22 +32,28 @@
 
 先固定 $`0\lt a\lt a'\lt 1`$，满足 $`\gamma(a)=\gamma(a')=1`$，并在 $`I_a=[-a,a]`$ 上取一个迹为一的最优对偶 $`B`$。将它以零延拓到整数周长 $`\ell\gt 4`$ 的系数圆周 $`\mathbb T_\ell`$。用等距嵌入 $`f\wedge g\mapsto(f\otimes g-g\otimes f)/\sqrt2`$ 把 $`Z=B^{1/2}`$ 写成 Hilbert 空间值反对称张量，其全体列的 $`L^2`$ 范数为一。取光滑的 $`0\le\zeta\le1`$，其支撑包含于 $`(-a',a')`$ 且在 $`I_a`$ 附近等于一。设 $`\omega(s)=1-|s|`$，$`\sigma(s,t)=\mathbf1_{s\gt 0\gt t}-\mathbf1_{t\gt 0\gt s}`$。截断后的 Gram 算子对 $`H(s,t,u)Z(u,s+t-u)`$ 关于 $`u`$ 积分，其中
 
+**(3)**
+
 ```math
-\begin{aligned} H(s,t,u)&=K_\zeta(s,t,u,s+t-u), \\ K_\zeta(s,t,u,v)&= \frac{\zeta(s)\zeta(t)\zeta(u)\zeta(v)\,\sigma(s,t)\sigma(u,v)} {2\sqrt{\omega(s)\omega(t)\omega(u)\omega(v)}} \min_{y\in\{s,t,u,v\}}\min\{|y|,1-|y|\}. \end{aligned} \tag{3}
+\begin{aligned} H(s,t,u)&=K_\zeta(s,t,u,s+t-u), \\ K_\zeta(s,t,u,v)&= \frac{\zeta(s)\zeta(t)\zeta(u)\zeta(v)\,\sigma(s,t)\sigma(u,v)} {2\sqrt{\omega(s)\omega(t)\omega(u)\omega(v)}} \min_{y\in\{s,t,u,v\}}\min\{|y|,1-|y|\}. \end{aligned}
 ```
 
 在截断支撑外把此式置零，再作周期延拓，得到的算子记为 $`C_\zeta`$。令 $`\Pi_N`$ 为张量频率 $`\max(|i|,|j|)\le N`$ 的投影，置 $`h_N=\|(I-\Pi_N)Z\|_2^2`$。取非负、偶、光滑的频率窗 $`l,h`$，满足 $`l^4+h^4=1`$，$`l`$ 在 $`[-1,1]`$ 上为一、在 $`(-2,2)`$ 之外为零。记 $`L_N`$ 为符号为 $`l(k/N)`$ 的系数傅里叶乘子。用 $`\bigwedge^2(\zeta L_N)`$ 推前 $`B`$，所得对偶的能量与迹分别记为 $`p_N,\tau_N`$。系数映射的外平方将每个 Plücker 关系拉回为另一个此类关系，因此推前保持可行。
 
 带宽选择定理的实、复窗比较将 $`C_\zeta`$ 写成低频窗 Gram、复高频窗 Gram 的一半以及自伴误差 $`\mathcal E_N`$ 之和。高频映射是 $`\sqrt2\,\zeta P_+h(D/N)`$ 的实外平方，其中 $`P_+`$ 只保留严格正频率。其能量的一半至多为高频迹的 $`\mu=\gamma_{\mathbb C}(a')/2\lt 1`$ 倍，低、高两窗的外平方迹之和至多为一。该比较给出
 
+**(4)**
+
 ```math
-\|\mathcal E_N\|\le C/N,\qquad \Pi_N\mathcal E_N\Pi_N=0,\qquad \mathcal E_N\Pi_N=(I-L_N^{\otimes2})C_\zeta\Pi_N. \tag{4}
+\|\mathcal E_N\|\le C/N,\qquad \Pi_N\mathcal E_N\Pi_N=0,\qquad \mathcal E_N\Pi_N=(I-L_N^{\otimes2})C_\zeta\Pi_N.
 ```
 
 式中恒等式成立，是因为高频窗在 $`\Pi_N`$ 的像上消失，而低频输入权重等于一。置 $`e_N=\langle Z,\mathcal E_N Z\rangle`$、$`t_N=\|L_N^{\otimes2}Z\|_2^2`$。不加空间截断时的高频迹至多为 $`1-t_N`$，原能量为一，且 $`p_N\le\tau_N\le t_N`$。由此有
 
+**(5)**
+
 ```math
-e_N\ge(1-\mu)(1-t_N)+(t_N-\tau_N)+(\tau_N-p_N), \qquad h_{2N}\le1-t_N. \tag{5}
+e_N\ge(1-\mu)(1-t_N)+(t_N-\tau_N)+(\tau_N-p_N), \qquad h_{2N}\le1-t_N.
 ```
 
 由同一傅里叶比较先得到 $`h_N=O(N^{-2})`$ 和 $`Z\in H^{3/4}(\mathbb T_\ell^2)`$。具体地，式 (4) 给出 $`e_N\le2CN^{-1}\sqrt{h_N}`$，代入式 (5) 后作二进递推便得到第一项估计。对二进频壳求和即得任意 $`s\lt 1`$ 时 $`Z\in H^s`$。[傅里叶比较及归一化](../toeplitz-sos-threshold-selection.zh-CN.md)
@@ -52,34 +62,44 @@ e_N\ge(1-\mu)(1-t_N)+(t_N-\tau_N)+(\tau_N-p_N), \qquad h_{2N}\le1-t_N. \tag{5}
 
 在系数三维环面上，$`H`$ 为 Lipschitz 函数。由有限个仿射平面分出的每一片内，其一阶与二阶经典导数都有界。事实上，式 (3) 中的最小值仅在有限多个这样的平面上更换仿射表达式，符号变化处的分子为零，截断保证分母为正。设 $`e_j`$ 是坐标方向单位向量，则当 $`|\eta|`$ 很小时有
 
+**(6)**
+
 ```math
-\|\nabla H(\,\cdot+\eta e_j)-\nabla H\|_2^2\le C|\eta|. \tag{6}
+\|\nabla H(\,\cdot+\eta e_j)-\nabla H\|_2^2\le C|\eta|.
 ```
 
 横越分片边界的线段，其起点落在总体积为 $`O(|\eta|)`$ 的条带中，其上弱梯度有界。条带外梯度之差是 $`O(|\eta|)`$。也可把基本域的周期边界加入平面族。对 $`\partial_s H`$ 用 Parseval 等式，再把式 (6) 在 $`0\le\eta\le\ell/M`$ 上取平均。当 $`|k_s|\ge M`$ 时，$`|e^{2\pi i k_s\eta/\ell}-1|^2`$ 的该平均值至少为 $`2-1/\pi`$。对 $`\partial_t H`$ 重复此步，得到
 
+**(7)**
+
 ```math
-\sum_{\substack{\max(|k_s|,|k_t|)\ge M\\ k_u\in\mathbb Z}} |\widehat H(k_s,k_t,k_u)|^2\le C M^{-3}. \tag{7}
+\sum_{\substack{\max(|k_s|,|k_t|)\ge M\\ k_u\in\mathbb Z}} |\widehat H(k_s,k_t,k_u)|^2\le C M^{-3}.
 ```
 
 在有序傅里叶基中，$`C_\zeta`$ 由输入模 $`(i,j)`$ 到输出模 $`(\alpha,\beta)`$ 的矩阵元，等于一个只依赖圆周长度的因子乘以 $`\widehat H(\alpha-j,\beta-j,j-i)`$。这由输入在 $`(u,s+t-u)`$ 处的相位 $`j(s+t)+(i-j)u`$ 直接得到。当 $`\max(|i|,|j|)\le N/4`$ 时，$`I-L_N^{\otimes2}`$ 保留的每个输出模都满足 $`\max(|\alpha-j|,|\beta-j|)\gt 3N/4`$。由式 (7)，每个这样的输入列所产生的输出范数都至多为 $`CN^{-3/2}`$，对 $`(i,j)`$ 一致。先将式 (4) 的最后一个恒等式用于整个反对称输入，再用有序傅里叶基展开标量算子 $`C_\zeta`$。
 
 取 $`M=\lfloor N/4\rfloor`$。利用 $`Z\in H^{3/4}`$，在二维频率上用 Cauchy–Schwarz 不等式可得 $`\sum_{\max(|i|,|j|)\le M}\|\widehat Z(i,j)\|\le C N^{1/4}`$。对 $`\Pi_MZ`$ 应用上面的列估计，对 $`(\Pi_N-\Pi_M)Z`$ 则由 $`\|\mathcal E_N\|\sqrt{h_M}\le(C/N)\sqrt{h_M}=O(N^{-2})`$ 控制像的范数。因此 $`\|\mathcal E_N\Pi_NZ\|_2=O(N^{-5/4})`$。利用式 (4) 中低频对角压缩为零，得到
 
+**(8)**
+
 ```math
-e_N\le 2\|\mathcal E_N\Pi_NZ\|_2\sqrt{h_N}+(C/N)h_N. \tag{8}
+e_N\le 2\|\mathcal E_N\Pi_NZ\|_2\sqrt{h_N}+(C/N)h_N.
 ```
 
 由原有的 $`h_N=O(N^{-2})`$ 以及式 (5)、(8)，可得 $`h_N=O(N^{-9/4})`$。因 $`2(17/16)\lt 9/4`$，对二进频壳求和得到 $`Z\in H^{17/16}`$。又因 $`17/16\gt 1`$，二维加权 Cauchy–Schwarz 不等式说明，$`Z`$ 的全部傅里叶系数的范数之和有限。如今用这个全集之和再作一次列估计，得到 $`\|\mathcal E_N\Pi_NZ\|_2=O(N^{-3/2})`$。因此
 
+**(9)**
+
 ```math
-h_{2N}\le C N^{-3/2}\sqrt{h_N}+C N^{-3}. \tag{9}
+h_{2N}\le C N^{-3/2}\sqrt{h_N}+C N^{-3}.
 ```
 
 置 $`v_j=2^{3j}h_{2^j}`$ 后有 $`v_{j+1}\le 8C(\sqrt{v_j}+1)`$，故 $`v_j`$ 有界。由 $`h_N`$ 的单调性，此估计推广到每个 $`N`$。代回式 (5)、(8) 可得
 
+**(10)**
+
 ```math
-h_N+e_N+(1-\tau_N)+(\tau_N-p_N)=O(N^{-3}),\qquad Z\in H^s(\mathbb T_\ell^2)\quad(s\lt 3/2). \tag{10}
+h_N+e_N+(1-\tau_N)+(\tau_N-p_N)=O(N^{-3}),\qquad Z\in H^s(\mathbb T_\ell^2)\quad(s\lt 3/2).
 ```
 
 对最终的尾估计按二进频壳求和，即得其中的 Sobolev 结论。为在固定的 $`a_-\lt x\lt a_+`$ 证明式 (2)，取 $`a=a_-`$、$`a'=x`$。低频窗对偶支撑在 $`I_x`$。因 $`\zeta L_N`$ 的像的实维数至多是 $`4N+1`$，对偶推前的秩至多是 $`\binom{4N+1}{2}`$。以其迹 $`\tau_N\to1`$ 归一化，再取与 $`\sqrt r`$ 同量级并满足 $`\binom{4N+1}{2}\le r`$ 的 $`N`$，即得 $`1-g_r(x)\le C_xr^{-3/2}`$。每个这样的 $`x`$ 处，固定秩定理都给出严格的 $`g_r(x)\lt 1`$。[有限秩的严格越过](rank-thresholds.zh-CN.md)
@@ -88,8 +108,10 @@ h_N+e_N+(1-\tau_N)+(\tau_N-p_N)=O(N^{-3}),\qquad Z\in H^s(\mathbb T_\ell^2)\quad
 
 记 $`C=C_a`$，令 $`K`$ 表示式 (3) 中在 $`I_a`$ 的四个槽上均取截断因子为一的核。取 $`L^2(I_a)`$ 上任一有限秩正交投影 $`P`$，置 $`Q=I-P`$、$`s=\|(Q\otimes I)Z\|^2`$、$`W=(P\otimes Q)Z`$。令 $`Z_j`$ 为恰有 $`j`$ 个槽落入 $`Q`$ 的正交分块，特别地 $`Z_0=(P\otimes P)Z`$。由正交性及反对称性，$`\|Z_1\|^2=2\|W\|^2`$、$`s=\|W\|^2+\|Z_2\|^2`$、$`\|Z_0\|^2\ge1-2s`$。记 $`\lambda=\langle CZ,Z\rangle=1`$。系数变分 $`I+tQ`$ 在 $`t`$ 的两个符号上都保持外平方可行性，所以目标与迹之比的一阶驻定给出
 
+**(10a)**
+
 ```math
-\langle CZ,Z_1+2Z_2\rangle =\lambda(\|Z_1\|^2+2\|Z_2\|^2)=2\lambda s . \tag{10a}
+\langle CZ,Z_1+2Z_2\rangle =\lambda(\|Z_1\|^2+2\|Z_2\|^2)=2\lambda s .
 ```
 
 连接两个纯块的项 $`A=\langle CZ_0,Z_2\rangle`$ 满足 $`|A|\le2M\|W\|^2`$，其中 $`M=2a\|K\|_{\infty,I_a^4}`$。对简单楔 $`z`$，投影坐标直接给出
@@ -106,8 +128,10 @@ z_0(s,t)z_2(u,v)=w(s,u)w(t,v)-w(s,v)w(t,u),\qquad w=(P\otimes Q)z .
 
 置 $`Y=Z_1+Z_2`$。因为 $`C\succeq0`$，把 $`Z_0=Z-Y`$ 的能量展开并代入 (10a)，当 $`2s\lt 1`$ 时有
 
+**(10b)**
+
 ```math
-0\le\lambda-\frac{\langle CZ_0,Z_0\rangle}{\|Z_0\|^2} \le\frac{(4\lambda+4M+2\sqrt2\|C\|)s}{1-2s}. \tag{10b}
+0\le\lambda-\frac{\langle CZ_0,Z_0\rangle}{\|Z_0\|^2} \le\frac{(4\lambda+4M+2\sqrt2\|C\|)s}{1-2s}.
 ```
 
 现取 $`P`$ 为投影到实 Fourier 模式 $`|k|\le N`$ 限制在 $`I_a`$ 上所得的空间。其维数至多 $`2N+1`$。对每个第一槽剖面，先作圆周 Fourier 投影再限制回 $`I_a`$，就是该物理子空间内的一个候选近似。由正交投影的最佳逼近性，对其余变量积分得 $`s\le h_N`$。外平方推前归一化后秩至多 $`\binom{2N+1}{2}`$。对足够大的 $`r`$，在其预算内取最大的此类 $`N`$。由 (10)、(10b)，在原带上即有 $`0\le 1-g_r(a)\le C_Br^{-3/2}`$。常数增大后也覆盖其余有限个小秩。因 $`a\lt a'`$，固定秩严格穿越给出 $`g_r(a)\lt 1`$。也可取 $`P`$ 为边缘算子 $`\mathrm{Tr}_2 B`$ 的前 $`m`$ 个本征向量投影，此时 (10b) 中的 $`s`$ 正是边缘本征值尾和，而所需对偶秩至多 $`\binom m2`$。
@@ -116,20 +140,26 @@ z_0(s,t)z_2(u,v)=w(s,u)w(t,v)-w(s,v)w(t,u),\qquad w=(P\otimes Q)z .
 
 固定 $`B,a,a'`$。对于一个固定的 $`k\gt 0`$ 取 $`N=\lceil k n^{2/3}\rceil`$，由此最终有 $`N\le n/20`$。记 $`Z_N=L_N^{\otimes2}Z`$。在半带宽 $`\lfloor a'n\rfloor`$ 处，因子的格点系数为
 
+**(11)**
+
 ```math
-s_i=i/n,\qquad z_{ij}=n^{-1}\zeta(s_i)\zeta(s_j)Z_N(s_i,s_j). \tag{11}
+s_i=i/n,\qquad z_{ij}=n^{-1}\zeta(s_i)\zeta(s_j)Z_N(s_i,s_j).
 ```
 
 这是由系数映射的外平方得到的推前，所以 $`zz^*`$ 满足全部 Plücker 等式。格点上的迹为 $`\|z\|^2=\tau_N+O_m(n^{-m})`$，对每个固定的 $`m`$ 成立。这是因为系数的频率差至多为 $`4N\le n/5`$，光滑乘子 $`\zeta^2`$ 在 $`\ell n`$ 个格点上的混叠项则高于任意给定的衰减阶数。由带宽选择定理中的带符号求积公式有
 
+**(12)**
+
 ```math
-\langle C_{n,\lfloor a'n\rfloor}z,z\rangle=p_N+c_B n^{-2}+o(n^{-2}), \qquad c_B\ge\pi^2/12. \tag{12}
+\langle C_{n,\lfloor a'n\rfloor}z,z\rangle=p_N+c_B n^{-2}+o(n^{-2}), \qquad c_B\ge\pi^2/12.
 ```
 
 对任意 $`N(n)\to\infty`$ 且 $`N(n)\le n/20`$ 的序列，该系数均相同。格点恒等式只用到傅里叶次数的上界。把格点误差乘以 $`n^2`$ 后所得的双线性型在 $`H^{21/40}\times H^{21/40}`$ 上一致有界，且 $`Z_N\to Z`$ 于 $`H^{21/40}`$，故极限与取 $`N=\lfloor n/20\rfloor`$ 时相同。具体地，在正偏移大小上置 $`q(u,v)=\sqrt2 Z(u,-v)/\sqrt{(1-u)(1-v)}`$，并以零延拓，记 $`(\mathcal Rq)(u,v)=q(1-v,1-u)`$。三个与格点对齐的折面给出
 
+**(13)**
+
 ```math
-12c_B=\|q\|_2^2+ \left\|\int q(w,w)\,dw\right\|^2+ \langle q,\mathcal Rq\rangle. \tag{13}
+12c_B=\|q\|_2^2+ \left\|\int q(w,w)\,dw\right\|^2+ \langle q,\mathcal Rq\rangle.
 ```
 
 式 (12) 的下界来自每个滞后纤维上反射核的正弦正特征函数。将 $`k`$ 取得充分大，使式 (10) 对 $`\tau_N-p_N`$ 的上界至多为 $`c_B/(8n^2)`$，于是未裁剪时能量超过迹至少 $`(7c_B/8+o(1))/n^2`$。式 (11) 中采样映射的系数秩至多为 $`4N+1`$，故外平方秩至多为 $`\binom{4N+1}{2}\le K n^{4/3}`$。[带符号求积及其正系数](../toeplitz-sos-threshold-selection.zh-CN.md)
@@ -142,22 +172,28 @@ s_i=i/n,\qquad z_{ij}=n^{-1}\zeta(s_i)\zeta(s_j)Z_N(s_i,s_j). \tag{11}
 
 在 $`s=\pm a`$ 附近，$`U`$ 作为行 $`L^2`$ 空间值函数具有 $`C^{1,1/2}`$ 正则性。令 $`A_s(u,t)=Z(u,s+t-u)`$。式 (10) 给出它对 $`s`$ 的 $`L^2_{u,t}`$ 强导数，导数在第 $`j`$ 个二进频壳上的平方质量是 $`O(2^{-j})`$，将其平移 $`\eta`$ 后的平方范数差至多为 $`C\sum_{j\ge0}2^{-j}\min(1,2^{2j}|\eta|^2)\le C'|\eta|`$。在式 (3) 中，四个坐标 $`s,t,u,s+t-u`$ 关于横向变量 $`(t,u)`$ 的线性部分依次为 $`(0,0),(1,0),(0,1),(1,-1)`$。不同坐标的线性部分即使允许取负也各不相同。仅依赖 $`s`$ 的可能分片界面位于 $`0,\pm1/2`$ 或截断支撑之外，因此均远离这里的两个端点。其余界面在平移下扫过的横向面积为 $`O(|\eta|)`$。在这些条带之外，$`\partial_s H`$ 的变化量是 $`O(|\eta|)`$，而在条带内有界。式 (10) 给出 $`Z`$ 有界，所以乘积的导数 $`(\partial_s H)A_s+H\partial_s A_s`$ 在 $`L^2_{t,u}`$ 中是 $`1/2`$-Hölder 的。该强导数由横向零测界面以外的一致有界差商及 $`A_s`$ 的强可微性得到。对 $`u`$ 积分、再投影到 $`E`$ 后，此正则性得以保留。零延拓及其一阶导数在外侧都为零，因此
 
+**(14)**
+
 ```math
-\|U(s)\|_2\le C(a-|s|)^{3/2},\qquad |s|\le a. \tag{14}
+\|U(s)\|_2\le C(a-|s|)^{3/2},\qquad |s|\le a.
 ```
 
 从式 (11) 出发，删去格点 $`S=\{i:|s_i|\gt b/n\}`$，其中 $`w=a-b/n\gt 0`$。记 $`g_i=(L_{N,1}Z)(s_i,\cdot)\in E`$，并在 $`I_a`$ 上置 $`d(x)=a-|x|`$。低频窗的周期核满足
 
+**(15)**
+
 ```math
-n^{-1}\sum_{i\in S}|\Lambda_N(s_i-x)| \le C_m(1+N(d(x)-w)_+)^{-m},\qquad n^{-1}\sum_{i\in S}\|g_i\|^j \le C(w+N^{-1})^{3j/2+1}\quad(j=1,2). \tag{15}
+n^{-1}\sum_{i\in S}|\Lambda_N(s_i-x)| \le C_m(1+N(d(x)-w)_+)^{-m},\qquad n^{-1}\sum_{i\in S}\|g_i\|^j \le C(w+N^{-1})^{3j/2+1}\quad(j=1,2).
 ```
 
 第一项估计利用每个宽为 $`1/N`$ 的环带至多含有 $`2(n/N+1)`$ 个格点，从距离 $`(d(x)-w)_+`$ 开始对快速衰减的核求和即可。第二项对绝对值核使用 Jensen 不等式及其 $`L^1`$ 范数界，再在 $`d=w`$ 处分开，把 $`d(x)^{3j/2}`$ 乘以第一项的界后积分。对精确行 $`U(s_i)`$，式 (14) 直接给出相应的平方和估计，其中 $`N^{-1}`$ 替换为 $`n^{-1}`$。第二个坐标上的低频平方可精确采样，故每个坐标内被删因子的平方质量至多为 $`C(w+N^{-1})^4`$。
 
 记 $`C_n=C_{n,\lfloor a'n\rfloor}`$。行能量对 $`i`$ 一致满足
 
+**(16)**
+
 ```math
-n\sum_j\langle(C_nz)_{ij},z_{ij}\rangle =\langle U(s_i),g_i\rangle+O(N^{-5/4}+n^{-1})\|g_i\|. \tag{16}
+n\sum_j\langle(C_nz)_{ij},z_{ij}\rangle =\langle U(s_i),g_i\rangle+O(N^{-5/4}+n^{-1})\|g_i\|.
 ```
 
 为证式 (16)，注意式 (3) 的核沿每条坐标线均连续、分片 $`C^2`$，分点数及一阶导数的总变差一致有界。作两次分布求导得到一维傅里叶系数对其余坐标一致为 $`O((1+|k|)^{-2})`$，从而在 $`t`$ 上有一致的 $`H^{5/4}`$ 范数界。由傅里叶卷积估计，与该标量行相乘在 Hilbert 空间值的 $`H^{5/4}`$ 上有界。平移第二输入坐标并对 $`u`$ 用 Cauchy–Schwarz 不等式，得到 $`\sup_s\|(C_\zeta Y)(s,\cdot)\|_{H^{5/4}}\le C\|Y\|_{L^2_u H^{5/4}_v}`$，以及相应的 $`L^2`$ 估计。把发生混叠的频率分组可知，$`H^{5/4}`$ 行 $`f`$ 的格点范数至多是 $`C(\|f\|_2+n^{-5/4}\|f\|_{H^{5/4}})`$。
@@ -166,8 +202,10 @@ n\sum_j\langle(C_nz)_{ij},z_{ij}\rangle =\langle U(s_i),g_i\rangle+O(N^{-5/4}+n^
 
 把式 (16) 在被删的 $`i`$ 上按 $`1/n`$ 加权求和，主项由 Cauchy–Schwarz 不等式及式 (14)、(15) 控制。反对称性给出第二个坐标的相同估计。为处理二者交集，按被删坐标的个数分解 $`z=z_0+z_1+z_2`$，置 $`m=\|z_1+z_2\|^2`$。若 $`i,j`$ 保留而 $`k,l`$ 被删，Plücker 关系将 $`\langle z_{ij},z_{kl}\rangle`$ 改写为 $`\langle z_{ik},z_{jl}\rangle-\langle z_{il},z_{jk}\rangle`$。由 $`i+j=k+l`$ 决定最后一个配对坐标，两种重排后的矩阵都只有 $`O(n^{-1})`$ 大小的矩阵元，且每行每列至多含 $`O(n)`$ 个非零元。Schur 估计给出 $`|\langle C_n z_0,z_2\rangle|\le C\|z_1\|^2`$。由 $`C_n`$ 有界，其他与 $`z_2`$ 的配对以及被删部分的自身能量均为 $`O(m)`$。因此裁剪所致的“能量减迹”变化的绝对值至多为
 
+**(17)**
+
 ```math
-C(w+N^{-1})^4+ C'(N^{-5/4}+n^{-1})(w+N^{-1})^{5/2}. \tag{17}
+C(w+N^{-1})^4+ C'(N^{-5/4}+n^{-1})(w+N^{-1})^{5/2}.
 ```
 
 取 $`b=\lfloor an-\rho\sqrt n\rfloor`$，则 $`\rho n^{-1/2}\le w\lt \rho n^{-1/2}+n^{-1}`$。式 (17) 的第一项至多为 $`(C\rho^4+o(1))n^{-2}`$，第二项为 $`O(n^{-25/12})`$。在上面所取的 $`k`$ 固定后，取充分小的 $`\rho\gt 0`$ 使 $`C\rho^4\lt c_B/4`$。剩余对偶的迹趋于一，归一化后在一切充分大的阶数都有严格正的能量余量 $`\kappa n^{-2}`$。同时裁去两个坐标上的行是系数投影的外平方，因此保留了所需的秩界和可行性。

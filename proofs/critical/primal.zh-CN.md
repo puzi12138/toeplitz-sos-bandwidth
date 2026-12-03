@@ -12,8 +12,10 @@ u_{\ast} =\max\{4(1-\sqrt{3/5}),\log(5/2),3/4\}\lt 1 .
 
 **定理。** 对每个 $`0\lt a\lt 1`$，交换子多项式均有一个有界代表 $`D_a`$，满足 $`s_{\rm ess}(D_a)\le u_{\ast}`$。按下文的式 (2) 一次选定 $`D_a`$。若 $`\gamma(a)\ge u_{\ast}`$，则
 
+**(1)**
+
 ```math
-\gamma(a)=\inf_{R\in\mathcal K_4}s(D_a+R) =\inf_{R\in\mathcal F_4}s(D_a+R). \tag{1}
+\gamma(a)=\inf_{R\in\mathcal K_4}s(D_a+R) =\inf_{R\in\mathcal F_4}s(D_a+R).
 ```
 
 因此，在这个范围内，每个严格大于 $`\gamma(a)`$ 的乘子都在整个 Hilbert 外平方上有有界正 Gram 表示。若 $`a\lt b\lt 1`$ 且两带乘子都等于一，则在较窄的 $`a`$ 处，式 (1) 的下确界无法取到。对其任意极小化序列 $`R_j`$ 和任一固定 $`0\lt h\lt 1-u_{\ast}`$，$`R_j`$ 大于 $`h`$ 的正特征值个数都趋于无穷。特别地，在 $`a_-`$ 处，只要找到一列极小化修正，使这一计数对某个 $`h`$ 一致有界，便可证明 $`a_-=a_+`$。
@@ -24,8 +26,10 @@ u_{\ast} =\max\{4(1-\sqrt{3/5}),\log(5/2),3/4\}\lt 1 .
 
 固定 $`a\lt A\lt 1`$、长度 $`L\gt 4A`$ 的系数圆周，以及支撑在 $`(-A,A)`$ 内、在 $`[-a,a]`$ 的邻域恒为一的实光滑截断 $`0\le\zeta_{\ast}\le1`$。设 $`\iota_a`$ 把系数零延拓到圆周，$`P_+`$ 取严格正的 Fourier 频率。在实外平方上设
 
+**(2)**
+
 ```math
-E_{\ast}=\sqrt2\,\zeta_{\ast}P_+\iota_a,\qquad R_{\ast}=\Lambda^2_{\mathbb R}E_{\ast},\qquad D_a=C_a+\tfrac12 R_{\ast}^{\ast}H_A R_{\ast} . \tag{2}
+E_{\ast}=\sqrt2\,\zeta_{\ast}P_+\iota_a,\qquad R_{\ast}=\Lambda^2_{\mathbb R}E_{\ast},\qquad D_a=C_a+\tfrac12 R_{\ast}^{\ast}H_A R_{\ast} .
 ```
 
 $`E_{\ast}`$ 的目标空间是复系数带的实化。系数映射的外平方把简单楔送到简单楔，因而 $`D_a`$ 与 $`C_a`$ 表示同一个多项式。
@@ -34,20 +38,26 @@ $`E_{\ast}`$ 的目标空间是复系数带的实化。系数映射的外平方�
 
 固定 $`a\lt a'\lt A`$，选择支撑在 $`(-a',a')`$ 内、在旧带邻域等于一的光滑截断 $`\zeta`$。两个 Fourier 窗的外平方为 $`R_{\nu,N}=\Lambda^2_{\mathbb R}E_{\nu,N}`$。低频映射 $`E_{0,N}`$ 有限秩，高频映射为 $`E_{1,N}=\sqrt2\,\zeta P_+L_{1,N}\iota_a`$，其中高频乘子 $`L_{1,N}`$ 只在有限多个频率上可能异于恒等。由此 $`E_{1,N}-E_{\ast}`$ 紧。事实上，频率变化量有限秩。对空间截断的变化，记 $`d=\zeta-\zeta_{\ast}`$。由于 $`d`$ 在旧带上为零，$`dP_+\iota_a=[d,P_+]\iota_a`$。任一 Fourier 单项式与 $`P_+`$ 的交换子都只有有限秩；用三角多项式一致逼近连续函数 $`d`$ 即得紧性。实化保持紧性。展开四位置拉回之差，逐项应用前段结论，得到
 
+**(3)**
+
 ```math
-R_{1,N}^{\ast}H_A R_{1,N}-R_{\ast}^{\ast}H_A R_{\ast}\in\mathcal K_4 . \tag{3}
+R_{1,N}^{\ast}H_A R_{1,N}-R_{\ast}^{\ast}H_A R_{\ast}\in\mathcal K_4 .
 ```
 
 实低频与复高频比较给出带精确余项 $`J_N`$ 的等式
 
+**(4)**
+
 ```math
-C_a=R_{0,N}^{\ast}C_{a'}R_{0,N}+\tfrac12 R_{1,N}^{\ast}C_{\mathbb C,a'}R_{1,N}+J_N, \qquad \|J_N\|\le e_N\longrightarrow0, \qquad \sum_{\nu=0}^1 R_{\nu,N}^{\ast}R_{\nu,N}\le I . \tag{4}
+C_a=R_{0,N}^{\ast}C_{a'}R_{0,N}+\tfrac12 R_{1,N}^{\ast}C_{\mathbb C,a'}R_{1,N}+J_N, \qquad \|J_N\|\le e_N\longrightarrow0, \qquad \sum_{\nu=0}^1 R_{\nu,N}^{\ast}R_{\nu,N}\le I .
 ```
 
 取 $`N\to\infty`$ 时固定 $`a'`$ 与 $`\zeta`$。在 $`E_{0,N}`$ 的有限维系数像上，由该多项式的有限维平方和闭性，可以选取代表 $`C'_{0,N}\le\gamma(a')I`$。将式 (4) 的低频 Gram 换成 $`C'_{0,N}`$，将高频 Gram 换成 $`C'_{\mathbb C,A}`$ 的限制，并逐项保留同一个 $`J_N`$。由式 (3) 及低频修正的有限秩性，所得算子 $`M_N`$ 属于 $`D_a+\mathcal K_4`$。式 (4) 的两窗范数界给出
 
+**(5)**
+
 ```math
-s(M_N)\le\max\{\gamma(a'),u_{\ast}\}+e_N,\qquad s_{\rm ess}(M_N)\le u_{\ast}+e_N . \tag{5}
+s(M_N)\le\max\{\gamma(a'),u_{\ast}\}+e_N,\qquad s_{\rm ess}(M_N)\le u_{\ast}+e_N .
 ```
 
 第二个不等式利用低频项有限秩及 $`R_{1,N}^{\ast}R_{1,N}\le I`$。紧扰动保持本质谱上缘，这可直接由变分公式得到：在所有有限余维正交补上取压缩算子的谱上缘，其下确界即为本质谱上缘。因此令 $`N\to\infty`$ 得 $`s_{\rm ess}(D_a)\le u_{\ast}`$。对式 (5) 第一个不等式，先令 $`N\to\infty`$，再令 $`a'\downarrow a`$；由 $`\gamma`$ 连续，得到式 (1) 所需的上界。每个修正与可行对偶的迹配对为零，这给出反向界。取系数空间的一列递增稠密有限维截面 $`U_n`$，令 $`P_n=\Lambda^2P_{U_n}`$。则 $`P_n\to I`$ 强收敛，对紧 $`R`$ 有 $`P_nRP_n\to R`$ 算子范数收敛。每个 $`P_nRP_n`$ 都是在有限维系数子空间上支撑的四形式，故式 (1) 的第二个等号成立。
@@ -58,8 +68,10 @@ s(M_N)\le\max\{\gamma(a'),u_{\ast}\}+e_N,\qquad s_{\rm ess}(M_N)\le u_{\ast}+e_N
 
 取满足 $`s(D_a+R)\le1+\varepsilon`$ 的 $`R\in\mathcal K_4`$。固定 $`0\lt t\lt 1-u_{\ast}`$，令 $`P=\mathbf1_{(1-t,\infty)}(D_a+R)`$，这是有限秩谱投影。将固定最优对偶 $`B`$ 的特征值计重数递减排列为 $`\beta_1\ge\beta_2\ge\cdots`$。若 $`\mathrm{rank}P\le r`$，则由正性及谱定理有
 
+**(6)**
+
 ```math
-\varepsilon=\mathrm{tr}(((1+\varepsilon)I-D_a-R)B) \ge(t+\varepsilon)\mathrm{tr}((I-P)B) \ge(t+\varepsilon)\sum_{j\gt r}\beta_j . \tag{6}
+\varepsilon=\mathrm{tr}(((1+\varepsilon)I-D_a-R)B) \ge(t+\varepsilon)\mathrm{tr}((I-P)B) \ge(t+\varepsilon)\sum_{j\gt r}\beta_j .
 ```
 
 最后一步用了投影的对角权重至多截获前 $`r`$ 个最大特征值之和。对每个固定 $`r`$，右边的特征值尾和均严格为正。因此沿任一极小化序列，$`D_a+R_j`$ 超过 $`1-t`$ 的特征值个数都趋于无穷。
