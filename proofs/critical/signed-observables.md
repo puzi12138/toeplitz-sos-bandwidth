@@ -57,10 +57,8 @@ First take observables with finite spectra, allowing infinite-dimensional eigens
 ```math
 \begin{aligned}
  m_+&=\sum_{i,\alpha}x_i^2\|z_{i\alpha}\|^2,&
- m_-&=\sum_{i,\alpha}y_\alpha^2\|z_{i\alpha}\|^2,& m_0&=m_++m_-,\\
- p_+&=\sum_{i,j}x_i^2\|z_{ij}\|^2,&
- p_-&=\sum_{\alpha,\beta}y_\alpha^2\|z_{\alpha\beta}\|^2,& p&=p_++p_-,\\
- r&=\sum_{i,\alpha}(x_i-y_\alpha)^2\|z_{i\alpha}\|^2=m_0-2b .
+ m_-&=\sum_{i,\alpha}y_\alpha^2\|z_{i\alpha}\|^2,& m_0&=m_++m_-,\\  p_+&=\sum_{i,j}x_i^2\|z_{ij}\|^2,&
+ p_-&=\sum_{\alpha,\beta}y_\alpha^2\|z_{\alpha\beta}\|^2,& p&=p_++p_-,\\  r&=\sum_{i,\alpha}(x_i-y_\alpha)^2\|z_{i\alpha}\|^2=m_0-2b .
 \end{aligned} \tag{6}
 ```
 
