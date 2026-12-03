@@ -20,7 +20,9 @@
 
 较简的区间 $`(127/128,1)`$ 宽为 $`1/128`$。对所有 $`n\ge10^{12}`$ 及 $`b\le\lfloor127n/128\rfloor`$，原多项式均为平方和。[下界与有限阶证书](proofs/rational-bracket/README.zh-CN.md)
 
-若单位水平集有正长度，则存在常数 $`\rho\gt0`$，在所有充分大的阶数，带宽 $`\lfloor a_-n-\rho\sqrt n\rfloor`$ 处就已经非平方和。一个秩为 $`O(n^{4/3})`$ 的真实对偶给出严格分离。若先固定允许的对偶秩，让阶数趋于无穷后再放开秩，所得端点为 $`a_+`$。单位水平集的长度，以及单点情形的整数端点符号，仍待确定。[端点与见证秩定理](proofs/endpoints/README.zh-CN.md)
+若从比例 $`x`$ 向右有一段单位水平区间，半带宽 $`\lfloor nx\rfloor`$ 处的**全秩有限阶乘子**为 $`1+c_*(x)/n^2+o(n^{-2})`$，其中 $`c_*(x)\ge13\pi^2/128\gt1`$。因此可用两项有限阶检验分别读取端点。两项都将对偶的秩限制在 $`\lceil n^{4/5}\log(n+1)\rceil`$ 以内，通过门槛分别取 $`1+n^{-2}`$ 和 $`1+n^{-1}`$。各自的最大可过半带宽除以 $`n`$ 后分别趋于 $`a_-`$ 和 $`a_+`$，两者之差趋于平台长度。平台长度仍未知，目前没有从有限阶读出该长度的截断误差界。[两项有限阈值](proofs/finite-thresholds/README.zh-CN.md) · [全秩二阶展开](proofs/finite-thresholds/grid-selection.zh-CN.md) · [常数证明](proofs/finite-thresholds/unit-lag-bias.zh-CN.md) · [整数验证程序](code/verify_toeplitz_unit_lag_bias.py)
+
+若 $`a_-\lt a_+`$，存在固定的 $`\rho\gt0`$，使每个充分大阶数在 $`\lfloor a_-n-\rho n^{2/3}\rfloor`$ 处都有秩 $`O(n^{4/5})`$、能量严格超过一的迹一对偶。如果能沿任意一条完整倍阶序列证明 $`b_{\rm SOS}(2n)-2b_{\rm SOS}(n)`$ 有单侧 $`o(n^{2/3})`$ 上界，就能排除正长平台。目前这个上界仍待证明。[内裁采样证明](proofs/inward-sampling/README.zh-CN.md) · [此前的端点与见证秩定理](proofs/endpoints/README.zh-CN.md)
 
 设某个迹一对偶的目标值为一。如果任意一对正、负系数方向的联合质量都不超过其两侧边缘质量乘积的固定倍数，则在每个更宽带上，真实乘子都严格大于一。因此，若单位水平集有正长度，右端点之前的每个最优对偶都必须有无限秩。即使从两侧各删去任意固定数目的方向，联合质量与边缘乘积之比仍然无界。相邻格点的和、差重构给出了对应有限阶近优见证的全部极限。[严格分离判据与证明](proofs/plateau/README.zh-CN.md)
 
