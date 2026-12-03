@@ -108,8 +108,7 @@ Fix $`b_0\in(a,b)`$. On $`(0,b_0)`$ differentiating the left side of (4) gives $
 For the particular witness and a chosen new direction $`g`$, the gain can be bounded from measured row data. Write $`Z_f=\int f(s)Z(s,\cdot)\,ds`$, $`w=\langle\int g(s)W_b(s,\cdot)\,ds,Z_f\rangle`$, and assume $`w\ne0`$. For $`D_0=g\langle f,\cdot\rangle`$ the factor after the shear is exactly $`Z+tY`$, where $`Y=(D_0\otimes I+I\otimes D_0)Z`$. Indeed $`(D_0\otimes D_0)Z=0`$ by antisymmetry. Its two one-new-slot terms are orthogonal, so $`\langle Y,Z\rangle=0`$, $`\|Y\|^2=2\|g\|^2 r_B(f)`$ and $`\langle C_b Z,Y\rangle=2w`$. Dropping the nonnegative quadratic energy of $`Y`$ and maximizing over $`t`$ gives
 
 ```math
-\gamma(b)\ \ge\
-\frac{\lambda+\sqrt{\lambda^2+8|w|^2/(\|g\|^2r_B(f))}}2\gt \lambda . \tag{7}
+\gamma(b)\ge \frac{\lambda+\sqrt{\lambda^2+8|w|^2/(\|g\|^2r_B(f))}}2\gt \lambda . \tag{7}
 ```
 
 A nonzero $`w`$ remains nonzero under sufficiently accurate approximation of $`f,g`$ by step functions on their prescribed sign domains. Formula (7) gives a gain for the supplied witness whenever one such pairing is known. [Bandwidth variation](../toeplitz-bandwidth-shape.md)

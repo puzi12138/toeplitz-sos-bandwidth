@@ -108,8 +108,7 @@ f'_{\rm reg}*g^{(n-1)}_{\rm reg},\qquad
 对给定见证和选定的新增方向，实际测得的行配对给出增益下界。记 $`Z_f=\int f(s)Z(s,\cdot)\,ds`$、$`w=\langle\int g(s)W_b(s,\cdot)\,ds,Z_f\rangle`$，并设 $`w\ne0`$。令 $`D_0=g\langle f,\cdot\rangle`$，其剪切后的列因子恰为 $`Z+tY`$，其中 $`Y=(D_0\otimes I+I\otimes D_0)Z`$。因为反对称性给 $`(D_0\otimes D_0)Z=0`$。含有一个新坐标的两项正交，故 $`\langle Y,Z\rangle=0`$、$`\|Y\|^2=2\|g\|^2r_B(f)`$、$`\langle C_b Z,Y\rangle=2w`$。略去 $`Y`$ 的非负二次能量，再对 $`t`$ 取最大，得到
 
 ```math
-\gamma(b)\ \ge\
-\frac{\lambda+\sqrt{\lambda^2+8|w|^2/(\|g\|^2r_B(f))}}2\gt \lambda . \tag{7}
+\gamma(b)\ge \frac{\lambda+\sqrt{\lambda^2+8|w|^2/(\|g\|^2r_B(f))}}2\gt \lambda . \tag{7}
 ```
 
 在各自符号区间内用阶梯函数充分逼近 $`f,g`$ 即可保留 $`w\ne0`$。给定原见证的实际配对后，(7) 就是一条严格增益证书。[带宽变分](../toeplitz-bandwidth-shape.zh-CN.md)
