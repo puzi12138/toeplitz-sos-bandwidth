@@ -72,6 +72,8 @@ a_-\ \ge\ \frac{a(a+\beta c)}{a^2+\beta(1-a^2)}
 
 从仓库根目录运行以下命令。三角形检验使用 Windows 自带的 64 位 .NET Framework C# 编译器，Python 部分只需标准库。第二条命令同时检验全域混合行和归一化余量。
 
+三角形检验的余量下界，以及用该下界推导有限阶带宽界的计算，见[中文复核记录](../../code/rational-bracket/depth127/verification.zh-CN.md)。
+
 ~~~powershell
 python -B code/rational-bracket/depth127/verify_pure.py code/rational-bracket/depth127/profile-127-128-coarse.json
 python -B code/rational-bracket/depth127/verify_triangles.py code/rational-bracket/depth127/profile-127-128-coarse.json code/rational-bracket/depth127/weights-127-128.json --normalized --jobs 6

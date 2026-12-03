@@ -72,6 +72,8 @@ When $`a\ge0.9894`$, every transfer fraction depending solely on the gap and sat
 
 Run these commands from the repository root. The triangle test uses the Windows 64-bit .NET Framework C# compiler. These Python commands use the standard library. The second command verifies both the full mixed row bound and the normalized surplus.
 
+The certificate guide lists the input file hashes and the expected output of the triangle test. [Certificate guide](../../code/rational-bracket/depth127/README.md)
+
 ~~~powershell
 python -B code/rational-bracket/depth127/verify_pure.py code/rational-bracket/depth127/profile-127-128-coarse.json
 python -B code/rational-bracket/depth127/verify_triangles.py code/rational-bracket/depth127/profile-127-128-coarse.json code/rational-bracket/depth127/weights-127-128.json --normalized --jobs 6
