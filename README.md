@@ -39,5 +39,5 @@ Every nonoverlapping corner restriction with three real profiles on one side and
 - [Adding two boundary diagonals](proofs/toeplitz-two-label-extension.md)
 - [One-sided derivatives of the continuum multiplier](proofs/toeplitz-bandwidth-shape.md)
 - [Earlier threshold bounds and terminating interval search](proofs/threshold-location/toeplitz-threshold-location.md)
-- [Continuum variational theorem](https://github.com/puzi12138/math-research/blob/fe8c9095741569eaac181cf0b435b663b1ca1d0f/proofs/toeplitz-sos-bandwidth-limit.md)
-- [Trace-norm compactness and attainment](https://github.com/puzi12138/math-research/blob/fe8c9095741569eaac181cf0b435b663b1ca1d0f/proofs/toeplitz-dual-compactness.md)
+- [Continuum variational theorem](https://github.com/puzi12138/math-research/blob/64275c996aa0649870a0267ac9521937899fa5cb/proofs/toeplitz-sos-bandwidth-limit.md)
+- [Trace-norm compactness and attainment](https://github.com/puzi12138/math-research/blob/64275c996aa0649870a0267ac9521937899fa5cb/proofs/toeplitz-dual-compactness.md)

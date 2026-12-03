@@ -39,5 +39,5 @@
 - [增加两条边界对角线](proofs/toeplitz-two-label-extension.zh-CN.md)
 - [连续乘子的带宽单侧导数](proofs/toeplitz-bandwidth-shape.zh-CN.md)
 - [此前的阈值界与可终止区间搜索](proofs/threshold-location/toeplitz-threshold-location.zh-CN.md)
-- [连续变分定理](https://github.com/puzi12138/math-research/blob/fe8c9095741569eaac181cf0b435b663b1ca1d0f/proofs/toeplitz-sos-bandwidth-limit.zh-CN.md)
-- [迹范数紧性与最优值可达性](https://github.com/puzi12138/math-research/blob/fe8c9095741569eaac181cf0b435b663b1ca1d0f/proofs/toeplitz-dual-compactness.zh-CN.md)
+- [连续变分定理](https://github.com/puzi12138/math-research/blob/64275c996aa0649870a0267ac9521937899fa5cb/proofs/toeplitz-sos-bandwidth-limit.zh-CN.md)
+- [迹范数紧性与最优值可达性](https://github.com/puzi12138/math-research/blob/64275c996aa0649870a0267ac9521937899fa5cb/proofs/toeplitz-dual-compactness.zh-CN.md)
