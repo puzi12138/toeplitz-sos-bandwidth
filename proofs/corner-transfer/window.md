@@ -4,7 +4,7 @@
 
 Let $`W(d)`$ be the infimum of log-depth window lengths that guarantee extraction of positive excess from every finite-profile, trace-one real Toeplitz witness of excess at least $`d`$. The same window multiplies both signed coefficient profiles, and its shape and position may depend on the witness. We prove $`W(d)=\Theta(d^{-1/2})`$ as $`d\downarrow0`$. For each sufficiently small $`d`$, the lower-bound example has excess exactly $`d`$ and uses finitely many profiles in a single nonoverlapping corner.
 
-On the physical interval $`(0,1)`$, the normalized real Toeplitz coefficient $`f`$ represents the kernel $`f(x-y)/\sqrt{1-|x-y|}`$. A signed diagonal offset $`s`$ has depth $`p=1-|s|`$. On any finite-dimensional coefficient space a feasible Plücker dual is a positive semidefinite operator $`B`$ on the exterior square annihilating every quadratic Gram relation that vanishes on simple wedges. Its exterior trace is $`T(B)=\operatorname{tr}B`$. Its energy is $`E(B)=\operatorname{tr}(CB)`$, where $`C`$ is the natural Gram operator for one half the squared Hilbert–Schmidt norm of the commutator. The excess $`q(B)=E(B)-T(B)`$ is positive precisely when this dual certifies failure of the original sum-of-squares condition. The bound $`0\preceq C\preceq4I`$ holds at full width and on the unfolded half-line. [Full-width multiplier theorem and depth normalization](../full-width/README.md)
+On the physical interval $`(0,1)`$, the normalized real Toeplitz coefficient $`f`$ represents the kernel $`f(x-y)/\sqrt{1-|x-y|}`$. A signed diagonal offset $`s`$ has depth $`p=1-|s|`$. On any finite-dimensional coefficient space a feasible Plücker dual is a positive semidefinite operator $`B`$ on the exterior square annihilating every quadratic Gram relation that vanishes on simple wedges. Its exterior trace is $`T(B)=\mathrm{tr}B`$. Its energy is $`E(B)=\mathrm{tr}(CB)`$, where $`C`$ is the natural Gram operator for one half the squared Hilbert–Schmidt norm of the commutator. The excess $`q(B)=E(B)-T(B)`$ is positive precisely when this dual certifies failure of the original sum-of-squares condition. The bound $`0\preceq C\preceq4I`$ holds at full width and on the unfolded half-line. [Full-width multiplier theorem and depth normalization](../full-width/README.md)
 
 A common bounded real coefficient window $`w(\log p-j)`$ on the two signed depth axes is supported on a log-depth interval of length at most $`L`$. It is normalized by $`\int_{\mathbb R}w^4=1`$. If $`W_j`$ denotes multiplication by this window, write $`R_j=\Lambda^2W_j`$ and $`B_j=R_jBR_j^{\ast}`$. Pullback of Gram relations preserves their vanishing on simple wedges, so each $`B_j`$ remains feasible. The averaged test seeks positivity of $`\int q(B_j)\,dj`$, which would supply a positive translate whose occupied depths have ratio at most $`e^L`$.
 
@@ -102,13 +102,7 @@ The probability density $`\rho`$ puts at least $`1/4`$ of its mass in $`[-1,1]`$
 Set $`R=b_0(L+2)`$ and $`\varphi(j)=\int_0^\infty e^{-v/R}g(j-v)\,dv`$. This gives $`\varphi\ge0`$, $`\varphi'=g-\varphi/R`$, $`\|\varphi\|_2\le R\|t\|_2`$ and $`\|\varphi\|_\infty\le\|t\|_1`$. Taking adjoints in the formula for $`J`$ yields
 
 ```math
-\begin{aligned}
--4\langle D/t,\varphi\rangle
-&\ge-\langle t,J^{\ast}\varphi\rangle
-=\int t(j)\!\int_0^h\ell(v)\varphi'(j-v)\,dv\,dj\\
-&\ge\tfrac{\mu}{130}\|t\|_2^2-\tfrac hR\|t\|_1^2
-\ge\tfrac{\mu}{260}\|t\|_2^2.
-\end{aligned}
+\begin{aligned} -4\langle D/t,\varphi\rangle \ge-\langle t,J^{\ast}\varphi\rangle =\int t(j)\!\int_0^h\ell(v)\varphi'(j-v)\,dv\,dj \ge\tfrac{\mu}{130}\|t\|_2^2-\tfrac hR\|t\|_1^2 \ge\tfrac{\mu}{260}\|t\|_2^2. \end{aligned}
 ```
 
 The smooth density $`\rho`$ and its first derivative are integrable, so these convolution and adjoint identities hold also for a merely bounded measurable $`w`$ by approximation. Since $`t\gt 0`$, (4) and the bound on $`\|\varphi\|_2`$ prove (2) with (3). In particular the relative estimate still applies when the retained average trace is arbitrarily small.

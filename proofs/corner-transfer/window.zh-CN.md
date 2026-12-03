@@ -4,7 +4,7 @@
 
 设 $`W(d)`$ 为保证从每个由有限个系数剖面支撑、迹为一、余量至少为 $`d`$ 的实 Toeplitz 见证中提取正余量所需的对数深度窗长的下确界。正负两侧的系数剖面共用同一个窗，窗的位置与形状可以随见证选择。当 $`d\downarrow0`$ 时，有 $`W(d)=\Theta(d^{-1/2})`$。对每个充分小的 $`d`$，实现下界的反例余量恰为 $`d`$，只使用同一非重叠角部内的有限个剖面。
 
-在物理区间 $`(0,1)`$ 上，归一化实 Toeplitz 系数 $`f`$ 对应核 $`f(x-y)/\sqrt{1-|x-y|}`$。带符号的对角线偏移 $`s`$ 的深度为 $`p=1-|s|`$。在任一有限维系数空间上，可行 Plücker 对偶是外平方上的半正定算子 $`B`$，它与每个在简单楔上恒为零的二次 Gram 关系配对为零。外平方上的迹为 $`T(B)=\operatorname{tr}B`$，能量为 $`E(B)=\operatorname{tr}(CB)`$，其中自然 Gram 算子 $`C`$ 表示交换子的 Hilbert–Schmidt 范数平方的一半。余量 $`q(B)=E(B)-T(B)`$ 严格为正，当且仅当该对偶能证明原系数下多项式不具有平方和表示。全带宽和未折叠半线模型均有 $`0\preceq C\preceq4I`$。[全带宽乘子定理与深度归一化](../full-width/README.zh-CN.md)
+在物理区间 $`(0,1)`$ 上，归一化实 Toeplitz 系数 $`f`$ 对应核 $`f(x-y)/\sqrt{1-|x-y|}`$。带符号的对角线偏移 $`s`$ 的深度为 $`p=1-|s|`$。在任一有限维系数空间上，可行 Plücker 对偶是外平方上的半正定算子 $`B`$，它与每个在简单楔上恒为零的二次 Gram 关系配对为零。外平方上的迹为 $`T(B)=\mathrm{tr}B`$，能量为 $`E(B)=\mathrm{tr}(CB)`$，其中自然 Gram 算子 $`C`$ 表示交换子的 Hilbert–Schmidt 范数平方的一半。余量 $`q(B)=E(B)-T(B)`$ 严格为正，当且仅当该对偶能证明原系数下多项式不具有平方和表示。全带宽和未折叠半线模型均有 $`0\preceq C\preceq4I`$。[全带宽乘子定理与深度归一化](../full-width/README.zh-CN.md)
 
 在正、负两条深度轴上使用同一有界实窗 $`w(\log p-j)`$。窗在对数坐标中的支撑包含于长度至多为 $`L`$ 的区间，归一化取 $`\int_{\mathbb R}w^4=1`$。记乘窗算子为 $`W_j`$，令 $`R_j=\Lambda^2W_j`$、$`B_j=R_jBR_j^{\ast}`$。由于每个 Gram 关系拉回后仍在简单楔上恒为零，每个 $`B_j`$ 都可行。平移平均判据检验 $`\int q(B_j)\,dj`$ 是否严格为正。如果成立，至少有一个窗的平移保有正余量，且其最大、最小支撑深度之比至多为 $`e^L`$。
 
@@ -101,13 +101,7 @@ Jt(j)=\int_0^h\ell(v)t'(j+v)\,dv,\qquad
 令 $`R=b_0(L+2)`$，取 $`\varphi(j)=\int_0^\infty e^{-v/R}g(j-v)\,dv`$。于是 $`\varphi\ge0`$、$`\varphi'=g-\varphi/R`$、$`\|\varphi\|_2\le R\|t\|_2`$ 且 $`\|\varphi\|_\infty\le\|t\|_1`$。对 $`J`$ 的公式取伴随得到
 
 ```math
-\begin{aligned}
--4\langle D/t,\varphi\rangle
-&\ge-\langle t,J^{\ast}\varphi\rangle
-=\int t(j)\!\int_0^h\ell(v)\varphi'(j-v)\,dv\,dj\\
-&\ge\tfrac{\mu}{130}\|t\|_2^2-\tfrac hR\|t\|_1^2
-\ge\tfrac{\mu}{260}\|t\|_2^2.
-\end{aligned}
+\begin{aligned} -4\langle D/t,\varphi\rangle \ge-\langle t,J^{\ast}\varphi\rangle =\int t(j)\!\int_0^h\ell(v)\varphi'(j-v)\,dv\,dj \ge\tfrac{\mu}{130}\|t\|_2^2-\tfrac hR\|t\|_1^2 \ge\tfrac{\mu}{260}\|t\|_2^2. \end{aligned}
 ```
 
 光滑密度 $`\rho`$ 及其一阶导数均可积，因此由逼近，上述卷积和伴随恒等式对有界可测窗 $`w`$ 也成立。由于 $`t\gt 0`$，把 $`\|\varphi\|_2`$ 的上界代入式（4）即得式（2）及式（3）的常数。即使乘窗后保留的平均迹任意小，这一相对估计仍成立。
